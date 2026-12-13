@@ -1,0 +1,347 @@
+{
+ "unitId": "e62-10",
+ "topics": [
+  {
+   "topicId": "e62-10-1",
+   "title": "함께 하자고 제안하기",
+   "goal": "Let's ~., Why don't we ~?, How about ~?로 친구에게 함께 하자고 제안할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "함께 무엇을 하자고 할 때는 Let's ~.(~하자.)라고 해요. Let's play soccer.",
+      "Why don't we ~?(우리 ~하는 게 어때?)도 제안하는 말이에요. '왜'라는 질문이 아니라 '~하자'에 가까운 뜻이에요.",
+      "두 말 모두 뒤에 동사의 원래 모양을 써요. Why don't we go to the park?"
+     ],
+     "example": {
+      "q": "'우리 공원에 가는 게 어때?'가 되도록 빈칸을 채우세요. Why don't we ( ) to the park?",
+      "steps": [
+       "'가다'는 go예요.",
+       "Why don't we 뒤에는 원래 모양을 써요."
+      ],
+      "a": "go"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "Why don't we play badminton?의 뜻으로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "왜 배드민턴을 안 쳤니?",
+        "우리 배드민턴 치는 게 어때?",
+        "너는 왜 배드민턴을 싫어하니?",
+        "배드민턴은 어떻게 치니?"
+       ],
+       "answer": "우리 배드민턴 치는 게 어때?",
+       "hint": "Why don't we ~?는 제안하는 말이에요.",
+       "explain": "Why don't we ~?는 '우리 ~하는 게 어때?'라는 제안이에요. 그래서 '우리 배드민턴 치는 게 어때?'예요."
+      },
+      {
+       "kind": "choice",
+       "q": "함께 하자고 제안하는 말은 무엇일까요?",
+       "choices": [
+        "I played tennis.",
+        "I'm swimming.",
+        "Did you swim?",
+        "Let's go swimming."
+       ],
+       "answer": "Let's go swimming.",
+       "hint": "'~하자'라는 뜻의 Let's를 찾아보세요.",
+       "explain": "Let's go swimming.은 '수영하러 가자.'라는 제안이에요. 나머지는 지난 일, 지금 하는 일, 질문이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. ( ) don't we make cookies? (우리 쿠키를 만드는 게 어때?)",
+       "answer": "Why",
+       "accept": [],
+       "hint": "'왜'라는 뜻의 낱말로 시작하지만 뜻은 제안이에요.",
+       "explain": "Why don't we ~?는 '우리 ~하는 게 어때?'라는 제안하는 말이에요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "How about ~?(~은 어때?)로 날짜, 시간, 장소를 제안할 수 있어요. How about Saturday?(토요일은 어때?) How about at 2?(2시는 어때?)",
+      "만날 시간과 장소를 정할 때는 What time shall we meet?(몇 시에 만날까?), Where shall we meet?(어디서 만날까?)라고 해요.",
+      "대답은 Let's meet at 3.(3시에 만나자.), Let's meet at the bus stop.(버스 정류장에서 만나자.)처럼 해요."
+     ],
+     "example": {
+      "q": "A: What time shall we meet? B: Let's meet ( ) 10. (10시에 만나자.) 빈칸에 알맞은 낱말은?",
+      "steps": [
+       "시각 앞에는 at을 써요."
+      ],
+      "a": "at"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Where shall we meet? B: ________ 대답으로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "Let's meet at 2 o'clock.",
+        "Let's meet on Sunday.",
+        "Let's meet in front of the library.",
+        "Let's play soccer."
+       ],
+       "answer": "Let's meet in front of the library.",
+       "hint": "Where는 '어디'예요. 장소를 말하는 대답을 찾아요.",
+       "explain": "어디서 만날지 물었으니 장소인 in front of the library(도서관 앞)로 답해요. 2시는 시각, 일요일은 요일이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Why don't we go to the movies? B: Good idea. When? A: ________ 빈칸에 알맞은 말은 무엇일까요?",
+       "choices": [
+        "How about this Friday?",
+        "How about the library?",
+        "How about a sandwich?",
+        "How about you?"
+       ],
+       "answer": "How about this Friday?",
+       "hint": "When(언제)에 맞는 대답을 골라요.",
+       "explain": "언제 갈지 물었으니 날을 제안하는 How about this Friday?(이번 금요일은 어때?)가 알맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: What time ( ) we meet? B: Let's meet at 4.",
+       "answer": "shall",
+       "accept": [
+        "should",
+        "can"
+       ],
+       "hint": "'우리 ~할까?'라고 물을 때 쓰는 낱말이에요. sh로 시작해요.",
+       "explain": "What time shall we meet?은 '우리 몇 시에 만날까?'라는 뜻이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "제안하는 말은 Let's ~., Why don't we ~?, How about ~?처럼 여러 가지예요. 같은 뜻을 여러 말로 바꿀 수 있으면 좋아요.",
+      "날씨나 상황에 어울리는 제안을 골라요. 비가 오는 날에는 Why don't we watch a movie at home?이 어울려요.",
+      "Why don't we ~?에서 don't를 보고 '하지 말자'로 읽지 않도록 해요."
+     ],
+     "example": {
+      "q": "Let's go hiking.과 같은 뜻이 되게 빈칸을 채우세요. Why don't we ( ) hiking?",
+      "steps": [
+       "Let's go hiking.의 동사 go를 그대로 써요."
+      ],
+      "a": "go"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "It's raining outside. 이런 날 가장 어울리는 제안은 무엇일까요?",
+       "choices": [
+        "Let's play soccer in the park.",
+        "Why don't we go to the beach?",
+        "Why don't we play a board game at home?",
+        "Let's ride our bikes outside."
+       ],
+       "answer": "Why don't we play a board game at home?",
+       "hint": "비가 올 때는 밖에서 하기 어려운 일이 많아요.",
+       "explain": "비가 오니까 집에서 보드게임을 하자는 제안이 가장 어울려요. 나머지는 밖에서 하는 일이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "Let's clean the classroom.과 뜻이 가장 비슷한 것은 무엇일까요?",
+       "choices": [
+        "Why don't we clean the classroom?",
+        "Why didn't you clean the classroom?",
+        "Don't clean the classroom.",
+        "Did we clean the classroom?"
+       ],
+       "answer": "Why don't we clean the classroom?",
+       "hint": "'~하자'라는 제안하는 말을 찾아보세요.",
+       "explain": "Why don't we ~?도 '우리 ~하는 게 어때?'라는 제안이라서 Let's ~.와 뜻이 비슷해요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화의 순서로 가장 자연스러운 것은 무엇일까요? (가) Let's meet at the bus stop at 1. (나) Why don't we go to the science museum this Saturday? (다) Sounds good. Where shall we meet? (라) Okay. See you then.",
+       "choices": [
+        "(다)-(나)-(라)-(가)",
+        "(나)-(가)-(다)-(라)",
+        "(가)-(나)-(라)-(다)",
+        "(나)-(다)-(가)-(라)"
+       ],
+       "answer": "(나)-(다)-(가)-(라)",
+       "hint": "먼저 제안하고, 좋다고 한 뒤 만날 곳을 정해요.",
+       "explain": "제안하고(나), 좋다며 어디서 만날지 묻고(다), 장소와 시간을 정하고(가), 그때 보자고 해요(라)."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "Why don't we ~?를 '왜 우리는 ~하지 않니?'로 읽기 쉬워요. 대화에서는 '우리 ~하는 게 어때?'라는 제안이에요.",
+    "Let's 뒤에 to나 -ing를 붙여 Let's to go, Let's going으로 쓰지 않아요. Let's go.가 맞아요."
+   ]
+  },
+  {
+   "topicId": "e62-10-2",
+   "title": "제안에 답하기",
+   "goal": "제안을 받으면 Sounds good.이나 Sorry, I can't.로 답하고, 거절할 때는 까닭을 함께 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "제안이 좋으면 Sounds good.(좋아.), Sure.(물론이지.), That's a good idea.(좋은 생각이야.)라고 해요.",
+      "거절할 때는 Sorry, I can't.(미안, 안 돼.)라고 해요.",
+      "거절할 때 까닭을 덧붙이면 친구가 덜 서운해요. Sorry, I can't. I have to visit my grandma."
+     ],
+     "example": {
+      "q": "A: Let's play tennis. B: ( ) ( ). 좋다고 할 때 빈칸에 들어갈 두 낱말은 무엇일까요?",
+      "steps": [
+       "'좋게 들린다'라는 뜻의 말로 '좋아'를 나타내요."
+      ],
+      "a": "Sounds good"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "제안을 받아들이는 말은 무엇일까요?",
+       "choices": [
+        "Sorry, I can't.",
+        "That's a good idea.",
+        "I'm busy.",
+        "No, thanks."
+       ],
+       "answer": "That's a good idea.",
+       "hint": "'좋다'는 뜻이 담긴 말을 찾아보세요.",
+       "explain": "That's a good idea.는 '좋은 생각이야.'라며 제안을 받아들이는 말이에요. 나머지는 거절하는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "Sorry, I can't.의 뜻은 무엇일까요?",
+       "choices": [
+        "고마워, 그럴게.",
+        "좋아, 하자.",
+        "미안, 안 돼.",
+        "괜찮아, 다음에 해."
+       ],
+       "answer": "미안, 안 돼.",
+       "hint": "can't는 '~할 수 없다'예요.",
+       "explain": "Sorry, I can't.는 '미안, (나는) 할 수 없어.'라며 거절하는 말이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: Why don't we go swimming? B: ( ). (물론이지.)",
+       "answer": "Sure",
+       "accept": [
+        "Of course",
+        "Okay",
+        "OK",
+        "okay",
+        "sure"
+       ],
+       "hint": "S로 시작하는 네 글자 낱말이에요.",
+       "explain": "Sure.는 '물론이지.'라는 뜻으로 제안을 받아들이는 말이에요. Of course.라고 해도 돼요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "거절하는 까닭은 I have to ~.(나는 ~해야 해.)로 말할 수 있어요. I have to do my homework.",
+      "I have to 뒤에도 동사의 원래 모양을 써요.",
+      "거절한 뒤에 How about tomorrow?(내일은 어때?)처럼 다른 때를 제안할 수도 있어요."
+     ],
+     "example": {
+      "q": "'나는 동생을 돌봐야 해.'가 되도록 빈칸 두 개를 채우세요. I ( ) ( ) take care of my brother.",
+      "steps": [
+       "'~해야 한다'는 have to예요."
+      ],
+      "a": "have to"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Let's go to the park. B: Sorry, I can't. ________ 빈칸에 알맞은 말은 무엇일까요?",
+       "choices": [
+        "I have to clean my room.",
+        "I like the park.",
+        "Sounds great.",
+        "Let's go."
+       ],
+       "answer": "I have to clean my room.",
+       "hint": "거절한 까닭을 말하는 문장을 찾아요.",
+       "explain": "Sorry, I can't. 다음에는 거절하는 까닭이 와요. I have to clean my room.(방을 청소해야 해.)이 알맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Why don't we play soccer after school? B: Sorry, I can't. I have to go to the dentist. How about tomorrow? B에 대해 알맞은 것은 무엇일까요?",
+       "choices": [
+        "B는 오늘 축구를 하고 싶어 해요.",
+        "B는 내일 치과에 가요.",
+        "B는 내일 축구를 하자고 해요.",
+        "B는 축구를 싫어해요."
+       ],
+       "answer": "B는 내일 축구를 하자고 해요.",
+       "hint": "How about tomorrow?의 뜻을 생각해 보세요.",
+       "explain": "B는 오늘 치과에 가야 해서 거절했어요. 그리고 How about tomorrow?라며 내일 축구를 하자고 했어요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. Sorry, I can't. I have ( ) practice the piano.",
+       "answer": "to",
+       "accept": [],
+       "hint": "'~해야 한다'는 have ( )예요.",
+       "explain": "I have to practice the piano.는 '나는 피아노를 연습해야 해.'예요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "대화의 흐름을 보고 결국 무엇을 하기로 했는지 판단해요. Sorry가 나와도 다른 날을 정해 함께하기로 할 때가 있어요.",
+      "Sorry, I can't.만 말하는 것보다 까닭과 다른 제안을 함께 말하는 것이 더 예의 바른 대답이에요."
+     ],
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물음에 답하세요. 두 사람이 도서관에 가기로 한 날은 언제일까요?",
+       "passage": "Jiwoo: Why don't we go to the library on Saturday?\nHana: Sorry, I can't. I have to visit my uncle on Saturday.\nJiwoo: Then how about Sunday?\nHana: Sounds good. What time shall we meet?\nJiwoo: How about at 2?\nHana: Great. See you then.",
+       "choices": [
+        "토요일",
+        "일요일",
+        "금요일",
+        "월요일"
+       ],
+       "answer": "일요일",
+       "hint": "Hana가 Sounds good.이라고 한 날을 찾아보세요.",
+       "explain": "토요일에는 Hana가 삼촌 댁에 가야 해서 안 되고, 일요일 제안에 Sounds good.이라고 했어요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물음에 답하세요. Hana가 토요일에 해야 하는 일은 무엇일까요?",
+       "passage": "Jiwoo: Why don't we go to the library on Saturday?\nHana: Sorry, I can't. I have to visit my uncle on Saturday.\nJiwoo: Then how about Sunday?\nHana: Sounds good. What time shall we meet?\nJiwoo: How about at 2?\nHana: Great. See you then.",
+       "choices": [
+        "도서관 가기",
+        "숙제하기",
+        "피아노 연습하기",
+        "삼촌 댁 방문하기"
+       ],
+       "answer": "삼촌 댁 방문하기",
+       "hint": "I have to 뒤를 살펴보세요.",
+       "explain": "I have to visit my uncle on Saturday.라고 했어요. 토요일에 삼촌 댁을 방문해야 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Let's make a snowman! B: ________ 가장 예의 바르게 거절하는 말은 무엇일까요?",
+       "choices": [
+        "No.",
+        "I don't like you.",
+        "Sorry, I can't. I have a cold. How about next time?",
+        "Sounds good. Let's go."
+       ],
+       "answer": "Sorry, I can't. I have a cold. How about next time?",
+       "hint": "거절하면서 까닭과 다른 제안을 함께 말한 것을 찾아요.",
+       "explain": "미안하다고 하고, 감기에 걸렸다는 까닭을 말하고, 다음에 하자고 제안했어요. 가장 예의 바른 거절이에요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "거절하면서 No.라고만 하면 차갑게 들려요. Sorry, I can't.와 까닭을 함께 말해요.",
+    "I have to 뒤에 I have to doing처럼 쓰지 않아요. 동사의 원래 모양을 써요."
+   ]
+  }
+ ]
+}

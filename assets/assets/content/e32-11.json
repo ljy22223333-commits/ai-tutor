@@ -1,0 +1,362 @@
+{
+ "unitId": "e32-11",
+ "topics": [
+  {
+   "topicId": "e32-11-1",
+   "title": "날씨 묻고 답하기",
+   "goal": "How's the weather?로 날씨를 묻고 It's sunny.처럼 답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "날씨를 물을 때는 \"How's the weather?\"(날씨가 어때?)라고 해요.",
+      "대답은 \"It's 날씨.\"예요. sunny(화창한), rainy(비가 오는), snowy(눈이 오는), cloudy(흐린).",
+      "weather는 '날씨'라는 뜻이에요."
+     ],
+     "example": {
+      "q": "비가 와요.  A: How's the weather?  B: ___",
+      "steps": [
+       "비가 오는 날씨는 rainy예요.",
+       "It's 뒤에 rainy를 넣어요."
+      ],
+      "a": "It's rainy."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "날씨를 묻는 말은 무엇일까요?",
+       "choices": [
+        "How are you?",
+        "How's the weather?",
+        "What color is it?",
+        "How many?"
+       ],
+       "answer": "How's the weather?",
+       "hint": "weather는 '날씨'예요.",
+       "explain": "How's the weather?는 '날씨가 어때?'라는 뜻이에요. How are you?는 안부를 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "해가 쨍쨍 비추는 날이에요.  A: How's the weather?  B: ___",
+       "choices": [
+        "It's sunny.",
+        "It's rainy.",
+        "It's snowy.",
+        "It's cloudy."
+       ],
+       "answer": "It's sunny.",
+       "hint": "sun은 '해'라는 뜻이에요.",
+       "explain": "해가 쨍쨍한 날은 It's sunny.라고 해요."
+      },
+      {
+       "kind": "short",
+       "q": "눈이 펑펑 내려요. 빈칸에 알맞은 낱말을 쓰세요. It's ___.",
+       "answer": "snowy",
+       "accept": [
+        "Snowy"
+       ],
+       "hint": "snow는 '눈'이에요. 날씨를 말할 때는 끝에 한 글자를 더 붙여요.",
+       "explain": "눈이 오는 날씨는 snowy예요. It's snowy.라고 해요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "windy(바람이 부는), hot(더운), cold(추운)도 날씨를 말할 때 써요.",
+      "날씨를 나타내는 낱말 중에는 이름 끝에 y를 붙여 만든 것이 많아요. rain → rainy, snow → snowy, cloud → cloudy, wind → windy. sun은 n을 하나 더 넣어 sunny가 돼요.",
+      "How's는 How is를 줄인 말이에요."
+     ],
+     "example": {
+      "q": "바람이 세게 불어서 나뭇잎이 날려요. 날씨를 영어로 어떻게 말할까요?",
+      "steps": [
+       "wind는 '바람'이에요.",
+       "바람이 부는 날씨는 windy예요."
+      ],
+      "a": "It's windy."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "구름이 하늘을 가득 덮고 있어요. 날씨를 바르게 말한 것은 무엇일까요?",
+       "choices": [
+        "It's sunny.",
+        "It's windy.",
+        "It's hot.",
+        "It's cloudy."
+       ],
+       "answer": "It's cloudy.",
+       "hint": "cloud는 '구름'이에요.",
+       "explain": "구름이 가득한 흐린 날은 It's cloudy.라고 해요."
+      },
+      {
+       "kind": "short",
+       "q": "rain(비)을 날씨를 나타내는 낱말로 바꾸어 쓰세요.",
+       "answer": "rainy",
+       "accept": [
+        "Rainy"
+       ],
+       "hint": "rain 끝에 한 글자를 붙여요.",
+       "explain": "rain에 y를 붙이면 rainy(비가 오는)가 돼요."
+      },
+      {
+       "kind": "choice",
+       "q": "한겨울이에요. 비도 눈도 오지 않지만 손이 꽁꽁 얼 만큼 추워요. 날씨를 바르게 말한 것은 무엇일까요?",
+       "choices": [
+        "It's hot.",
+        "It's rainy.",
+        "It's cold.",
+        "It's snowy."
+       ],
+       "answer": "It's cold.",
+       "hint": "비나 눈이 아니라 '추운' 날씨를 말해요.",
+       "explain": "추운 날씨는 It's cold.예요. 비도 눈도 오지 않으니 rainy나 snowy는 맞지 않아요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "sunny는 sun 뒤에 n을 하나 더 넣고 y를 붙여요. s-u-n-n-y.",
+      "두 가지 날씨를 함께 말할 수도 있어요. \"It's sunny and hot.\"(화창하고 더워.)",
+      "날씨를 알면 무엇을 챙겨야 할지도 알 수 있어요. 비가 오면 우산(umbrella)이 필요해요."
+     ],
+     "example": {
+      "q": "해도 쨍쨍하고 날씨도 더워요. 두 가지 날씨를 함께 영어로 말해 보세요.",
+      "steps": [
+       "해가 쨍쨍하면 sunny, 더우면 hot이에요.",
+       "and로 두 낱말을 이어요."
+      ],
+      "a": "It's sunny and hot."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "철자가 바른 것은 무엇일까요?",
+       "choices": [
+        "suny",
+        "sunney",
+        "sunny",
+        "sonny"
+       ],
+       "answer": "sunny",
+       "hint": "n이 몇 개인지 세어 봐요.",
+       "explain": "화창한 날씨는 s-u-n-n-y, sunny예요. n이 두 개예요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 A가 챙겨야 할 물건을 고르세요.  A: How's the weather?  B: It's rainy.",
+       "choices": [
+        "우산",
+        "선글라스",
+        "썰매",
+        "부채"
+       ],
+       "answer": "우산",
+       "hint": "rainy는 어떤 날씨인가요?",
+       "explain": "비가 오는 날씨(rainy)이니 우산을 챙겨야 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 어색한 대화는 무엇일까요?",
+       "choices": [
+        "A: How's the weather?  B: It's windy.",
+        "A: How are you?  B: I'm good.",
+        "A: Is it snowy?  B: Yes, it is.",
+        "A: How's the weather?  B: I'm fine."
+       ],
+       "answer": "A: How's the weather?  B: I'm fine.",
+       "hint": "weather를 물었는지, 안부를 물었는지 구별해요.",
+       "explain": "날씨를 물었는데 I'm fine.(잘 지내.)이라고 대답해서 어색해요. It's ~.로 날씨를 말해야 해요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "How's the weather?(날씨가 어때?)와 How are you?(어떻게 지내?)를 헷갈리지 않아요.",
+    "sunny에는 n을 두 개 써요.",
+    "It's rain.이 아니라 It's rainy.라고 해요."
+   ]
+  },
+  {
+   "topicId": "e32-11-2",
+   "title": "날씨 이야기 듣고 이해하기",
+   "goal": "날씨를 알려 주는 짧은 이야기를 읽거나 듣고, 날씨와 그에 맞는 할 일을 알 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "날씨 이야기를 들을 때는 sunny, rainy처럼 날씨를 나타내는 낱말을 먼저 찾아요.",
+      "\"It's sunny today.\"에서 today는 '오늘'이라는 뜻이에요.",
+      "모르는 낱말이 있어도 날씨 낱말만 찾으면 무슨 날씨인지 알 수 있어요."
+     ],
+     "example": {
+      "q": "\"Good morning! It's snowy today.\" 오늘 날씨는 어떤가요?",
+      "steps": [
+       "날씨 낱말 snowy를 찾아요.",
+       "snowy는 '눈이 오는'이라는 뜻이에요."
+      ],
+      "a": "눈이 와요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "\"Hello! It's cloudy today.\" 오늘 날씨는 어떤가요?",
+       "choices": [
+        "화창해요.",
+        "흐려요.",
+        "비가 와요.",
+        "눈이 와요."
+       ],
+       "answer": "흐려요.",
+       "hint": "cloudy의 cloud는 '구름'이에요.",
+       "explain": "cloudy는 '흐린'이라는 뜻이에요. 그래서 오늘은 흐려요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"It's windy today. Hold your cap!\" 오늘 날씨는 어떤가요? (Hold your cap!: 모자를 꼭 잡아!)",
+       "choices": [
+        "바람이 불어요.",
+        "더워요.",
+        "눈이 와요.",
+        "흐려요."
+       ],
+       "answer": "바람이 불어요.",
+       "hint": "wind는 '바람'이에요. 모자를 왜 잡으라고 했을까요?",
+       "explain": "windy는 '바람이 부는'이라는 뜻이에요. 바람에 모자가 날아갈까 봐 꼭 잡으라고 했어요."
+      },
+      {
+       "kind": "short",
+       "q": "\"It's sunny today. Play outside!\" 이 말에서 오늘 날씨를 나타내는 영어 낱말 한 개를 쓰세요. (Play outside!: 밖에서 놀아!)",
+       "answer": "sunny",
+       "accept": [
+        "Sunny"
+       ],
+       "hint": "sun(해)이 들어 있는 낱말을 찾아요.",
+       "explain": "sunny가 날씨를 나타내는 낱말이에요. 화창한 날이라 밖에서 놀라고 했어요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "날씨 이야기에는 날씨에 맞는 할 일이 함께 나올 때가 많아요.",
+      "비가 오면 \"Take your umbrella.\"(우산을 가져가.), 추우면 \"Wear your coat.\"(코트를 입어.)라고 해요.",
+      "하루 중에도 날씨가 바뀔 수 있어요. morning(아침), afternoon(오후)처럼 언제의 날씨인지 확인해요."
+     ],
+     "example": {
+      "q": "\"It's rainy. Take your umbrella.\" 무엇을 가져가라고 했나요?",
+      "steps": [
+       "take는 '가져가다'예요.",
+       "umbrella는 '우산'이에요."
+      ],
+      "a": "우산"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "\"It's cold today. Wear your coat.\" 무엇을 하라고 했나요?",
+       "choices": [
+        "우산을 가져가요.",
+        "코트를 입어요.",
+        "모자를 벗어요.",
+        "수영을 해요."
+       ],
+       "answer": "코트를 입어요.",
+       "hint": "wear는 '입다', coat는 '코트'예요.",
+       "explain": "추운 날이라서 Wear your coat.(코트를 입어.)라고 했어요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"Take your umbrella.\"(우산을 가져가.)라는 말이 가장 잘 어울리는 날씨는 무엇일까요?",
+       "choices": [
+        "It's sunny.",
+        "It's windy.",
+        "It's hot.",
+        "It's rainy."
+       ],
+       "answer": "It's rainy.",
+       "hint": "우산이 필요한 날씨를 생각해요.",
+       "explain": "우산은 비가 올 때 필요해요. 그래서 It's rainy.와 어울려요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"Good morning! It's sunny now. But it's rainy in the afternoon.\" 오후 날씨는 어떤가요? (now: 지금)",
+       "choices": [
+        "화창해요.",
+        "눈이 와요.",
+        "비가 와요.",
+        "바람이 불어요."
+       ],
+       "answer": "비가 와요.",
+       "hint": "in the afternoon(오후에) 앞에 나온 날씨 낱말을 찾아요.",
+       "explain": "지금(now)은 화창하지만, 오후에는(in the afternoon) rainy, 곧 비가 온다고 했어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "이야기 속에 아침과 오후처럼 때가 여러 번 나오면, 묻는 때의 날씨를 정확히 찾아요.",
+      "날씨와 할 수 있는 일을 연결해 생각해 봐요. 눈이 오면 눈사람(snowman)을 만들 수 있고, 바람이 불면 연(kite)을 날릴 수 있어요.",
+      "이야기를 처음부터 끝까지 읽고, 이야기에 나온 것과 나오지 않은 것을 구별해요."
+     ],
+     "example": {
+      "q": "\"It's snowy. I can make a snowman.\" 무엇을 할 수 있다고 했나요? (snowman: 눈사람)",
+      "steps": [
+       "I can 뒤에 나온 말을 찾아요.",
+       "make a snowman은 '눈사람을 만들다'예요."
+      ],
+      "a": "눈사람 만들기"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 Juno가 할 수 있는 일을 고르세요.  Hi, I'm Juno. It's windy today. I can fly my kite. (kite: 연)",
+       "choices": [
+        "수영을 해요.",
+        "눈사람을 만들어요.",
+        "연을 날려요.",
+        "우산을 써요."
+       ],
+       "answer": "연을 날려요.",
+       "hint": "I can 뒤에 나온 말을 봐요.",
+       "explain": "Juno는 바람이 부는 날(windy) I can fly my kite.라고 했어요. 연을 날릴 수 있어요."
+      },
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 축구를 하는 때의 날씨를 고르세요.  It's rainy in the morning. It's sunny in the afternoon. I play soccer in the afternoon. (soccer: 축구)",
+       "choices": [
+        "비가 와요.",
+        "눈이 와요.",
+        "바람이 불어요.",
+        "화창해요."
+       ],
+       "answer": "화창해요.",
+       "hint": "축구는 언제 하나요? 그때의 날씨를 찾아요.",
+       "explain": "축구는 오후(in the afternoon)에 해요. 오후 날씨는 sunny라서 화창해요. 비는 아침에 왔어요."
+      },
+      {
+       "kind": "choice",
+       "q": "이야기와 맞지 않는 것은 무엇일까요?  It's cold and snowy. I wear my coat. I make a snowman.",
+       "choices": [
+        "비가 와서 우산을 써요.",
+        "날씨가 추워요.",
+        "코트를 입어요.",
+        "눈사람을 만들어요."
+       ],
+       "answer": "비가 와서 우산을 써요.",
+       "hint": "이야기에 나온 낱말을 하나씩 확인해요.",
+       "explain": "이야기에는 cold(추운), snowy(눈이 오는), coat(코트), snowman(눈사람)이 나와요. 비나 우산 이야기는 없어요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "오전 날씨와 오후 날씨를 섞지 않아요. 언제의 날씨인지 먼저 확인해요.",
+    "cloudy(흐린)와 cold(추운)는 둘 다 c로 시작해요. 끝까지 읽어요.",
+    "이야기에 나오지 않은 내용을 짐작으로 고르지 않아요. 글에 쓰인 낱말을 근거로 골라요."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "unitId": "e41-4",
+ "topics": [
+  {
+   "topicId": "e41-4-1",
+   "title": "함께 하자고 제안하기(Let's ~)",
+   "goal": "Let's ~로 친구에게 함께 하자고 제안하고, 좋다거나 못 한다고 알맞게 대답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "친구에게 '같이 ~하자.'라고 말할 때는 맨 앞에 Let's를 쓰고 그 뒤에 할 일을 붙여요.",
+      "운동 경기를 할 때는 play를 써요. Let's play basketball.(농구하자.), Let's play soccer.(축구하자.)",
+      "Let's는 Let us를 줄인 말이에요."
+     ],
+     "example": {
+      "q": "'농구하자.'를 영어로 어떻게 말할까요?",
+      "steps": [
+       "'같이 ~하자'는 Let's로 시작해요.",
+       "'농구하다'는 play basketball이에요.",
+       "둘을 이어요."
+      ],
+      "a": "Let's play basketball."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'농구하자.'를 영어로 바르게 말한 것은?",
+       "choices": [
+        "Don't play basketball.",
+        "I play basketball.",
+        "Let's play basketball.",
+        "Play basketball, please."
+       ],
+       "answer": "Let's play basketball.",
+       "hint": "'같이 ~하자'는 어떤 말로 시작할까요?",
+       "explain": "Let's play basketball.이 '농구하자.'예요. Don't play basketball.은 '농구하지 마.'라는 반대 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "Let's ~는 어떤 뜻으로 쓰는 말일까요?",
+       "choices": [
+        "~하자",
+        "~해 주세요",
+        "~하지 마",
+        "~할 수 있어"
+       ],
+       "answer": "~하자",
+       "hint": "친구에게 함께 하자고 할 때 쓰는 말이에요.",
+       "explain": "Let's는 '(우리 함께) ~하자'라는 뜻이에요."
+      },
+      {
+       "kind": "short",
+       "q": "'축구하자.'가 되도록 빈칸에 알맞은 낱말을 쓰세요. Let's ___ soccer.",
+       "answer": "play",
+       "accept": [
+        "Play"
+       ],
+       "hint": "운동 경기를 '하다'라고 할 때 쓰는 낱말이에요.",
+       "explain": "운동 경기를 할 때는 play를 써요. Let's play soccer.는 '축구하자.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "좋다고 할 때는 \"Okay.\", \"Sounds good.\"(좋아.), \"Great!\"(좋아!)라고 대답해요.",
+      "못 한다고 할 때는 \"Sorry, I can't.\"(미안, 못 해.)라고 해요.",
+      "Let's 뒤에는 행동을 나타내는 말을 원래 모양 그대로 써요. Let's plays처럼 바꾸지 않아요."
+     ],
+     "example": {
+      "q": "A: Let's play badminton.  B: ___ (좋다고 할 때)",
+      "steps": [
+       "A는 배드민턴을 하자고 했어요.",
+       "좋다고 할 때는 Sounds good.이나 Okay.라고 해요."
+      ],
+      "a": "Sounds good."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Let's play baseball.  B: ___ (좋다고 할 때) 빈칸에 알맞은 말은?",
+       "choices": [
+        "That's too bad.",
+        "Sorry, I can't.",
+        "Don't play.",
+        "Great!"
+       ],
+       "answer": "Great!",
+       "hint": "'좋아!'라는 뜻의 말을 찾아요.",
+       "explain": "Great!는 '좋아!'라는 뜻이에요. Sorry, I can't.는 거절하는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Let's play soccer.  B: Sorry, I can't. B의 대답은 무슨 뜻일까요?",
+       "choices": [
+        "좋아.",
+        "미안, 못 해.",
+        "고마워.",
+        "잘했어."
+       ],
+       "answer": "미안, 못 해.",
+       "hint": "can't는 '할 수 없다'라는 뜻이에요.",
+       "explain": "Sorry, I can't.는 '미안, 못 해.'라는 뜻으로 제안을 거절할 때 써요."
+      },
+      {
+       "kind": "choice",
+       "q": "바르게 쓴 문장은 무엇일까요?",
+       "choices": [
+        "Lets' play baseball.",
+        "Let's play baseball.",
+        "Let's plays baseball.",
+        "Let play baseball."
+       ],
+       "answer": "Let's play baseball.",
+       "hint": "따옴표 위치와 play의 모양을 잘 살펴봐요.",
+       "explain": "Let's는 Let us를 줄인 말이라 따옴표가 t와 s 사이에 와요. 뒤에는 play를 그대로 써요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "거절할 때는 까닭을 덧붙이면 더 친절해요. Sorry, I can't. I'm tired.(미안, 못 해. 피곤해.)",
+      "언제 할지도 덧붙일 수 있어요. Let's play baseball after school.(방과 후에 야구하자.)"
+     ],
+     "example": {
+      "q": "A: Let's play tennis.  B: Sorry, I can't. I'm sick. B는 왜 테니스를 못 하나요?",
+      "steps": [
+       "sick은 '아픈'이라는 뜻이에요.",
+       "B는 아파서 못 한다고 했어요."
+      ],
+      "a": "아파서"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Let's play basketball.  B: Sorry, I can't. I'm ___. 빈칸에 가장 알맞은 낱말은?",
+       "choices": [
+        "fine",
+        "great",
+        "tired",
+        "happy"
+       ],
+       "answer": "tired",
+       "hint": "못 하는 까닭이 되는 기분을 찾아요.",
+       "explain": "피곤해서(tired) 농구를 못 한다는 말이 자연스러워요. happy, great, fine은 못 할 까닭이 되지 않아요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화의 순서로 알맞은 것은? (a) Sounds good. (b) Let's play baseball after school. (c) Great! See you then.",
+       "choices": [
+        "(b)-(a)-(c)",
+        "(a)-(b)-(c)",
+        "(c)-(a)-(b)",
+        "(b)-(c)-(a)"
+       ],
+       "answer": "(b)-(a)-(c)",
+       "hint": "먼저 제안을 해야 대답을 할 수 있어요.",
+       "explain": "야구하자고 제안하고(b), 좋다고 대답하고(a), '좋아! 그때 보자.'로 마무리해요(c)."
+      },
+      {
+       "kind": "short",
+       "q": "Let us를 줄여서 쓴 말을 쓰세요. ___ play tennis.",
+       "answer": "Let's",
+       "accept": [
+        "let's",
+        "Let’s",
+        "let’s"
+       ],
+       "hint": "us의 u 자리에 작은 따옴표(')를 넣어요.",
+       "explain": "Let us를 줄이면 Let's가 돼요. 따옴표는 u가 빠진 자리를 알려 줘요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "Let's 뒤에 plays처럼 s를 붙이지 않아요. Let's play처럼 원래 모양을 써요.",
+    "Let's의 따옴표를 Lets'처럼 끝에 쓰지 않아요. t와 s 사이에 넣어요.",
+    "Let's(~하자)와 Don't(~하지 마)는 뜻이 반대예요. 문장 맨 앞을 꼭 확인해요."
+   ]
+  },
+  {
+   "topicId": "e41-4-2",
+   "title": "아쉬움 표현하기",
+   "goal": "That's too bad., Oh, no!, Nice try. 같은 말로 아쉬운 마음을 나타내고 친구를 위로할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "일이 뜻대로 되지 않아 아쉬울 때는 \"Oh, no!\"(아, 이런!)나 \"Too bad!\"(아쉽다!)라고 해요.",
+      "\"That's too bad.\"는 '그거 참 안됐다, 아쉽다.'라는 뜻으로 친구의 안 좋은 소식을 들었을 때도 써요."
+     ],
+     "example": {
+      "q": "친구가 아파서 오늘 놀 수 없대요. 아쉬운 마음을 영어로 말해 봐요.",
+      "steps": [
+       "안 좋은 소식을 들었을 때 아쉬움을 나타내요.",
+       "'그거 참 안됐다'는 That's too bad.예요."
+      ],
+      "a": "That's too bad."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "That's too bad.의 뜻은 무엇일까요?",
+       "choices": [
+        "만나서 반가워.",
+        "정말 잘됐다.",
+        "그거 참 안됐다.",
+        "조심해."
+       ],
+       "answer": "그거 참 안됐다.",
+       "hint": "bad는 '나쁜'이라는 뜻이에요.",
+       "explain": "That's too bad.는 '그거 참 안됐다, 아쉽다.'라는 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "갑자기 비가 와서 소풍을 못 가게 됐어요. 알맞은 말은?",
+       "choices": [
+        "Oh, no!",
+        "Good morning.",
+        "Sounds good.",
+        "Hooray!"
+       ],
+       "answer": "Oh, no!",
+       "hint": "아쉽고 속상할 때 하는 말을 찾아요.",
+       "explain": "아쉬울 때는 Oh, no!(아, 이런!)라고 해요. Hooray!는 기쁠 때 쓰는 말이에요."
+      },
+      {
+       "kind": "short",
+       "q": "아쉬울 때 하는 말이 되도록 빈칸에 알맞은 낱말을 쓰세요. Too ___!",
+       "answer": "bad",
+       "accept": [
+        "Bad"
+       ],
+       "hint": "'나쁜'이라는 뜻의 세 글자 낱말이에요.",
+       "explain": "Too bad!는 '아쉽다!'라는 뜻이에요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "친구가 열심히 했지만 잘 안 되었을 때는 \"Nice try.\"(잘했어, 아깝다.)라고 격려해요.",
+      "제안을 거절당했을 때도 That's too bad.라고 아쉬움을 나타낼 수 있어요."
+     ],
+     "example": {
+      "q": "친구가 슛을 했는데 공이 골대 옆으로 빗나갔어요. 친구를 격려하는 말은?",
+      "steps": [
+       "친구는 열심히 했지만 골을 넣지 못했어요.",
+       "'잘했어, 아깝다'라는 격려는 Nice try.예요."
+      ],
+      "a": "Nice try."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: I can't play today. I'm sick.  B: ___ 빈칸에 알맞은 말은?",
+       "choices": [
+        "That's too bad.",
+        "Great!",
+        "Hooray!",
+        "Sounds good."
+       ],
+       "answer": "That's too bad.",
+       "hint": "친구가 아파서 놀 수 없대요.",
+       "explain": "안 좋은 소식에는 That's too bad.로 아쉬움을 나타내요. Sounds good.이나 Great!는 좋은 일에 쓰는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "Nice try.는 언제 쓰는 말일까요?",
+       "choices": [
+        "밤에 자러 갈 때",
+        "음식을 권할 때",
+        "친구가 열심히 했지만 실패했을 때",
+        "친구를 처음 만났을 때"
+       ],
+       "answer": "친구가 열심히 했지만 실패했을 때",
+       "hint": "try는 '시도'라는 뜻이에요.",
+       "explain": "Nice try.는 '좋은 시도였어.'라는 뜻으로, 아쉽게 실패한 친구를 격려할 때 써요."
+      },
+      {
+       "kind": "choice",
+       "q": "아쉬움을 나타내는 말이 아닌 것은 무엇일까요?",
+       "choices": [
+        "That's too bad.",
+        "Oh, no!",
+        "Great!",
+        "Too bad."
+       ],
+       "answer": "Great!",
+       "hint": "기쁠 때 쓰는 말을 찾아요.",
+       "explain": "Great!는 '좋아!, 멋져!'라는 뜻으로 기쁠 때 써요. 나머지는 모두 아쉬움을 나타내요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "대화의 흐름을 보고 아쉬움을 나타낼 때인지, 기뻐할 때인지 먼저 판단해요.",
+      "제안을 거절당하면 That's too bad.라고 한 뒤 다른 때를 정할 수도 있어요."
+     ],
+     "example": {
+      "q": "A: Let's play soccer.  B: Sorry, I can't.  A: ___ (아쉬움을 나타내는 말)",
+      "steps": [
+       "B가 축구를 못 한다고 거절했어요.",
+       "A는 아쉬운 마음을 That's too bad.로 나타내요."
+      ],
+      "a": "That's too bad."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Let's play basketball.  B: Sorry, I can't. I have a piano lesson.  A: ___ 빈칸에 알맞은 말은?",
+       "choices": [
+        "Sounds good.",
+        "That's too bad.",
+        "Hooray!",
+        "Nice to meet you."
+       ],
+       "answer": "That's too bad.",
+       "hint": "B는 피아노 수업이 있어서 못 한대요. A의 마음은 어떨까요?",
+       "explain": "같이 농구를 못 하게 되어 아쉬우니 That's too bad.가 알맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "Jisu가 찬 공이 골대를 맞고 나와 골이 들어가지 않았어요. Jisu의 친구가 할 말로 알맞은 것은?",
+       "choices": [
+        "Watch out!",
+        "Let's eat.",
+        "Nice try!",
+        "Good night!"
+       ],
+       "answer": "Nice try!",
+       "hint": "열심히 했지만 아쉽게 실패한 친구에게 하는 말이에요.",
+       "explain": "Nice try!는 '아깝다, 잘했어!'라는 격려의 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 어색한 대화는 무엇일까요?",
+       "choices": [
+        "A: I'm sick. B: Hooray!",
+        "A: My cat is sick. B: That's too bad.",
+        "A: Let's play soccer. B: Sorry, I can't.",
+        "A: No goal! Oh, no! B: Nice try."
+       ],
+       "answer": "A: I'm sick. B: Hooray!",
+       "hint": "아프다는 친구에게 기쁘다고 하면 어떨까요?",
+       "explain": "아프다는 말에 Hooray!(야호!)라고 하면 어색해요. That's too bad.라고 해야 해요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "안 좋은 소식에 Great!나 Sounds good.이라고 하지 않아요. 아쉬움은 That's too bad.로 나타내요.",
+    "That's too bad.의 too를 숫자 two로 쓰지 않아요.",
+    "Nice try.는 실패를 놀리는 말이 아니라 열심히 한 것을 칭찬하는 격려의 말이에요."
+   ]
+  },
+  {
+   "topicId": "e41-4-3",
+   "title": "소리 /r/과 철자 r",
+   "goal": "/r/ 소리를 /l/ 소리와 구별해 듣고, /r/ 소리가 나는 철자 r을 찾아 쓸 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "철자 r은 입술을 살짝 둥글게 모으고, 혀끝을 입천장에 닿지 않게 뒤로 살짝 말아서 내는 소리예요. '(우)르'처럼 시작해요.",
+      "red(빨간색), run(달리다), rabbit(토끼), robot(로봇)은 모두 /r/ 소리로 시작해요."
+     ],
+     "example": {
+      "q": "red의 첫소리는 무엇이고, 어떤 철자로 쓸까요?",
+      "steps": [
+       "red를 천천히 읽어요: (우)르-에-드.",
+       "첫소리는 /r/이고, 철자는 r이에요."
+      ],
+      "a": "/r/, 철자 r"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "첫소리가 /r/인 낱말은 무엇일까요?",
+       "choices": [
+        "bed",
+        "leg",
+        "ten",
+        "red"
+       ],
+       "answer": "red",
+       "hint": "혀를 말아서 내는 소리로 시작하는 낱말이에요.",
+       "explain": "red는 /r/ 소리로 시작해요. leg는 /l/ 소리로 시작해서 달라요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 철자 하나를 쓰세요. _obot (로봇)",
+       "answer": "r",
+       "accept": [
+        "R"
+       ],
+       "hint": "혀를 살짝 말아서 내는 소리예요.",
+       "explain": "로봇은 robot이에요. r로 시작해요."
+      },
+      {
+       "kind": "choice",
+       "q": "rabbit(토끼)의 첫 글자는 무엇일까요?",
+       "choices": [
+        "r",
+        "l",
+        "w",
+        "n"
+       ],
+       "answer": "r",
+       "hint": "/r/ 소리를 내는 철자를 골라요.",
+       "explain": "rabbit은 r로 시작해요. 가운데에는 b가 두 개 있어요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "우리말에서는 r과 l을 모두 'ㄹ'로 적어서 헷갈리기 쉬워요.",
+      "l은 혀끝을 윗니 뒤에 붙이고 내는 소리(lion, lemon), r은 혀끝이 어디에도 닿지 않는 소리(rain, ring)예요."
+     ],
+     "example": {
+      "q": "lion과 rain 중 첫소리가 /r/인 낱말은?",
+      "steps": [
+       "lion은 혀끝이 윗니 뒤에 닿으며 시작해요. /l/이에요.",
+       "rain은 혀끝이 닿지 않고 시작해요. /r/이에요."
+      ],
+      "a": "rain"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "첫소리가 /r/이 아닌 낱말은 무엇일까요?",
+       "choices": [
+        "ring",
+        "rain",
+        "run",
+        "lion"
+       ],
+       "answer": "lion",
+       "hint": "r로 시작하지 않는 낱말을 찾아요.",
+       "explain": "lion은 l로 시작해서 /l/ 소리가 나요. 나머지는 모두 r로 시작해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 철자 하나를 쓰세요. _ing (반지)",
+       "answer": "r",
+       "accept": [
+        "R"
+       ],
+       "hint": "뜻을 잘 보세요. '반지'예요.",
+       "explain": "반지는 ring이에요. king(왕)과 헷갈리지 않게 뜻을 확인해요."
+      },
+      {
+       "kind": "choice",
+       "q": "둘 다 r로 시작하는 낱말끼리 짝지은 것은?",
+       "choices": [
+        "rice - rock",
+        "leg - rain",
+        "lamp - rice",
+        "rock - lip"
+       ],
+       "answer": "rice - rock",
+       "hint": "두 낱말의 첫 글자를 모두 확인해요.",
+       "explain": "rice(쌀, 밥)와 rock(바위)은 둘 다 r로 시작해요. lamp, lip, leg는 l로 시작해요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "r과 l 하나만 바뀌어도 뜻이 달라지는 낱말이 있어요. rock(바위)과 lock(자물쇠), right(오른쪽)와 light(빛)처럼요.",
+      "그래서 철자를 쓸 때 첫소리를 정확히 듣는 것이 중요해요."
+     ],
+     "example": {
+      "q": "'바위'를 뜻하는 낱말은 rock과 lock 중 무엇일까요?",
+      "steps": [
+       "rock과 lock은 첫소리만 달라요.",
+       "'바위'는 /r/ 소리로 시작하는 rock이에요."
+      ],
+      "a": "rock"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "/r/ 소리로 시작하고 '비'를 뜻하는 낱말은 무엇일까요?",
+       "choices": [
+        "lane",
+        "train",
+        "main",
+        "rain"
+       ],
+       "answer": "rain",
+       "hint": "첫 글자가 r인 낱말을 찾아요.",
+       "explain": "'비'는 rain이에요. train(기차)은 t로 시작하고, lane은 l로 시작해요."
+      },
+      {
+       "kind": "choice",
+       "q": "/r/ 소리로 시작하는 낱말이 가장 많은 문장은 무엇일까요?",
+       "choices": [
+        "Look at the lamp.",
+        "Ten little cats.",
+        "Big lions sleep.",
+        "Red rabbits run."
+       ],
+       "answer": "Red rabbits run.",
+       "hint": "문장의 낱말마다 첫 글자를 확인해요.",
+       "explain": "Red, rabbits, run 세 낱말이 모두 r로 시작해요. 다른 문장에는 r로 시작하는 낱말이 없어요."
+      },
+      {
+       "kind": "short",
+       "q": "세 낱말의 빈칸에 공통으로 들어갈 철자 하나를 쓰세요. _ed, _un, _abbit",
+       "answer": "r",
+       "accept": [
+        "R"
+       ],
+       "hint": "빨간색, 달리다, 토끼를 영어로 떠올려 봐요.",
+       "explain": "red, run, rabbit에는 모두 r이 들어가요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "r과 l을 헷갈리지 않아요. l은 혀끝을 윗니 뒤에 붙이고, r은 혀끝이 어디에도 닿지 않아요.",
+    "ring(반지)과 king(왕)처럼 첫 글자만 다른 낱말은 뜻을 보고 첫 글자를 정해요.",
+    "r을 읽을 때 앞에 '어'를 붙여 '어레드'처럼 길게 읽지 않아요. 입술을 모으고 바로 소리 내요."
+   ]
+  }
+ ]
+}

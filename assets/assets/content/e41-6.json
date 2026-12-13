@@ -1,0 +1,534 @@
+{
+ "unitId": "e41-6",
+ "topics": [
+  {
+   "topicId": "e41-6-1",
+   "title": "물건의 위치 묻고 답하기",
+   "goal": "Where is ~?로 물건의 위치를 묻고, on, in, under를 써서 It's on the desk.처럼 대답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "물건이 어디 있는지 물을 때는 \"Where is my 물건?\"(내 ~은 어디 있니?)이라고 해요.",
+      "대답할 때는 \"It's 위치.\"라고 해요. on(~ 위에), in(~ 안에), under(~ 아래에)를 써요.",
+      "예를 들어 It's on the desk.는 '책상 위에 있어.'예요."
+     ],
+     "example": {
+      "q": "내 모자(cap)가 상자(box) 안에 있어요. \"Where is my cap?\"에 어떻게 대답할까요?",
+      "steps": [
+       "'~ 안에'는 in이에요.",
+       "It's in 뒤에 the box를 붙여요."
+      ],
+      "a": "It's in the box."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "물건이 어디 있는지 물을 때 쓰는 말은 무엇일까요?",
+       "choices": [
+        "What's your name?",
+        "What do you want?",
+        "How are you?",
+        "Where is my cap?"
+       ],
+       "answer": "Where is my cap?",
+       "hint": "where는 '어디'라는 뜻이에요.",
+       "explain": "Where is my cap?은 '내 모자 어디 있니?'라는 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "on의 뜻은 무엇일까요?",
+       "choices": [
+        "~ 안에",
+        "~ 옆에",
+        "~ 아래에",
+        "~ 위에"
+       ],
+       "answer": "~ 위에",
+       "hint": "on the desk는 책상에 닿아 있는 곳이에요.",
+       "explain": "on은 '~ 위에'라는 뜻이에요. in은 '~ 안에', under는 '~ 아래에'예요."
+      },
+      {
+       "kind": "short",
+       "q": "모자가 상자 안에 있어요. 빈칸에 알맞은 낱말을 쓰세요. It's ___ the box.",
+       "answer": "in",
+       "accept": [
+        "In"
+       ],
+       "hint": "'~ 안에'를 뜻하는 두 글자 낱말이에요.",
+       "explain": "'~ 안에'는 in이에요. It's in the box.는 '상자 안에 있어.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "Where is는 줄여서 Where's라고 쓸 수 있어요. Where's my bag?(내 가방 어디 있니?)",
+      "대답의 It's는 It is를 줄인 말로 '그것은 ~에 있어'라는 뜻이에요.",
+      "on, in, under 뒤에는 the와 장소를 써요. on the bed, in the bag, under the chair처럼요."
+     ],
+     "example": {
+      "q": "A: Where's my ball?  B: ___ (공이 의자 아래에 있어요.)",
+      "steps": [
+       "'~ 아래에'는 under예요.",
+       "'의자'는 chair예요.",
+       "It's under the chair.라고 해요."
+      ],
+      "a": "It's under the chair."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "가방이 침대 아래에 있어요. A: Where's my bag?  B: ___",
+       "choices": [
+        "It's under the bed.",
+        "It's on the bed.",
+        "It's my bag.",
+        "It's in the bed."
+       ],
+       "answer": "It's under the bed.",
+       "hint": "'~ 아래에'를 뜻하는 낱말을 찾아요.",
+       "explain": "침대 아래에 있으니 under를 써서 It's under the bed.라고 해요. on은 위, in은 안이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "연필이 책상 위에 있어요. A: Where is my pencil?  B: ___",
+       "choices": [
+        "It's in the desk.",
+        "It's under the desk.",
+        "It's on the desk.",
+        "Yes, it is."
+       ],
+       "answer": "It's on the desk.",
+       "hint": "'~ 위에'를 뜻하는 낱말을 찾아요.",
+       "explain": "책상 위에 있으니 It's on the desk.예요. Where로 묻는 말에는 Yes로 대답하지 않아요."
+      },
+      {
+       "kind": "short",
+       "q": "Where is를 줄여서 쓴 말을 쓰세요. ___ my cap?",
+       "answer": "Where's",
+       "accept": [
+        "where's",
+        "Where’s",
+        "where’s"
+       ],
+       "hint": "is의 i 자리에 작은 따옴표(')를 넣어요.",
+       "explain": "Where is를 줄이면 Where's가 돼요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "여러 물건의 위치가 나오는 글에서는 물건과 위치를 하나씩 짝지어 읽어요.",
+      "대화 중에 물건의 위치가 바뀌기도 해요. 마지막에 나온 위치가 지금의 위치예요."
+     ],
+     "example": {
+      "q": "My book is on the table. My ball is under the chair. 공은 어디에 있나요?",
+      "steps": [
+       "ball(공)이 나온 문장을 찾아요.",
+       "under the chair이니 의자 아래예요."
+      ],
+      "a": "의자 아래"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. \"My ball is under the chair. My book is on the table. My cap is in the box.\" Where is the cap?",
+       "choices": [
+        "It's on the table.",
+        "It's under the chair.",
+        "It's in the box.",
+        "It's on the box."
+       ],
+       "answer": "It's in the box.",
+       "hint": "cap이 나온 문장을 찾아요.",
+       "explain": "My cap is in the box.라고 했으니 모자는 상자 안에 있어요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물음에 답하세요. Jina: Where's my cat?  Mom: It's under the table.  Jina: It's not there!  Mom: Look! It's on the sofa.  고양이는 지금 어디에 있나요?",
+       "choices": [
+        "상자 안",
+        "탁자 아래",
+        "의자 위",
+        "소파 위"
+       ],
+       "answer": "소파 위",
+       "hint": "탁자 아래에는 없다고 했어요. 마지막 말을 봐요.",
+       "explain": "탁자 아래에는 없었고, 엄마가 마지막에 It's on the sofa.라고 했으니 소파 위에 있어요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 어색한 대화는 무엇일까요?",
+       "choices": [
+        "A: Where's my cap? B: I want pizza.",
+        "A: Where is my ruler? B: It's in the bag.",
+        "A: Where's my eraser? B: It's under the desk.",
+        "A: Where's my cap? B: It's on the chair."
+       ],
+       "answer": "A: Where's my cap? B: I want pizza.",
+       "hint": "위치를 물었는데 위치를 말하지 않은 대답을 찾아요.",
+       "explain": "Where's my cap?은 위치를 묻는 말인데 '나는 피자를 원해.'라고 대답했으니 어색해요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "on(위), in(안), under(아래)를 헷갈리지 않아요. 물건이 어디에 닿아 있는지, 안에 들어 있는지 생각해요.",
+    "Where로 묻는 말에 Yes나 No로 대답하지 않아요. It's on the desk.처럼 위치를 말해요.",
+    "It's를 Its로 쓰지 않아요. It is를 줄인 말이라 따옴표가 꼭 있어야 해요."
+   ]
+  },
+  {
+   "topicId": "e41-6-2",
+   "title": "모른다고 말하기",
+   "goal": "물건의 위치나 질문의 답을 모를 때 I don't know.나 I'm not sure.로 알맞게 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "질문의 답을 모를 때는 \"I don't know.\"(나는 몰라.)라고 해요.",
+      "더 부드럽게 말하고 싶으면 앞에 Sorry를 붙여 \"Sorry, I don't know.\"(미안, 모르겠어.)라고 해요."
+     ],
+     "example": {
+      "q": "친구가 \"Where is my eraser?\" 하고 물었는데 지우개가 어디 있는지 몰라요. 어떻게 대답할까요?",
+      "steps": [
+       "모를 때는 I don't know.라고 해요.",
+       "미안한 마음을 담아 Sorry를 붙여도 좋아요."
+      ],
+      "a": "Sorry, I don't know."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "I don't know.의 뜻은 무엇일까요?",
+       "choices": [
+        "나는 몰라.",
+        "나는 알아.",
+        "나는 싫어.",
+        "나는 좋아."
+       ],
+       "answer": "나는 몰라.",
+       "hint": "know는 '알다'예요. don't가 붙으면 어떻게 될까요?",
+       "explain": "know는 '알다', don't는 '~하지 않다'예요. 그래서 I don't know.는 '나는 몰라.'예요."
+      },
+      {
+       "kind": "choice",
+       "q": "친구가 물건이 어디 있는지 물었는데 나도 몰라요. 알맞은 대답은?",
+       "choices": [
+        "It's on the desk.",
+        "Sounds good.",
+        "I don't know.",
+        "Yes, please."
+       ],
+       "answer": "I don't know.",
+       "hint": "모른다고 말하는 대답을 찾아요.",
+       "explain": "모를 때는 I don't know.라고 해요. It's on the desk.는 위치를 알 때 하는 대답이에요."
+      },
+      {
+       "kind": "short",
+       "q": "'나는 몰라.'가 되도록 빈칸에 알맞은 말을 쓰세요. I ___ know.",
+       "answer": "don't",
+       "accept": [
+        "Don't",
+        "don’t",
+        "do not"
+       ],
+       "hint": "Do not을 줄인 말이에요.",
+       "explain": "I don't know.는 '나는 몰라.'라는 뜻이에요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "\"I'm not sure.\"(잘 모르겠어.)도 모를 때 쓰는 말이에요. 확실하지 않을 때 써요.",
+      "모른다고 할 때 주어는 나(I)예요. You don't know.라고 하면 '너는 몰라.'라는 뜻이 되니 조심해요."
+     ],
+     "example": {
+      "q": "A: Where is Tom?  B: I'm not sure. B는 Tom이 어디 있는지 알까요?",
+      "steps": [
+       "I'm not sure.는 '잘 모르겠어.'예요.",
+       "그러니 B는 Tom이 어디 있는지 잘 몰라요."
+      ],
+      "a": "잘 몰라요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Where's my eraser?  B: Sorry, ___ 빈칸에 알맞은 말은?",
+       "choices": [
+        "you don't know.",
+        "I'm fine.",
+        "I know.",
+        "I don't know."
+       ],
+       "answer": "I don't know.",
+       "hint": "Sorry 뒤에 모른다는 말이 와요.",
+       "explain": "Sorry, I don't know.는 '미안, 모르겠어.'예요. you don't know는 '너는 몰라'라는 뜻이라 맞지 않아요."
+      },
+      {
+       "kind": "choice",
+       "q": "I don't know.와 비슷한 뜻의 말은 무엇일까요?",
+       "choices": [
+        "That's great.",
+        "Here you are.",
+        "I'm sure.",
+        "I'm not sure."
+       ],
+       "answer": "I'm not sure.",
+       "hint": "not이 들어간 말을 살펴봐요.",
+       "explain": "I'm not sure.는 '잘 모르겠어.'라는 뜻으로 I don't know.와 비슷해요. I'm sure.는 '확실해.'라는 반대 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Where is Tom?  B: I don't know. 이 대화로 알 수 있는 것은?",
+       "choices": [
+        "B는 Tom을 처음 만났다.",
+        "B는 Tom이 아픈 것을 안다.",
+        "B는 Tom이 어디 있는지 모른다.",
+        "B는 Tom과 같이 있다."
+       ],
+       "answer": "B는 Tom이 어디 있는지 모른다.",
+       "hint": "A의 질문과 B의 대답을 함께 생각해요.",
+       "explain": "A가 Tom이 어디 있는지 물었고 B는 모른다고 했어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "모른다고 한 뒤에 도움이 되는 말을 덧붙이면 더 친절해요.",
+      "\"Is it on the sofa?\"(소파 위에 있니?)처럼 짐작해서 물어보거나, \"Let's look for it.\"(같이 찾아보자.)이라고 제안할 수 있어요."
+     ],
+     "example": {
+      "q": "A: Where's my cap?  B: I don't know. ___ (함께 찾아보자고 할 때)",
+      "steps": [
+       "모른다고 말한 뒤 같이 찾자고 제안해요.",
+       "'같이 ~하자'는 Let's, '찾다'는 look for예요."
+      ],
+      "a": "Let's look for it."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물음에 답하세요. A: Where's my cap?  B: I don't know. Is it in your bag?  A: No. Oh, it's under the desk!  모자는 어디에 있었나요?",
+       "choices": [
+        "책상 위",
+        "가방 안",
+        "책상 아래",
+        "의자 아래"
+       ],
+       "answer": "책상 아래",
+       "hint": "가방 안에는 없다고 했어요. A의 마지막 말을 봐요.",
+       "explain": "가방 안에는 없었고, A가 마지막에 it's under the desk!라고 했으니 책상 아래에 있었어요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Where's my ball?  B: I don't know. ___ 함께 찾아보자고 할 때 알맞은 말은?",
+       "choices": [
+        "It's my ball.",
+        "Let's look for it.",
+        "Good night.",
+        "Don't look."
+       ],
+       "answer": "Let's look for it.",
+       "hint": "'같이 ~하자'는 Let's로 시작해요.",
+       "explain": "Let's look for it.은 '같이 찾아보자.'라는 뜻이에요. Don't look.은 '보지 마.'라서 반대 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 어색한 대화는 무엇일까요?",
+       "choices": [
+        "A: Where's my cap? B: I don't know. It's on the desk.",
+        "A: Where's my bag? B: I don't know. Is it on the sofa?",
+        "A: Where is the ball? B: I'm not sure.",
+        "A: Where's Dad? B: Sorry, I don't know."
+       ],
+       "answer": "A: Where's my cap? B: I don't know. It's on the desk.",
+       "hint": "모른다고 해 놓고 위치를 딱 잘라 말한 대답을 찾아요.",
+       "explain": "I don't know.(몰라.)라고 한 뒤 바로 It's on the desk.(책상 위에 있어.)라고 하면 앞뒤가 맞지 않아요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "I don't know.를 I'm not know.처럼 쓰지 않아요. know 앞에는 don't를 써요.",
+    "모를 때 주어는 I예요. You don't know.는 '너는 몰라.'라는 다른 뜻이에요.",
+    "I'm sure.(확실해.)와 I'm not sure.(잘 모르겠어.)는 반대 뜻이에요. not을 꼭 확인해요."
+   ]
+  },
+  {
+   "topicId": "e41-6-3",
+   "title": "소리 /p/와 철자 p",
+   "goal": "/p/ 소리를 /b/, /f/ 소리와 구별해 듣고, 그 소리가 나는 철자 p를 찾아 쓸 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "철자 p는 두 입술을 꼭 붙였다가 '프' 하고 바람을 터뜨리며 내는 소리예요. 입 앞에 손바닥을 대면 바람이 느껴져요.",
+      "pig(돼지), pen(펜), pizza(피자), panda(판다)는 모두 /p/ 소리로 시작해요."
+     ],
+     "example": {
+      "q": "pig의 첫소리는 무엇이고, 어떤 철자로 쓸까요?",
+      "steps": [
+       "pig를 천천히 읽어요: 프-이-그.",
+       "첫소리는 /p/이고, 철자는 p예요."
+      ],
+      "a": "/p/, 철자 p"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "첫소리가 /p/인 낱말은 무엇일까요?",
+       "choices": [
+        "pig",
+        "dog",
+        "fan",
+        "big"
+       ],
+       "answer": "pig",
+       "hint": "두 입술을 붙였다가 바람을 터뜨리는 소리로 시작해요.",
+       "explain": "pig는 /p/ 소리로 시작해요. big은 목을 울리는 /b/, fan은 윗니를 아랫입술에 대는 /f/ 소리예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 철자 하나를 쓰세요. _en (펜)",
+       "answer": "p",
+       "accept": [
+        "P"
+       ],
+       "hint": "'프' 소리가 나는 철자예요.",
+       "explain": "펜은 pen이에요. p-e-n!"
+      },
+      {
+       "kind": "choice",
+       "q": "pizza(피자)의 첫 글자는 무엇일까요?",
+       "choices": [
+        "p",
+        "f",
+        "q",
+        "b"
+       ],
+       "answer": "p",
+       "hint": "/p/ 소리를 내는 철자를 골라요.",
+       "explain": "pizza는 p로 시작해요. 가운데에는 z가 두 개 있어요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "/p/ 소리는 낱말 끝에도 나와요. cap(모자), map(지도), cup(컵)처럼요.",
+      "끝소리 p는 입술을 꼭 다물며 짧게 끝나요. 끝까지 들어야 cap(모자)과 cat(고양이)을 구별할 수 있어요."
+     ],
+     "example": {
+      "q": "cap에서 /p/ 소리는 처음과 끝 중 어디에 있을까요?",
+      "steps": [
+       "cap을 나누어 읽어요: c-a-p.",
+       "p가 마지막에 있으니 끝소리예요."
+      ],
+      "a": "끝"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "/p/ 소리가 낱말 끝에 있는 것은 무엇일까요?",
+       "choices": [
+        "pig",
+        "pink",
+        "cap",
+        "pen"
+       ],
+       "answer": "cap",
+       "hint": "마지막 소리를 들어 봐요.",
+       "explain": "cap은 끝이 p예요. 나머지는 모두 p로 시작해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 철자 하나를 쓰세요. ma_ (지도)",
+       "answer": "p",
+       "accept": [
+        "P"
+       ],
+       "hint": "입술을 꼭 다물며 끝나는 소리예요.",
+       "explain": "지도는 map이에요. 끝소리 /p/를 p로 써요."
+      },
+      {
+       "kind": "choice",
+       "q": "/p/ 소리가 들어 있지 않은 낱말은 무엇일까요?",
+       "choices": [
+        "map",
+        "cup",
+        "pen",
+        "bag"
+       ],
+       "answer": "bag",
+       "hint": "p와 b를 잘 구별해 봐요.",
+       "explain": "bag(가방)은 b로 시작해서 /b/ 소리가 나요. cup, pen, map에는 모두 /p/ 소리가 있어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "p가 두 개 나란히 있는 pp는 /p/ 소리 하나로 읽어요. puppy(강아지)는 처음의 p와 가운데의 pp에서 /p/ 소리가 두 번 나요.",
+      "첫소리 하나만 바꾸면 새 낱말이 돼요. fan(선풍기)의 f를 p로 바꾸면 pan(프라이팬)이 돼요."
+     ],
+     "example": {
+      "q": "puppy에는 /p/ 소리가 몇 번 나올까요?",
+      "steps": [
+       "puppy를 소리로 나누어요: 프-어-프-이.",
+       "처음에 한 번, 가운데 pp에서 한 번 나요."
+      ],
+      "a": "2번"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "/p/ 소리가 두 번 들어 있는 낱말은 무엇일까요?",
+       "choices": [
+        "pen",
+        "puppy",
+        "cap",
+        "pig"
+       ],
+       "answer": "puppy",
+       "hint": "처음과 가운데를 모두 확인해요.",
+       "explain": "puppy는 처음의 p와 가운데의 pp에서 /p/ 소리가 두 번 나요. 나머지는 한 번씩이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "fan의 첫소리를 /p/로 바꾸면 어떤 낱말이 될까요?",
+       "choices": [
+        "can",
+        "pan",
+        "ban",
+        "man"
+       ],
+       "answer": "pan",
+       "hint": "f 자리에 p를 넣어 봐요.",
+       "explain": "fan의 f를 p로 바꾸면 pan이 돼요. ban은 /b/, can은 /k/, man은 /m/으로 시작해요."
+      },
+      {
+       "kind": "short",
+       "q": "세 낱말의 빈칸에 공통으로 들어갈 철자 하나를 쓰세요. _ig, ca_, _ink",
+       "answer": "p",
+       "accept": [
+        "P"
+       ],
+       "hint": "돼지, 모자, 분홍색을 영어로 떠올려 봐요.",
+       "explain": "pig, cap, pink에는 모두 p가 들어가요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "/p/와 /f/를 헷갈리지 않아요. p는 두 입술을 붙였다 떼고, f는 윗니를 아랫입술에 살짝 대요.",
+    "/p/와 /b/를 헷갈리지 않아요. p는 목이 울리지 않고 바람이 세게 나와요.",
+    "끝소리 p를 빼먹으면 cap과 cat을 구별할 수 없어요. 끝까지 입술을 다물어 소리 내요."
+   ]
+  }
+ ]
+}

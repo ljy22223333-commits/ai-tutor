@@ -1,0 +1,337 @@
+{
+ "unitId": "e61-6",
+ "topics": [
+  {
+   "topicId": "e61-6-1",
+   "title": "이유 묻고 답하기",
+   "goal": "Why ~?로 까닭을 묻고 Because ~.로 까닭을 답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "까닭을 물을 때는 Why로 시작해요. Why are you happy?(너는 왜 기분이 좋니?)",
+      "대답은 Because ~.(왜냐하면 ~이기 때문이야.)로 해요. Because it's my birthday.(내 생일이기 때문이야.)",
+      "Why는 '왜', Because는 '왜냐하면'이에요. 짝으로 기억해요."
+     ],
+     "example": {
+      "q": "A: ( ) are you sad? B: Because I lost my cap. 빈칸에 알맞은 낱말은 무엇일까요?",
+      "steps": [
+       "대답이 Because로 시작해요.",
+       "까닭을 묻는 말은 Why예요."
+      ],
+      "a": "Why"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Why are you happy? B: ________ 대답으로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "Yes, I am.",
+        "Because I got a new bike.",
+        "I'm twelve.",
+        "It's on Monday."
+       ],
+       "answer": "Because I got a new bike.",
+       "hint": "Why로 물으면 까닭을 말해요.",
+       "explain": "Why 질문에는 Because로 까닭을 말해요. '새 자전거가 생겼기 때문이야.'가 알맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "Because의 뜻은 무엇일까요?",
+       "choices": [
+        "그래서",
+        "그런데",
+        "왜냐하면",
+        "그리고"
+       ],
+       "answer": "왜냐하면",
+       "hint": "Why(왜)에 대한 대답을 시작하는 말이에요.",
+       "explain": "Because는 '왜냐하면, ~이기 때문에'라는 뜻이에요. '그래서'는 so, '그리고'는 and예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: Why are you tired? B: ( ) I didn't sleep well.",
+       "answer": "Because",
+       "accept": [],
+       "hint": "까닭을 말할 때 시작하는 낱말이에요. B로 시작해요.",
+       "explain": "'잠을 잘 못 잤기 때문이야.'라고 까닭을 말하니까 Because를 써요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "Why do you like ~?(왜 ~을 좋아하니?)처럼 좋아하는 까닭도 물을 수 있어요. Because it's fun.",
+      "Because 뒤에는 '누가 + 어떠하다/무엇을 하다'가 다 들어간 문장을 써요. Because I like animals.",
+      "다른 사람에 대해 물을 때는 Why is he ~?나 Why does she ~?를 써요."
+     ],
+     "example": {
+      "q": "A: Why do you like summer? B: Because I can ( ) in the sea. (바다에서 수영할 수 있어서) 빈칸에 알맞은 낱말은?",
+      "steps": [
+       "'수영하다'는 swim이에요.",
+       "can 뒤에는 동사의 원래 모양을 써요."
+      ],
+      "a": "swim"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Why do you like winter? B: ________ 가장 알맞은 대답은 무엇일까요?",
+       "choices": [
+        "Because it's very hot.",
+        "Because I can swim in the sea.",
+        "Because I can make a snowman.",
+        "Because flowers bloom."
+       ],
+       "answer": "Because I can make a snowman.",
+       "hint": "겨울에만 할 수 있는 일을 떠올려 보세요.",
+       "explain": "겨울에는 눈사람(snowman)을 만들 수 있어요. 덥거나 바다에서 수영하는 것은 여름, 꽃이 피는 것은 봄과 어울려요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Why is Jiho angry? B: ________ 가장 알맞은 대답은 무엇일까요?",
+       "choices": [
+        "Because he got a gift.",
+        "Because his brother broke his robot.",
+        "Because he won the game.",
+        "Because it's his birthday."
+       ],
+       "answer": "Because his brother broke his robot.",
+       "hint": "화가 날 만한 일을 찾아보세요.",
+       "explain": "동생(형)이 자기 로봇을 망가뜨렸다면 화가 날 거예요. 나머지는 기분이 좋아지는 일이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: Why ( ) you like science? B: Because it's interesting.",
+       "answer": "do",
+       "accept": [],
+       "hint": "like는 일반동사예요. you와 함께 질문을 만드는 낱말이에요.",
+       "explain": "일반동사 like가 있는 질문은 Why do you like ~?로 만들어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "질문이 무엇을 묻는지에 따라 알맞은 까닭이 달라요. 기분이 좋은 까닭인지, 늦은 까닭인지 질문을 꼭 확인해요.",
+      "글에서는 I'm happy because ~.처럼 한 문장으로 이어 써요.",
+      "so(그래서)는 because와 방향이 반대예요. '까닭, so 결과' / '결과 because 까닭'."
+     ],
+     "example": {
+      "q": "'I was sick. So I stayed home.'을 because를 써서 바꾸면 빈칸에 무엇이 들어갈까요? I stayed home ( ) I was sick.",
+      "steps": [
+       "아팠던 것이 집에 있었던 까닭이에요.",
+       "까닭 앞에 because를 써요."
+      ],
+      "a": "because"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Why were you late for school? B: ________ 가장 알맞은 대답은 무엇일까요?",
+       "choices": [
+        "Because I like school.",
+        "Because I'm in the sixth grade.",
+        "Because school is near my house.",
+        "Because I got up late."
+       ],
+       "answer": "Because I got up late.",
+       "hint": "늦은 까닭이 될 수 있는 것을 골라요.",
+       "explain": "늦게 일어났기 때문에 학교에 늦을 수 있어요. 학교가 집에서 가깝다면 늦을 까닭이 되지 않아요."
+      },
+      {
+       "kind": "choice",
+       "q": "빈칸에 알맞은 말은 무엇일까요? It was very cold, ________ I wore a thick coat.",
+       "choices": [
+        "because",
+        "so",
+        "but",
+        "or"
+       ],
+       "answer": "so",
+       "hint": "앞이 까닭이고 뒤가 결과예요.",
+       "explain": "'매우 추웠어요. 그래서 두꺼운 코트를 입었어요.' 앞이 까닭, 뒤가 결과라서 so(그래서)를 써요."
+      },
+      {
+       "kind": "short",
+       "q": "두 문장을 한 문장으로 이을 때 빈칸에 알맞은 낱말을 쓰세요. I'm excited. I'm going to the zoo tomorrow. → I'm excited ( ) I'm going to the zoo tomorrow.",
+       "answer": "because",
+       "accept": [],
+       "hint": "뒤 문장이 신나는 까닭이에요.",
+       "explain": "내일 동물원에 가는 것이 신나는 까닭이라서 because로 이어요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "Why로 물었는데 Yes, I am.처럼 답하기 쉬워요. Why 질문에는 Because로 까닭을 말해요.",
+    "because와 so를 바꿔 쓰기 쉬워요. because 뒤에는 까닭, so 뒤에는 결과가 와요.",
+    "because를 becuase, becaus로 쓰지 않도록 철자를 확인해요."
+   ]
+  },
+  {
+   "topicId": "e61-6-2",
+   "title": "감정과 까닭 표현하기",
+   "goal": "happy, sad, worried 같은 감정을 나타내는 말을 쓰고, because로 그 까닭을 함께 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "감정을 나타내는 말: happy(기쁜), sad(슬픈), angry(화난), tired(피곤한), scared(무서워하는), excited(신이 난).",
+      "내 기분을 말할 때는 I'm ~.이라고 해요. I'm excited.(나는 신이 나요.)",
+      "친구의 기분을 물을 때는 How do you feel?(기분이 어때?)이라고 해요."
+     ],
+     "example": {
+      "q": "'나는 슬퍼요.'가 되도록 빈칸을 채우세요. I'm ( ).",
+      "steps": [
+       "'슬픈'은 sad예요."
+      ],
+      "a": "sad"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "angry의 뜻은 무엇일까요?",
+       "choices": [
+        "기쁜",
+        "화난",
+        "피곤한",
+        "신이 난"
+       ],
+       "answer": "화난",
+       "hint": "얼굴이 빨개지고 소리를 지르고 싶을 때의 기분이에요.",
+       "explain": "angry는 '화난'이에요. 기쁜은 happy, 피곤한은 tired, 신이 난은 excited예요."
+      },
+      {
+       "kind": "choice",
+       "q": "생일 선물을 받은 친구의 기분으로 가장 알맞은 것은 무엇일까요?",
+       "choices": [
+        "I'm sad.",
+        "I'm angry.",
+        "I'm happy.",
+        "I'm scared."
+       ],
+       "answer": "I'm happy.",
+       "hint": "선물을 받으면 어떤 기분이 들까요?",
+       "explain": "선물을 받으면 기분이 좋아요. 그래서 I'm happy.가 알맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. I'm ( ). I want to go to bed. (나는 피곤해요.)",
+       "answer": "tired",
+       "accept": [],
+       "hint": "t로 시작하고, 자고 싶을 때의 기분이에요.",
+       "explain": "'피곤한'은 tired예요. I'm tired.는 '나는 피곤해요.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "감정 + because + 까닭으로 한 문장을 만들어요. I'm sad because my friend moved away.(친구가 이사 가서 슬퍼요.)",
+      "worried(걱정되는), nervous(긴장되는), surprised(놀란), bored(지루해하는)도 자주 써요.",
+      "다른 사람의 감정은 He is ~., She is ~.로 말해요."
+     ],
+     "example": {
+      "q": "'시험이 있어서 걱정돼요.'가 되도록 빈칸을 채우세요. I'm ( ) because I have a test.",
+      "steps": [
+       "'걱정되는'은 worried예요."
+      ],
+      "a": "worried"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "I'm nervous because I have a piano contest today.의 뜻은 무엇일까요?",
+       "choices": [
+        "오늘 피아노 대회가 있어서 신이 나요.",
+        "오늘 피아노 대회가 끝나서 기뻐요.",
+        "오늘 피아노 대회가 없어서 지루해요.",
+        "오늘 피아노 대회가 있어서 긴장돼요."
+       ],
+       "answer": "오늘 피아노 대회가 있어서 긴장돼요.",
+       "hint": "nervous가 어떤 기분인지 떠올려 보세요.",
+       "explain": "nervous는 '긴장되는'이에요. because 뒤는 '오늘 피아노 대회가 있어서'라는 까닭이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "빈칸에 가장 알맞은 감정은 무엇일까요? I'm ________ because I lost my favorite pen.",
+       "choices": [
+        "excited",
+        "happy",
+        "sad",
+        "hungry"
+       ],
+       "answer": "sad",
+       "hint": "가장 아끼는 펜을 잃어버리면 어떤 기분일까요?",
+       "explain": "아끼는 펜을 잃어버리면 슬퍼요. 그래서 sad가 알맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. I'm ( ). There's nothing to do. (나는 지루해요.)",
+       "answer": "bored",
+       "accept": [],
+       "hint": "b로 시작해요. -ed로 끝나요.",
+       "explain": "내가 지루하다고 느낄 때는 I'm bored.라고 해요. I'm boring.은 '나는 지루한 사람이에요.'라는 뜻이 돼요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "같은 일에도 사람마다 느끼는 감정이 다를 수 있어요. 글쓴이가 쓴 까닭을 근거로 감정을 골라요.",
+      "감정이 바뀌는 글도 있어요. 처음 감정과 나중 감정을 나누어 찾아봐요.",
+      "친구의 감정에 맞게 대답해 줘요. 좋은 일에는 That's great!(잘됐다!), 속상한 일에는 Cheer up!(힘내!)"
+     ],
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. 글쓴이의 감정은 어떻게 바뀌었을까요?",
+       "passage": "Yesterday was my first day at a new school. In the morning, I was very nervous. I didn't know anyone. But at lunch, a girl named Sena talked to me. She was very kind. We played together after lunch. Now I'm happy because I have a new friend.",
+       "choices": [
+        "nervous → happy",
+        "happy → nervous",
+        "sad → angry",
+        "excited → bored"
+       ],
+       "answer": "nervous → happy",
+       "hint": "아침의 기분과 지금의 기분을 찾아보세요.",
+       "explain": "아침에는 nervous(긴장한)였고, 새 친구가 생긴 지금은 happy(기쁜)예요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. 글쓴이가 아침에 긴장한 까닭은 무엇일까요?",
+       "passage": "Yesterday was my first day at a new school. In the morning, I was very nervous. I didn't know anyone. But at lunch, a girl named Sena talked to me. She was very kind. We played together after lunch. Now I'm happy because I have a new friend.",
+       "choices": [
+        "점심을 못 먹어서",
+        "시험이 있어서",
+        "길을 잃어서",
+        "아는 사람이 아무도 없어서"
+       ],
+       "answer": "아는 사람이 아무도 없어서",
+       "hint": "nervous 바로 다음 문장을 읽어 보세요.",
+       "explain": "I didn't know anyone.은 '나는 아무도 몰랐어요.'라는 뜻이에요. 새 학교에서 아는 사람이 없어서 긴장했어요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: I won first prize in the drawing contest! B: ________ 빈칸에 가장 알맞은 말은 무엇일까요?",
+       "choices": [
+        "Cheer up!",
+        "That's too bad.",
+        "That's great!",
+        "I'm sorry to hear that."
+       ],
+       "answer": "That's great!",
+       "hint": "그림 대회에서 1등을 했다는 좋은 소식이에요.",
+       "explain": "좋은 소식에는 That's great!(잘됐다!)라고 함께 기뻐해요. 나머지는 속상한 일에 하는 말이에요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "I'm boring.과 I'm bored.를 헷갈리기 쉬워요. 내가 지루하다고 느낄 때는 bored예요.",
+    "감정 낱말만 보고 답하지 말고, because 뒤의 까닭이 그 감정과 어울리는지 확인해요."
+   ]
+  }
+ ]
+}

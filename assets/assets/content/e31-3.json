@@ -1,0 +1,357 @@
+{
+ "unitId": "e31-3",
+ "topics": [
+  {
+   "topicId": "e31-3-1",
+   "title": "무엇인지 묻고 답하기",
+   "goal": "물건을 가리키며 What's this?로 묻고 It's a ~.로 답하고, Is it a ~?에 예, 아니요로 답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "무엇인지 궁금한 물건을 가리키며 \"What's this?\"(이것은 뭐니?)라고 물어요.",
+      "대답은 \"It's a 물건 이름.\"이라고 해요. \"It's a ball.\"은 '그것은 공이야.'라는 뜻이에요.",
+      "this는 '이것', it은 '그것'이라는 뜻이에요."
+     ],
+     "example": {
+      "q": "A: What's this?  B: ___ (공이에요.)",
+      "steps": [
+       "공은 영어로 ball이에요.",
+       "It's a 뒤에 ball을 넣어요."
+      ],
+      "a": "It's a ball."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "물건이 무엇인지 물을 때 쓰는 말은 무엇일까요?",
+       "choices": [
+        "What's your name?",
+        "What's this?",
+        "How are you?",
+        "Hello."
+       ],
+       "answer": "What's this?",
+       "hint": "this는 '이것'이라는 뜻이에요.",
+       "explain": "What's this?는 '이것은 뭐니?'라는 뜻이에요. What's your name?은 이름을 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: What's this?  B: ___ (책이에요.)",
+       "choices": [
+        "It's a bag.",
+        "I'm a book.",
+        "It's a book.",
+        "I'm fine."
+       ],
+       "answer": "It's a book.",
+       "hint": "물건을 말할 때는 It's a로 시작해요. '책'은 영어로 무엇일까요?",
+       "explain": "책은 book이니 It's a book.이 알맞아요. bag은 가방이고, I'm은 '나는'이라는 뜻이라 물건에는 쓰지 않아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. What's ___? (이것은 뭐니?)",
+       "answer": "this",
+       "accept": [
+        "This"
+       ],
+       "hint": "'이것'을 뜻하는 낱말이에요.",
+       "explain": "What's this?는 '이것은 뭐니?'라는 뜻이에요. this는 '이것'이에요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "무엇인지 짐작이 갈 때는 \"Is it a ~?\"(그것은 ~이니?)라고 물어요.",
+      "맞으면 \"Yes, it is.\", 틀리면 \"No, it isn't.\"라고 대답해요.",
+      "isn't는 is not을 줄인 말이에요."
+     ],
+     "example": {
+      "q": "A: Is it a cat?  B: ___ (사실은 개예요.)",
+      "steps": [
+       "고양이(cat)가 아니라 개예요.",
+       "아니라고 할 때는 No, it isn't.라고 해요.",
+       "이어서 It's a dog.라고 진짜 이름을 알려 줄 수 있어요."
+      ],
+      "a": "No, it isn't."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Is it a robot?  B: Yes, ___",
+       "choices": [
+        "it isn't.",
+        "I am.",
+        "it's.",
+        "it is."
+       ],
+       "answer": "it is.",
+       "hint": "Is it으로 물었으니 it으로 대답해요. Yes 뒤에는 '맞다'는 말이 와요.",
+       "explain": "Is it a ~?에 맞다고 할 때는 Yes, it is.라고 해요. Yes, it's.처럼 줄인 말로 끝내지 않아요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Is it a cup?  B: ___ It's a cap.",
+       "choices": [
+        "No, it isn't.",
+        "Yes, it is.",
+        "Yes, I am.",
+        "No, I'm not."
+       ],
+       "answer": "No, it isn't.",
+       "hint": "B는 그것이 cap(모자)이라고 했어요. cup이 맞나요?",
+       "explain": "cup(컵)이 아니라 cap(모자)이니 '아니, 그렇지 않아.'라는 뜻의 No, it isn't.가 알맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "is not을 줄여 쓰세요. No, it ___.",
+       "answer": "isn't",
+       "accept": [
+        "isn’t"
+       ],
+       "hint": "not의 o 자리에 따옴표(')를 넣어요.",
+       "explain": "is not을 줄이면 isn't예요. No, it isn't.는 '아니, 그렇지 않아.'라는 뜻이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "대화의 앞뒤를 읽으면 물건이 무엇인지 알 수 있어요.",
+      "\"No, it isn't.\" 다음에는 보통 \"It's a ~.\"로 진짜 이름을 알려 줘요.",
+      "What's this?에는 이름으로, Is it a ~?에는 Yes나 No로 대답해요. 질문에 따라 대답이 달라요."
+     ],
+     "example": {
+      "q": "A: What's this? Is it a pencil?  B: No, it isn't. It's a crayon.  이 물건은 무엇일까요?",
+      "steps": [
+       "pencil(연필)이냐고 물었는데 No라고 했어요.",
+       "이어서 It's a crayon.이라고 진짜 이름을 말했어요."
+      ],
+      "a": "crayon(크레용)"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물건이 무엇인지 고르세요.  A: Is it a ball?  B: No, it isn't.  A: Is it a doll?  B: Yes, it is.",
+       "choices": [
+        "공",
+        "로봇",
+        "상자",
+        "인형"
+       ],
+       "answer": "인형",
+       "hint": "B가 Yes, it is.라고 대답한 것이 무엇이었는지 찾아요.",
+       "explain": "ball(공)에는 No, doll(인형)에는 Yes라고 했어요. 그래서 물건은 인형이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 어색한 대화는 무엇일까요?",
+       "choices": [
+        "A: Is it a bag?  B: No, it isn't.",
+        "A: What's this?  B: Yes, it is.",
+        "A: What's this?  B: It's a box.",
+        "A: Is it a cap?  B: Yes, it is."
+       ],
+       "answer": "A: What's this?  B: Yes, it is.",
+       "hint": "What's this?에 Yes나 No로 대답할 수 있을까요?",
+       "explain": "What's this?는 무엇인지 묻는 말이라 It's a ~.로 이름을 말해야 해요. Yes, it is.로 대답하면 어색해요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: ___  B: It's a robot.  빈칸에 알맞은 말은 무엇일까요?",
+       "choices": [
+        "Is it a robot?",
+        "What's your name?",
+        "What's this?",
+        "How are you?"
+       ],
+       "answer": "What's this?",
+       "hint": "B는 물건의 이름을 알려 줬어요. Is it a robot?이었다면 어떻게 대답했을까요?",
+       "explain": "물건 이름을 알려 주는 It's a robot.은 What's this?의 대답이에요. Is it a robot?에는 Yes, it is.로 대답해요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "Is it a ~?에 Yes, I am.이라고 하지 않아요. it으로 물었으니 Yes, it is.로 답해요.",
+    "What's this?에 Yes나 No로 대답하지 않아요. It's a ~.로 물건 이름을 말해요.",
+    "Yes, it's.처럼 줄인 말로 끝내지 않아요. Yes, it is.라고 해요."
+   ]
+  },
+  {
+   "topicId": "e31-3-2",
+   "title": "물건 이름 낱말 익히기",
+   "goal": "교실과 집에 있는 물건의 영어 이름을 알고, 뜻과 철자를 맞게 연결할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "우리 주변 물건의 영어 이름을 알아봐요. ball은 공, book은 책, bag은 가방이에요.",
+      "box는 상자, cup은 컵, doll은 인형, robot은 로봇이에요.",
+      "낱말을 소리 내어 읽으며 뜻을 함께 떠올리면 잘 기억돼요."
+     ],
+     "example": {
+      "q": "'가방'을 영어로 무엇이라고 할까요?",
+      "steps": [
+       "가방은 책을 넣어 메고 다니는 물건이에요.",
+       "영어로 b-a-g, bag이에요."
+      ],
+      "a": "bag"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "book의 뜻은 무엇일까요?",
+       "choices": [
+        "책",
+        "공",
+        "가방",
+        "상자"
+       ],
+       "answer": "책",
+       "hint": "읽을 때 펼치는 물건이에요.",
+       "explain": "book은 책이에요. 공은 ball, 가방은 bag, 상자는 box예요."
+      },
+      {
+       "kind": "choice",
+       "q": "'인형'을 뜻하는 낱말은 무엇일까요?",
+       "choices": [
+        "ball",
+        "doll",
+        "desk",
+        "cup"
+       ],
+       "answer": "doll",
+       "hint": "d로 시작하고 l이 두 개 있는 낱말이에요.",
+       "explain": "인형은 doll이에요. ball(공)도 끝이 -all로 비슷하게 생겼지만 뜻이 달라요."
+      },
+      {
+       "kind": "short",
+       "q": "'상자'를 영어로 쓰세요.",
+       "answer": "box",
+       "accept": [
+        "Box"
+       ],
+       "hint": "b로 시작하는 세 글자 낱말이에요.",
+       "explain": "상자는 box예요. b-o-x, 세 글자로 써요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "모양이 비슷한 낱말을 조심해요. cap(모자)과 cup(컵)은 가운데 글자 하나만 달라요.",
+      "bag(가방)과 bed(침대), ball(공)과 doll(인형)도 비슷해 보여요. 한 글자씩 꼼꼼히 읽어요.",
+      "desk는 책상, chair는 의자예요."
+     ],
+     "example": {
+      "q": "cap과 cup은 어느 글자가 다를까요?",
+      "steps": [
+       "c-a-p과 c-u-p을 한 글자씩 비교해요.",
+       "첫 글자와 끝 글자는 같고, 가운데 글자만 a와 u로 달라요."
+      ],
+      "a": "가운데 글자(cap은 a, cup은 u)"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'모자'를 뜻하는 낱말은 무엇일까요?",
+       "choices": [
+        "cap",
+        "cup",
+        "cat",
+        "bag"
+       ],
+       "answer": "cap",
+       "hint": "가운데 글자가 a인지 u인지 잘 봐요.",
+       "explain": "모자는 cap이에요. cup은 컵, cat은 고양이, bag은 가방이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 글자 하나를 쓰세요. b_g (가방)",
+       "answer": "a",
+       "accept": [
+        "A"
+       ],
+       "hint": "cat, hat과 가운데 소리가 같아요.",
+       "explain": "가방은 bag이에요. 가운데에 a가 들어가요."
+      },
+      {
+       "kind": "choice",
+       "q": "낱말과 뜻이 바르게 짝지어지지 않은 것은 무엇일까요?",
+       "choices": [
+        "ball - 공",
+        "cup - 컵",
+        "desk - 의자",
+        "robot - 로봇"
+       ],
+       "answer": "desk - 의자",
+       "hint": "desk와 chair 중 어느 것이 앉는 물건일까요?",
+       "explain": "desk는 책상이에요. 의자는 chair예요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "물건의 쓰임을 듣고 어떤 물건인지 맞힐 수 있어요. 앉을 때 쓰는 것은 chair, 물을 마실 때 쓰는 것은 cup이에요.",
+      "같은 무리의 낱말끼리 묶어 보면 기억하기 쉬워요. 장난감에는 ball, doll, robot이 있어요.",
+      "철자 하나만 틀려도 다른 낱말이 되거나 없는 낱말이 돼요. 끝까지 확인해요."
+     ],
+     "example": {
+      "q": "수수께끼예요. 책과 연필을 넣어 메고 학교에 가요. 무엇일까요?",
+      "steps": [
+       "책과 연필을 넣는 물건이에요.",
+       "메고 다니는 물건은 가방, bag이에요."
+      ],
+      "a": "bag"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "장난감이 아닌 것은 무엇일까요?",
+       "choices": [
+        "ball",
+        "doll",
+        "robot",
+        "desk"
+       ],
+       "answer": "desk",
+       "hint": "가지고 노는 물건이 아닌 것을 찾아요.",
+       "explain": "ball(공), doll(인형), robot(로봇)은 장난감이에요. desk(책상)는 공부할 때 쓰는 가구예요."
+      },
+      {
+       "kind": "short",
+       "q": "철자가 틀린 낱말이에요. 바르게 고쳐 쓰세요. dool (인형)",
+       "answer": "doll",
+       "accept": [
+        "Doll"
+       ],
+       "hint": "o는 하나, l은 두 개예요.",
+       "explain": "인형은 d-o-l-l, doll이에요. o가 아니라 l이 두 개예요."
+      },
+      {
+       "kind": "choice",
+       "q": "수수께끼예요. It's a ___. I sit on it. (나는 그 위에 앉아요.)  빈칸에 알맞은 낱말은?",
+       "choices": [
+        "cup",
+        "book",
+        "cap",
+        "chair"
+       ],
+       "answer": "chair",
+       "hint": "sit은 '앉다'라는 뜻이에요.",
+       "explain": "그 위에 앉는 물건은 chair(의자)예요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "cap(모자)과 cup(컵)을 헷갈리지 않아요. 가운데 글자 a와 u를 꼭 확인해요.",
+    "ball과 doll은 끝에 l이 두 개예요. bal, dol로 쓰지 않아요.",
+    "book은 o가 두 개예요. bok로 쓰지 않아요."
+   ]
+  }
+ ]
+}

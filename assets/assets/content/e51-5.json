@@ -1,0 +1,371 @@
+{
+ "unitId": "e51-5",
+ "topics": [
+  {
+   "topicId": "e51-5-1",
+   "title": "함께 하자고 제안하기",
+   "goal": "Let's ~. / How about ~?로 함께 하자고 제안하고, 제안에 알맞게 대답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "친구에게 '우리 같이 ~하자'라고 할 때는 Let's 다음에 동사를 붙여요. Let's go shopping.(쇼핑하러 가자.)",
+      "좋다고 할 때는 Okay. / Sounds good.(좋아.) / Good idea.(좋은 생각이야.)라고 해요.",
+      "안 된다고 할 때는 Sorry, I can't.(미안, 난 안 돼.)라고 해요."
+     ],
+     "example": {
+      "q": "'축구하자.'를 영어로 말해 보세요. (축구하다: play soccer)",
+      "steps": [
+       "'같이 ~하자'는 Let's ~.예요.",
+       "뒤에 play soccer를 붙여요.",
+       "Let's play soccer."
+      ],
+      "a": "Let's play soccer."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'같이 쇼핑하러 가자.'를 바르게 쓴 것을 고르세요.",
+       "choices": [
+        "Let's goes shopping.",
+        "Let's going shopping.",
+        "Let's go shopping.",
+        "Let go shopping."
+       ],
+       "answer": "Let's go shopping.",
+       "hint": "Let's 뒤에는 동사의 원래 모양이 와요.",
+       "explain": "Let's 뒤에는 동사 원래 모양을 써서 Let's go shopping.이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "제안을 받아들이는 말이 아닌 것을 고르세요.",
+       "choices": [
+        "Sorry, I can't.",
+        "Sounds good.",
+        "Okay.",
+        "Good idea."
+       ],
+       "answer": "Sorry, I can't.",
+       "hint": "'미안'이라는 말이 들어간 대답은 어떤 뜻일까요?",
+       "explain": "Sorry, I can't.는 '미안, 난 안 돼.'라는 거절이에요. 나머지는 모두 '좋아'라는 뜻이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\n______ play badminton. (배드민턴 치자.)",
+       "answer": "Let's",
+       "accept": [
+        "let's",
+        "Let us"
+       ],
+       "hint": "'우리 ~하자'를 뜻하는 줄임말이에요.",
+       "explain": "'같이 ~하자'는 Let's(Let us의 줄임말)로 시작해요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "How about ~?(~하는 게 어때?)으로도 제안할 수 있어요. How about going shopping?처럼 How about 뒤에는 동사에 ing를 붙여요.",
+      "Why don't we ~?(우리 ~하는 게 어때?)도 제안하는 말이에요. Why don't we go to the market?",
+      "거절할 때는 이유를 말해 주면 좋아요. Sorry, I can't. I have to visit my grandma.(할머니 댁에 가야 해.)"
+     ],
+     "example": {
+      "q": "How about ______ a movie? (영화 보는 게 어때? 보다: watch) 빈칸은?",
+      "steps": [
+       "How about 뒤에는 동사에 ing를 붙여요.",
+       "watch + ing = watching",
+       "How about watching a movie?"
+      ],
+      "a": "watching"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "How about ______ to the bookstore? 빈칸에 알맞은 것을 고르세요.",
+       "choices": [
+        "to go",
+        "going",
+        "goes",
+        "go"
+       ],
+       "answer": "going",
+       "hint": "How about 뒤에 오는 동사의 모양을 떠올려요.",
+       "explain": "How about 뒤에는 동사에 ing를 붙여서 going을 써요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Let's go shopping this Saturday.\nB: Sorry, I can't. ______\n빈칸에 알맞은 말을 고르세요.",
+       "choices": [
+        "I like shopping.",
+        "I have a piano lesson.",
+        "Sounds great.",
+        "Let's go together."
+       ],
+       "answer": "I have a piano lesson.",
+       "hint": "거절한 뒤에는 그 이유가 이어져요.",
+       "explain": "Sorry, I can't. 뒤에 '피아노 수업이 있어.'라는 이유가 오는 것이 자연스러워요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nWhy ______ we go to the park? (우리 공원에 가는 게 어때?)",
+       "answer": "don't",
+       "accept": [
+        "dont",
+        "Don't",
+        "do not"
+       ],
+       "hint": "Why ______ we ~?는 제안하는 표현이에요. do not의 줄임말이에요.",
+       "explain": "Why don't we ~?는 '우리 ~하는 게 어때?'라는 제안 표현이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "대화를 읽고 누가 무엇을 제안했고, 상대가 받아들였는지 거절했는지 알아봐요.",
+      "거절한 뒤에 다른 것을 제안할 수도 있어요. Sorry, I can't go today. How about tomorrow?(오늘은 안 돼. 내일 어때?)"
+     ],
+     "example": {
+      "q": "A: Let's go swimming today. B: Sorry, I can't. How about Sunday? B는 어떻게 했나요?",
+      "steps": [
+       "B는 Sorry, I can't.로 오늘은 거절했어요.",
+       "How about Sunday?로 일요일을 새로 제안했어요."
+      ],
+      "a": "오늘은 거절하고 일요일에 가자고 제안했어요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "passage": "Dana: Let's go shopping for Mom's birthday gift.\nEric: Good idea! How about this afternoon?\nDana: Sorry, I can't. I have a swimming class. How about tomorrow?\nEric: Okay. Sounds good.",
+       "q": "두 사람은 언제 쇼핑을 가기로 했나요?",
+       "choices": [
+        "내일",
+        "오늘 오후",
+        "수영 수업 시간",
+        "엄마 생일 날"
+       ],
+       "answer": "내일",
+       "hint": "Dana가 마지막에 제안한 때와 Eric의 대답을 보세요.",
+       "explain": "Dana는 오늘 오후는 수영 수업이 있어 거절하고 How about tomorrow?라고 했고, Eric이 Okay.라고 했어요."
+      },
+      {
+       "kind": "choice",
+       "passage": "Dana: Let's go shopping for Mom's birthday gift.\nEric: Good idea! How about this afternoon?\nDana: Sorry, I can't. I have a swimming class. How about tomorrow?\nEric: Okay. Sounds good.",
+       "q": "두 사람이 쇼핑을 가려는 까닭은 무엇인가요?",
+       "choices": [
+        "엄마 생일 선물을 사려고",
+        "Eric의 옷을 사려고",
+        "수영복을 사려고",
+        "책을 사려고"
+       ],
+       "answer": "엄마 생일 선물을 사려고",
+       "hint": "첫 문장 shopping for ~ 부분을 읽어 보세요.",
+       "explain": "Let's go shopping for Mom's birthday gift.라고 했으니 엄마 생일 선물을 사러 가요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화가 어색한 것을 고르세요.",
+       "choices": [
+        "A: Why don't we play chess? B: Sorry, I can't. I'm busy.",
+        "A: Let's go to the zoo. B: Yes, it's mine.",
+        "A: How about going camping? B: Good idea.",
+        "A: Let's ride bikes. B: Sounds fun!"
+       ],
+       "answer": "A: Let's go to the zoo. B: Yes, it's mine.",
+       "hint": "제안에 '좋아' 또는 '안 돼'로 대답했는지 확인해요.",
+       "explain": "동물원에 가자는 제안에 Yes, it's mine.(응, 내 거야.)이라고 하면 어울리지 않아요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "Let's going ~처럼 ing를 붙이는 실수가 있어요. Let's 뒤에는 동사 원래 모양을 써요.",
+    "How about go ~?처럼 쓰면 틀려요. How about 뒤에는 going처럼 ing를 붙여요.",
+    "Let's를 Lets로 쓰면 다른 뜻이 돼요. 꼭 아포스트로피(')를 넣어 Let's라고 써요."
+   ]
+  },
+  {
+   "topicId": "e51-5-2",
+   "title": "만날 장소와 시간 정하기",
+   "goal": "What time/Where shall we meet?으로 만날 시간과 장소를 묻고 Let's meet at ~.으로 정할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "몇 시에 만날지 물을 때는 What time shall we meet?(우리 몇 시에 만날까?)이라고 해요.",
+      "어디서 만날지 물을 때는 Where shall we meet?(우리 어디서 만날까?)이라고 해요.",
+      "정할 때는 Let's meet at ~.(~에서/~에 만나자.)라고 해요. Let's meet at two.(두 시에 만나자.), Let's meet at the bus stop.(버스 정류장에서 만나자.)"
+     ],
+     "example": {
+      "q": "A: What time shall we meet? '세 시에 만나자.'라고 대답해 보세요.",
+      "steps": [
+       "'~에 만나자'는 Let's meet at ~.이에요.",
+       "세 시는 three (o'clock)이에요.",
+       "Let's meet at three."
+      ],
+      "a": "Let's meet at three."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "만날 장소를 묻는 말을 고르세요.",
+       "choices": [
+        "What time is it?",
+        "Where are you from?",
+        "What time shall we meet?",
+        "Where shall we meet?"
+       ],
+       "answer": "Where shall we meet?",
+       "hint": "'어디'를 뜻하는 낱말로 시작해요.",
+       "explain": "Where는 '어디'예요. Where shall we meet?은 '우리 어디서 만날까?'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nLet's ______ at the library. (도서관에서 만나자.)",
+       "answer": "meet",
+       "accept": [
+        "Meet"
+       ],
+       "hint": "'만나다'를 뜻하는 낱말이에요.",
+       "explain": "'만나다'는 meet이에요. Let's meet at the library."
+      },
+      {
+       "kind": "choice",
+       "q": "A: What time shall we meet?\nB: ______",
+       "choices": [
+        "Let's meet at four.",
+        "At the mall.",
+        "It's Monday.",
+        "Let's meet at the park."
+       ],
+       "answer": "Let's meet at four.",
+       "hint": "질문이 '시간'을 물었는지 '장소'를 물었는지 보세요.",
+       "explain": "What time은 시간을 물으므로 '네 시에 만나자.'인 Let's meet at four.가 알맞아요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "시간은 at 다음에 숫자로 말해요. at 10:30은 at ten thirty라고 읽어요.",
+      "장소도 at을 써서 at the shopping mall(쇼핑몰에서), in front of the school(학교 앞에서)처럼 말해요.",
+      "시간과 장소를 한 번에 말할 수도 있어요. Let's meet at two at the bus stop.(두 시에 버스 정류장에서 만나자.)"
+     ],
+     "example": {
+      "q": "'열한 시 삼십 분에 만나자.'를 영어로 쓰면?",
+      "steps": [
+       "11은 eleven, 30은 thirty예요.",
+       "11:30은 eleven thirty라고 읽어요.",
+       "Let's meet at eleven thirty."
+      ],
+      "a": "Let's meet at eleven thirty."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'학교 앞에서 만나자.'를 바르게 쓴 것을 고르세요.",
+       "choices": [
+        "Let's meeting in front of the school.",
+        "Let's meet behind the school.",
+        "Let's meet in front of the school.",
+        "Let's meet at school o'clock."
+       ],
+       "answer": "Let's meet in front of the school.",
+       "hint": "in front of는 '~앞에'라는 뜻이에요.",
+       "explain": "in front of the school은 '학교 앞에서'예요. behind는 '뒤에'라는 뜻이고, Let's 뒤에 meeting은 쓰지 않아요."
+      },
+      {
+       "kind": "short",
+       "q": "5:30을 영어로 읽을 때 빈칸에 알맞은 낱말을 쓰세요.\nLet's meet at five ______.",
+       "answer": "thirty",
+       "accept": [
+        "Thirty",
+        "30"
+       ],
+       "hint": "30을 영어로 써 보세요.",
+       "explain": "5:30은 five thirty라고 읽어요."
+      },
+      {
+       "kind": "choice",
+       "passage": "Kate: Let's go to the toy store on Friday.\nMin: Okay. What time shall we meet?\nKate: Let's meet at three.\nMin: Where shall we meet?\nKate: Let's meet at the bus stop.",
+       "q": "두 사람이 만나기로 한 시간과 장소를 바르게 고르세요.",
+       "choices": [
+        "금요일 1시, 버스 정류장",
+        "2시, 장난감 가게",
+        "3시, 버스 정류장",
+        "3시, 장난감 가게"
+       ],
+       "answer": "3시, 버스 정류장",
+       "hint": "What time과 Where 다음에 나오는 Kate의 대답을 각각 찾아요.",
+       "explain": "Let's meet at three.(3시)와 Let's meet at the bus stop.(버스 정류장)으로 정했어요. 장난감 가게는 함께 갈 곳이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "약속을 정한 뒤에 시간이 바뀌는 대화도 있어요. 마지막에 정한 내용을 찾는 것이 중요해요.",
+      "시간 계산이 필요한 문제도 있어요. 예를 들어 영화가 4시에 시작하고 30분 전에 만나자고 하면 3시 30분에 만나요."
+     ],
+     "example": {
+      "q": "The movie starts at 4:00. Let's meet 30 minutes before the movie. 몇 시에 만나나요?",
+      "steps": [
+       "영화는 4시에 시작해요.",
+       "30분 전이니까 4시에서 30분을 빼요.",
+       "3시 30분(3:30)이에요."
+      ],
+      "a": "3:30"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "passage": "Sam: Let's go shopping on Saturday.\nYuri: Great! What time shall we meet?\nSam: How about at one?\nYuri: Sorry, I have lunch with my family at one. How about at two?\nSam: Okay. Let's meet at two in front of the mall.",
+       "q": "두 사람은 결국 몇 시에 만나기로 했나요?",
+       "choices": [
+        "2시",
+        "12시",
+        "3시",
+        "1시"
+       ],
+       "answer": "2시",
+       "hint": "처음 제안한 시간이 아니라, 마지막에 Okay.로 정한 시간을 찾아요.",
+       "explain": "Sam이 1시를 제안했지만 Yuri가 가족과 점심이 있어 2시를 제안했고, Sam이 Okay. Let's meet at two ~라고 정했어요."
+      },
+      {
+       "kind": "choice",
+       "passage": "Sam: Let's go shopping on Saturday.\nYuri: Great! What time shall we meet?\nSam: How about at one?\nYuri: Sorry, I have lunch with my family at one. How about at two?\nSam: Okay. Let's meet at two in front of the mall.",
+       "q": "두 사람이 만나기로 한 장소는 어디인가요?",
+       "choices": [
+        "쇼핑몰 뒤",
+        "식당 안",
+        "유리네 집",
+        "쇼핑몰 앞"
+       ],
+       "answer": "쇼핑몰 앞",
+       "hint": "in front of the mall의 뜻을 생각해 보세요.",
+       "explain": "in front of the mall은 '쇼핑몰 앞에서'라는 뜻이에요."
+      },
+      {
+       "kind": "short",
+       "q": "The concert starts at 6:00. Let's meet one hour before the concert.\n두 사람은 몇 시에 만나나요? 숫자만 쓰세요.",
+       "answer": "5",
+       "accept": [
+        "5:00",
+        "five",
+        "다섯"
+       ],
+       "unit": "시",
+       "hint": "one hour는 한 시간이에요. 6시에서 한 시간 전은?",
+       "explain": "콘서트는 6시에 시작하고 한 시간 전에 만나니까 6 - 1 = 5, 5시에 만나요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "What time shall we meet?에 장소로 대답하거나, Where shall we meet?에 시간으로 대답하는 실수가 있어요. 무엇을 물었는지 먼저 확인해요.",
+    "대화 중간에 처음 정한 시간이 바뀔 수 있어요. 마지막에 Okay. 하고 정한 시간을 답으로 골라요.",
+    "Let's meeting처럼 쓰면 틀려요. Let's 뒤에는 meet처럼 원래 모양을 써요."
+   ]
+  }
+ ]
+}

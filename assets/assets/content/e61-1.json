@@ -1,0 +1,349 @@
+{
+ "unitId": "e61-1",
+ "topics": [
+  {
+   "topicId": "e61-1-1",
+   "title": "학년 묻고 답하기",
+   "goal": "What grade are you in?으로 학년을 묻고 I'm in the ~ grade.로 답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "'몇 학년이니?'라고 물을 때는 What grade are you in? 이라고 해요.",
+      "대답은 I'm in the ~ grade. 로 해요. 빈칸에는 '몇 번째'를 뜻하는 말(서수)을 넣어요.",
+      "1학년 first, 2학년 second, 3학년 third, 4학년 fourth, 5학년 fifth, 6학년 sixth예요."
+     ],
+     "example": {
+      "q": "'나는 6학년이에요.'가 되도록 빈칸을 채우세요. I'm in the ( ) grade.",
+      "steps": [
+       "6학년은 '여섯 번째 학년'이라는 뜻이에요.",
+       "'여섯 번째'는 영어로 sixth예요."
+      ],
+      "a": "sixth"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'너는 몇 학년이니?'를 영어로 바르게 쓴 것은 무엇일까요?",
+       "choices": [
+        "What grade are you in?",
+        "How old are you?",
+        "Where are you from?",
+        "What's your name?"
+       ],
+       "answer": "What grade are you in?",
+       "hint": "grade는 '학년'이라는 뜻이에요.",
+       "explain": "What grade are you in?이 '몇 학년이니?'예요. How old are you?는 나이를 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "I'm in the fourth grade.는 몇 학년이라는 말일까요?",
+       "choices": [
+        "2학년",
+        "3학년",
+        "4학년",
+        "5학년"
+       ],
+       "answer": "4학년",
+       "hint": "fourth는 four(4)와 생김새가 비슷해요.",
+       "explain": "fourth는 '네 번째'라는 뜻이라서 fourth grade는 4학년이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. I'm in the ( ) grade. (3학년)",
+       "answer": "third",
+       "accept": [
+        "3rd"
+       ],
+       "hint": "three와 모양이 조금 달라요. t, h, i로 시작해요.",
+       "explain": "3학년은 third grade예요. threeth라고 쓰지 않도록 조심해요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "다른 사람의 학년을 물을 때는 are 대신 is를 써요. What grade is she in? - She's in the fifth grade.",
+      "학년을 말할 때는 서수 앞에 the를 붙여요. I'm in the sixth grade.",
+      "서수 철자를 조심해요. first, second, third, fourth, fifth, sixth. fifth는 five의 ve가 f로 바뀌어요."
+     ],
+     "example": {
+      "q": "A: What grade is your brother in? B: ( ) in the second grade. 빈칸에 알맞은 말은 무엇일까요?",
+      "steps": [
+       "your brother는 남자 형제 한 사람이에요.",
+       "He is를 줄인 He's를 써요."
+      ],
+      "a": "He's"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: What grade is your sister in? B: ________ 대답으로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "I'm in the fifth grade.",
+        "She's ten years old.",
+        "She's in the fifth grade.",
+        "He's in the fifth grade."
+       ],
+       "answer": "She's in the fifth grade.",
+       "hint": "여자 형제(sister)의 학년을 물었어요.",
+       "explain": "sister는 여자 형제라서 She's로 답하고, 학년을 물었으니 in the fifth grade가 알맞아요. ten years old는 나이예요."
+      },
+      {
+       "kind": "choice",
+       "q": "'다섯 번째'를 영어로 바르게 쓴 것은 무엇일까요?",
+       "choices": [
+        "fiveth",
+        "fifth",
+        "fivth",
+        "fifeth"
+       ],
+       "answer": "fifth",
+       "hint": "five의 ve가 f로 바뀌어요.",
+       "explain": "'다섯 번째'는 fifth예요. 5학년은 the fifth grade라고 해요. fiveth로 쓰지 않아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: What grade ( ) you in? B: I'm in the sixth grade.",
+       "answer": "are",
+       "accept": [],
+       "hint": "you와 함께 쓰는 be동사예요.",
+       "explain": "you에게 물을 때는 What grade are you in?이라고 해요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "학년 차이를 계산해서 말할 수도 있어요. 내가 6학년이고 동생이 나보다 두 학년 아래면 동생은 4학년(fourth grade)이에요.",
+      "질문의 you는 대답에서 I가 되고, 질문의 he, she는 대답에서도 he, she예요.",
+      "숫자로 줄여 쓸 때는 1st, 2nd, 3rd, 4th, 5th, 6th처럼 서수의 끝 두 글자를 붙여요."
+     ],
+     "example": {
+      "q": "지호는 6학년이고, 지호의 여동생은 지호보다 세 학년 아래예요. 여동생이 하는 말을 완성하세요. I'm in the ( ) grade.",
+      "steps": [
+       "6에서 3을 빼면 3이에요.",
+       "3학년은 third grade예요."
+      ],
+      "a": "third"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Yuna보다 세 학년 아래인 사람은 누구일까요?",
+       "passage": "Hi, I'm Yuna. I'm in the sixth grade. My brother Junho is in the third grade. My sister Sora is in the fourth grade. My cousin Dami is in the fifth grade.",
+       "choices": [
+        "Sora",
+        "Dami",
+        "Junho"
+       ],
+       "answer": "Junho",
+       "hint": "Yuna는 6학년이에요. 6에서 3을 빼 보세요.",
+       "explain": "6학년보다 세 학년 아래는 3학년이에요. the third grade인 사람은 Junho예요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Are you in the fifth grade? B: ________ I'm in the sixth grade. 빈칸에 알맞은 말은 무엇일까요?",
+       "choices": [
+        "Yes, I am.",
+        "No, I'm not.",
+        "Yes, I do.",
+        "No, I don't."
+       ],
+       "answer": "No, I'm not.",
+       "hint": "B는 몇 학년이라고 했나요? 질문이 Are로 시작해요.",
+       "explain": "B는 6학년이라서 '아니'라고 해야 해요. Are you ~?로 물었으니 No, I'm not.으로 답해요."
+      },
+      {
+       "kind": "short",
+       "q": "나는 4학년이에요. 언니는 나보다 두 학년 위예요. 언니가 하는 말을 완성하세요. I'm in the ( ) grade.",
+       "answer": "sixth",
+       "accept": [
+        "6th"
+       ],
+       "hint": "4에 2를 더한 학년을 서수로 써요.",
+       "explain": "4학년보다 두 학년 위는 6학년이에요. 6학년은 the sixth grade예요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "I'm in the six grade.처럼 숫자를 그대로 쓰기 쉬워요. 학년은 '몇 번째'라는 뜻의 sixth를 써요.",
+    "fifth를 fiveth로, third를 threeth로 쓰지 않도록 철자를 따로 외워 둬요.",
+    "다른 사람의 학년을 물을 때 What grade are he in?이라고 하면 안 돼요. he, she 뒤에는 is를 써요."
+   ]
+  },
+  {
+   "topicId": "e61-1-2",
+   "title": "나와 친구 소개하기",
+   "goal": "이름, 나이, 학년, 좋아하는 것과 잘하는 것을 넣어 나와 친구를 영어로 소개할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "나를 소개할 때는 Hi, I'm ~.(안녕, 나는 ~야.)로 시작해요.",
+      "I'm 12 years old.(나는 12살이에요.), I like soccer.(나는 축구를 좋아해요.)처럼 나이와 좋아하는 것을 덧붙여요.",
+      "친구를 소개할 때는 This is my friend, ~.(이 사람은 내 친구 ~야.)라고 해요."
+     ],
+     "example": {
+      "q": "친구 Sumin을 소개하려고 해요. 빈칸에 알맞은 낱말은 무엇일까요? ( ) is my friend, Sumin.",
+      "steps": [
+       "옆에 있는 사람을 소개할 때는 '이 사람'이라는 뜻의 낱말을 써요.",
+       "문장 맨 앞이니까 대문자로 This라고 써요."
+      ],
+      "a": "This"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "처음 만난 사람에게 '만나서 반가워.'라고 할 때 하는 말은 무엇일까요?",
+       "choices": [
+        "See you later.",
+        "Good night.",
+        "I'm sorry.",
+        "Nice to meet you."
+       ],
+       "answer": "Nice to meet you.",
+       "hint": "meet은 '만나다'라는 뜻이에요.",
+       "explain": "Nice to meet you.가 '만나서 반가워.'예요. See you later.는 헤어질 때 하는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "I'm 12 years old.의 뜻은 무엇일까요?",
+       "choices": [
+        "나는 12학년이에요.",
+        "나는 12살이에요.",
+        "나는 12시에 일어나요.",
+        "나는 12개를 가지고 있어요."
+       ],
+       "answer": "나는 12살이에요.",
+       "hint": "years old는 나이를 말할 때 써요.",
+       "explain": "~ years old는 '~살'이라는 뜻이에요. 그래서 '나는 12살이에요.'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 말을 쓰세요. Hi, ( ) Junho. (안녕, 나는 준호야.)",
+       "answer": "I'm",
+       "accept": [
+        "I am",
+        "Im"
+       ],
+       "hint": "I am을 줄여 쓴 말이에요.",
+       "explain": "자기 이름을 말할 때는 I'm ~. 또는 I am ~.이라고 해요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "친구를 소개할 때는 He나 She로 정보를 더해요. She is good at singing.(그 친구는 노래를 잘해요.)",
+      "he, she 뒤에 오는 동사에는 -s를 붙여요. I like → She likes, I play → He plays.",
+      "사는 곳은 I live in ~.(나는 ~에 살아요.), 온 곳(고향, 나라)은 I'm from ~.(나는 ~에서 왔어요.)이라고 해요."
+     ],
+     "example": {
+      "q": "'그 친구는 농구를 좋아해요.'가 되도록 빈칸을 채우세요. He ( ) basketball.",
+      "steps": [
+       "'좋아하다'는 like예요.",
+       "주어가 He이니까 -s를 붙여 likes라고 써요."
+      ],
+      "a": "likes"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "다음 중 바른 문장은 무엇일까요?",
+       "choices": [
+        "She like dogs.",
+        "She to like dogs.",
+        "She liking dogs.",
+        "She likes dogs."
+       ],
+       "answer": "She likes dogs.",
+       "hint": "주어가 She일 때 동사 끝에 무엇이 붙는지 생각해 보세요.",
+       "explain": "주어가 she, he처럼 한 사람이면 동사 끝에 -s를 붙여요. 그래서 She likes dogs.가 맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "I'm from Canada.의 뜻으로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "나는 캐나다에 가고 싶어요.",
+        "나는 캐나다를 좋아해요.",
+        "나는 캐나다에서 왔어요.",
+        "나는 캐나다에 갔어요."
+       ],
+       "answer": "나는 캐나다에서 왔어요.",
+       "hint": "from은 '~에서, ~로부터'라는 뜻이에요.",
+       "explain": "I'm from ~.은 '나는 ~에서 왔어요.'라는 뜻으로, 출신 나라나 고장을 말할 때 써요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. This is my friend, Tom. He is good ( ) drawing. (그 친구는 그림을 잘 그려요.)",
+       "answer": "at",
+       "accept": [],
+       "hint": "'~을 잘하다'는 be good ( ) ~예요. 두 글자 낱말이에요.",
+       "explain": "'~을 잘하다'는 be good at ~이에요. He is good at drawing.은 '그는 그림을 잘 그려요.'예요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "소개 글은 보통 '인사·이름 → 나이·학년 → 좋아하는 것·잘하는 것 → 끝인사' 순서로 써요.",
+      "두 문장을 and로 이으면 더 자연스러워요. He likes soccer, and he is good at running.",
+      "누구를 소개하는지에 따라 I am, He is, She is를 알맞게 바꿔 써요."
+     ],
+     "example": {
+      "q": "'나는 그리기를 좋아해요.'와 '나는 그것을 잘해요.'를 한 문장으로 이으세요. I like drawing, ( ) I'm good at it.",
+      "steps": [
+       "두 문장을 '그리고'로 이어요.",
+       "'그리고'는 and예요."
+      ],
+      "a": "and"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Sora에 대한 설명으로 알맞지 않은 것은 무엇일까요?",
+       "passage": "Hello, everyone. This is my friend, Sora. She is in the sixth grade. She is from Busan. She likes music. She is good at playing the violin.",
+       "choices": [
+        "6학년이에요.",
+        "부산에서 왔어요.",
+        "음악을 좋아해요.",
+        "피아노를 잘 쳐요."
+       ],
+       "answer": "피아노를 잘 쳐요.",
+       "hint": "Sora가 잘하는 악기 이름을 글에서 찾아보세요.",
+       "explain": "Sora는 바이올린(violin)을 잘 연주한다고 했어요. 피아노를 잘 친다는 말은 글에 없어요."
+      },
+      {
+       "kind": "choice",
+       "q": "자기소개 글의 순서로 가장 자연스러운 것은 무엇일까요? (가) I like animals, and I have a cat. (나) Hi, my name is Minjae. (다) Let's be good friends. (라) I'm in the sixth grade.",
+       "choices": [
+        "(다)-(나)-(라)-(가)",
+        "(라)-(가)-(나)-(다)",
+        "(나)-(라)-(가)-(다)",
+        "(가)-(나)-(다)-(라)"
+       ],
+       "answer": "(나)-(라)-(가)-(다)",
+       "hint": "먼저 인사하며 이름을 말하고, 끝에는 마무리 인사를 해요.",
+       "explain": "이름(나) → 학년(라) → 좋아하는 것(가) → '좋은 친구가 되자'는 끝인사(다) 순서가 자연스러워요."
+      },
+      {
+       "kind": "short",
+       "q": "친구를 소개하는 글에서 틀린 낱말 하나를 바르게 고쳐 쓰세요. This is my friend, Jisu. She play the guitar well.",
+       "answer": "plays",
+       "accept": [],
+       "hint": "주어가 She예요. 동사 모양을 살펴보세요.",
+       "explain": "주어가 She이니까 play에 -s를 붙여 plays라고 써야 해요. She plays the guitar well."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "친구를 소개하면서 She like music.처럼 -s를 빼먹기 쉬워요. he, she 뒤에서는 likes, plays처럼 -s를 붙여요.",
+    "나이를 말할 때 I'm 12 year old.처럼 쓰지 않아요. 두 살 이상이면 years를 써요.",
+    "'~을 잘해요'는 good at이에요. good in, good to로 쓰지 않도록 해요."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "unitId": "e61-2",
+ "topics": [
+  {
+   "topicId": "e61-2-1",
+   "title": "아픈 곳 묻고 답하기",
+   "goal": "What's wrong?으로 아픈 곳을 묻고 I have a ~.나 My ~ hurts.로 아픈 곳을 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "친구가 아파 보이면 What's wrong?(어디가 아프니?, 무슨 일 있어?)이라고 물어요.",
+      "대답은 I have a ~.로 해요. I have a headache.(머리가 아파요.) I have a cold.(감기에 걸렸어요.)",
+      "아픈 곳 + ache로 된 낱말이 많아요. head(머리) → headache(두통), stomach(배) → stomachache(복통), tooth(이) → toothache(치통)."
+     ],
+     "example": {
+      "q": "이가 아플 때 빈칸에 알맞은 말은 무엇일까요? I have a ( ).",
+      "steps": [
+       "이는 영어로 tooth예요.",
+       "tooth에 ache를 붙여 toothache라고 해요."
+      ],
+      "a": "toothache"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "headache의 뜻은 무엇일까요?",
+       "choices": [
+        "복통",
+        "치통",
+        "감기",
+        "두통"
+       ],
+       "answer": "두통",
+       "hint": "head는 몸의 어느 부분인지 생각해 보세요.",
+       "explain": "head(머리)와 ache(아픔)가 합쳐진 headache는 '두통, 머리가 아픔'이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "친구가 아파 보여요. 무엇이라고 물을까요?",
+       "choices": [
+        "What's wrong?",
+        "What's your name?",
+        "What time is it?",
+        "Where are you?"
+       ],
+       "answer": "What's wrong?",
+       "hint": "'무슨 일이야?, 어디 아파?'라는 뜻의 질문을 찾아보세요.",
+       "explain": "What's wrong?은 아파 보이거나 걱정스러워 보이는 사람에게 묻는 말이에요."
+      },
+      {
+       "kind": "short",
+       "q": "배가 아플 때, 빈칸에 알맞은 낱말을 쓰세요. I have a ( ).",
+       "answer": "stomachache",
+       "accept": [
+        "stomach ache"
+       ],
+       "hint": "배는 stomach예요. 뒤에 '아픔'이라는 낱말을 붙여요.",
+       "explain": "stomach(배)에 ache(아픔)를 붙여 stomachache라고 해요. I have a stomachache.는 '배가 아파요.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "열이 나면 I have a fever., 콧물이 나면 I have a runny nose., 목이 아프면 I have a sore throat.라고 해요.",
+      "몸의 한 부분이 아플 때는 My ~ hurts.라고도 해요. My leg hurts.(다리가 아파요.)",
+      "다른 사람이 아플 때는 have 대신 has를 써요. He has a cold.(그는 감기에 걸렸어요.)"
+     ],
+     "example": {
+      "q": "'나는 열이 나요.'를 영어로 쓸 때 빈칸에 알맞은 말은 무엇일까요? I have a ( ).",
+      "steps": [
+       "'열'은 영어로 fever예요.",
+       "I have a fever.라고 해요."
+      ],
+      "a": "fever"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: What's wrong? B: My arm hurts. B는 어디가 아플까요?",
+       "choices": [
+        "다리",
+        "팔",
+        "머리",
+        "목"
+       ],
+       "answer": "팔",
+       "hint": "arm은 몸의 어느 부분일까요?",
+       "explain": "arm은 '팔'이에요. My arm hurts.는 '팔이 아파요.'예요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 바른 문장은 무엇일까요?",
+       "choices": [
+        "She have a cold.",
+        "She is a cold.",
+        "She has a cold.",
+        "She having a cold."
+       ],
+       "answer": "She has a cold.",
+       "hint": "주어가 She일 때 have의 모양을 생각해 보세요.",
+       "explain": "주어가 he, she처럼 한 사람일 때 have는 has로 바뀌어요. 그래서 She has a cold.가 맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "목이 아플 때, 빈칸에 알맞은 낱말을 쓰세요. I have a sore ( ).",
+       "answer": "throat",
+       "accept": [],
+       "hint": "'목구멍'을 뜻하는 낱말이에요. th로 시작해요.",
+       "explain": "sore throat는 '목이 따끔따끔 아픈 것'이에요. throat는 목구멍이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "아픈 까닭을 함께 말하면 더 잘 전해져요. I have a stomachache. I ate too much ice cream.(아이스크림을 너무 많이 먹었어요.)",
+      "What's wrong? 말고 What's the matter?(무슨 문제야?)라고 물어도 돼요.",
+      "아픈 곳이 두 군데면 My legs hurt.처럼 -s 없이 hurt를 써요."
+     ],
+     "example": {
+      "q": "A: What's the matter? B: I ate too much chocolate. Now my tooth hurts. B의 상태를 I have a ~.로 말하면 빈칸에 무엇이 들어갈까요? I have a ( ).",
+      "steps": [
+       "이가 아프다고 했어요.",
+       "이가 아픈 것은 toothache예요."
+      ],
+      "a": "toothache"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화를 읽고 물음에 답하세요. Jun의 상태로 알맞은 것은 무엇일까요?",
+       "passage": "Mina: You look sick, Jun. What's wrong?\nJun: I have a headache and a fever.\nMina: Oh, that's too bad.",
+       "choices": [
+        "배가 아프고 열이 나요.",
+        "이가 아프고 콧물이 나요.",
+        "다리가 아프고 열이 나요.",
+        "머리가 아프고 열이 나요."
+       ],
+       "answer": "머리가 아프고 열이 나요.",
+       "hint": "Jun이 말한 두 가지 증상을 찾아보세요.",
+       "explain": "Jun은 I have a headache and a fever.라고 했어요. 머리가 아프고(headache) 열이 나요(fever)."
+      },
+      {
+       "kind": "choice",
+       "q": "A: What's the matter? B: I played soccer for three hours. ________ 빈칸에 가장 알맞은 말은 무엇일까요?",
+       "choices": [
+        "My legs hurt.",
+        "I have a toothache.",
+        "I have a runny nose.",
+        "I have big eyes."
+       ],
+       "answer": "My legs hurt.",
+       "hint": "축구를 오래 하면 몸의 어느 곳이 아플까요?",
+       "explain": "세 시간 동안 축구를 하면 다리가 아플 수 있어요. 두 다리가 아프니까 My legs hurt.예요."
+      },
+      {
+       "kind": "short",
+       "q": "What's wrong?과 비슷한 뜻으로 쓰는 질문이에요. 빈칸에 알맞은 낱말을 쓰세요. What's the ( )?",
+       "answer": "matter",
+       "accept": [],
+       "hint": "m으로 시작하는 낱말로, '문제, 일'이라는 뜻이에요.",
+       "explain": "What's the matter?는 '무슨 일이야?, 어디가 안 좋아?'라는 뜻이에요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "headache를 headake처럼 쓰기 쉬워요. '아픔'을 뜻하는 ache는 a-c-h-e로 써요.",
+    "다른 사람이 아플 때 He have a fever.라고 하지 않아요. he, she 뒤에서는 has를 써요.",
+    "지금 한 곳이 아플 때 My leg hurt.처럼 -s를 빼먹기 쉬워요. 한 곳이면 My leg hurts., 두 곳이면 My legs hurt.예요."
+   ]
+  },
+  {
+   "topicId": "e61-2-2",
+   "title": "걱정하고 조언하는 말",
+   "goal": "아픈 친구에게 걱정하는 말을 하고 You should ~.로 알맞게 조언할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "친구가 아프다고 하면 That's too bad.(그것 참 안됐다.)나 I'm sorry to hear that.(그 말을 들으니 마음이 안 좋아.)이라고 걱정해 줘요.",
+      "조언할 때는 You should ~.(너는 ~하는 게 좋겠어.)라고 해요. You should take some medicine.(약을 먹는 게 좋겠어.)",
+      "헤어질 때는 Get well soon.(빨리 나아.)이라고 말해 줘요."
+     ],
+     "example": {
+      "q": "'너는 좀 쉬는 게 좋겠어.'가 되도록 빈칸을 채우세요. You ( ) get some rest.",
+      "steps": [
+       "'~하는 게 좋겠어'라고 조언하는 말을 넣어요.",
+       "조언할 때는 should를 써요."
+      ],
+      "a": "should"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "친구가 I have a cold.라고 했어요. 걱정하는 말로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "That's great!",
+        "Good job.",
+        "That's too bad.",
+        "Me, too. I'm happy."
+       ],
+       "answer": "That's too bad.",
+       "hint": "아픈 친구에게 '안됐다'라고 하는 말을 찾아보세요.",
+       "explain": "That's too bad.는 '그것 참 안됐다.'라는 걱정하는 말이에요. That's great!는 좋은 일에 쓰는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "Get well soon.의 뜻은 무엇일까요?",
+       "choices": [
+        "빨리 나아.",
+        "잘 자.",
+        "다시 만나.",
+        "천천히 먹어."
+       ],
+       "answer": "빨리 나아.",
+       "hint": "well은 '건강한', soon은 '곧'이라는 뜻이에요.",
+       "explain": "Get well soon.은 '곧 건강해져, 빨리 나아.'라는 뜻으로 아픈 사람에게 해 주는 말이에요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. A: I have a toothache. B: You should see a ( ). (치과 의사)",
+       "answer": "dentist",
+       "accept": [],
+       "hint": "d로 시작하고, 이를 치료하는 사람이에요.",
+       "explain": "이가 아프면 치과 의사(dentist)에게 가 보라고 조언해요. You should see a dentist."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "아픈 곳에 따라 알맞은 조언이 달라요. 이가 아프면 You should see a dentist., 열이 나면 You should see a doctor.예요.",
+      "should 뒤에는 동사의 원래 모양을 써요. You should takes(X) → You should take(O).",
+      "'~하지 않는 게 좋겠어.'는 You shouldn't ~.예요. shouldn't는 should not을 줄인 말이에요."
+     ],
+     "example": {
+      "q": "배가 아픈 친구에게 '차가운 음식은 먹지 않는 게 좋겠어.'라고 하려면 빈칸에 무엇을 쓸까요? You shouldn't eat ( ) food.",
+      "steps": [
+       "'차가운'은 영어로 cold예요.",
+       "cold는 '감기'라는 뜻도 있지만 여기서는 '차가운'이에요."
+      ],
+      "a": "cold"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: I have a fever. B: ________ 조언으로 가장 알맞은 것은 무엇일까요?",
+       "choices": [
+        "You should play outside.",
+        "You should see a doctor.",
+        "You should eat ice cream.",
+        "You shouldn't go to bed."
+       ],
+       "answer": "You should see a doctor.",
+       "hint": "열이 나는 친구에게 도움이 되는 일을 골라요.",
+       "explain": "열이 나면 병원에 가서 의사를 만나는 것이 좋아요. 그래서 You should see a doctor.가 알맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 바른 문장은 무엇일까요?",
+       "choices": [
+        "You should drinks water.",
+        "You should drinking water.",
+        "You drink should water.",
+        "You should drink water."
+       ],
+       "answer": "You should drink water.",
+       "hint": "should 뒤에 오는 동사의 모양을 살펴보세요.",
+       "explain": "should 뒤에는 동사의 원래 모양이 와요. 그래서 You should drink water.가 맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 말을 쓰세요. A: I have a stomachache. B: You ( ) eat too much. (너무 많이 먹지 않는 게 좋겠어.)",
+       "answer": "shouldn't",
+       "accept": [
+        "should not"
+       ],
+       "hint": "should에 not을 붙여 줄인 말이에요.",
+       "explain": "'~하지 않는 게 좋겠어.'는 shouldn't예요. You shouldn't eat too much."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "걱정하는 말 → 조언 → 빨리 낫기를 바라는 말 순서로 말하면 마음이 잘 전해져요.",
+      "조언은 증상과 어울려야 해요. 콧물이 나는 친구에게 You should wear a warm jacket.은 어울리지만 You should eat cold food.는 어울리지 않아요."
+     ],
+     "example": {
+      "q": "A: I have a sore throat. B: I'm sorry to hear that. You should drink warm water. 마지막으로 '빨리 나아.'라고 하려면 무엇이라고 할까요?",
+      "steps": [
+       "well은 '건강한', soon은 '곧'이에요."
+      ],
+      "a": "Get well soon."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화의 순서로 가장 자연스러운 것은 무엇일까요? (가) You should take some medicine. (나) What's wrong? (다) I have a cold. (라) Okay, thank you.",
+       "choices": [
+        "(다)-(나)-(라)-(가)",
+        "(나)-(가)-(다)-(라)",
+        "(나)-(다)-(가)-(라)",
+        "(가)-(나)-(다)-(라)"
+       ],
+       "answer": "(나)-(다)-(가)-(라)",
+       "hint": "먼저 어디가 아픈지 묻고, 대답을 들은 다음 조언해요.",
+       "explain": "어디 아픈지 묻고(나), 감기라고 답하고(다), 약을 먹으라고 조언하고(가), 고맙다고 해요(라)."
+      },
+      {
+       "kind": "choice",
+       "q": "A: I have a runny nose, and I cough a lot. 이 친구에게 하는 조언으로 어울리지 않는 것은 무엇일까요?",
+       "choices": [
+        "You should see a doctor.",
+        "You should get some rest.",
+        "You should drink warm tea.",
+        "You should swim in cold water."
+       ],
+       "answer": "You should swim in cold water.",
+       "hint": "콧물이 나고 기침을 하는 친구에게 해가 되는 일을 찾아보세요.",
+       "explain": "감기 기운이 있을 때 차가운 물에서 수영하면 더 아플 수 있어요. 나머지는 모두 도움이 되는 조언이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Hana가 오늘 엄마와 함께 간 곳은 어디일까요?",
+       "passage": "Hana didn't feel well this morning. She had a headache and a fever. Her mom said, \"You shouldn't go to school today. You should go to the hospital.\" So Hana went to the hospital with her mom.",
+       "choices": [
+        "학교",
+        "병원",
+        "도서관",
+        "약국"
+       ],
+       "answer": "병원",
+       "hint": "마지막 문장의 went to 뒤를 살펴보세요.",
+       "explain": "엄마는 학교에 가지 말고 병원에 가라고 조언했어요. 그래서 Hana는 엄마와 병원(hospital)에 갔어요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "친구가 아프다고 할 때 Good!이나 That's great!이라고 하면 안 돼요. That's too bad.처럼 걱정해 줘요.",
+    "You should goes ~.처럼 should 뒤에 -s를 붙이지 않아요. should 뒤에는 동사의 원래 모양을 써요.",
+    "이가 아프면 dentist(치과 의사), 열이나 감기면 doctor(의사)처럼 아픈 곳에 맞게 골라 말해요."
+   ]
+  }
+ ]
+}

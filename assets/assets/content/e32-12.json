@@ -1,0 +1,362 @@
+{
+ "unitId": "e32-12",
+ "topics": [
+  {
+   "topicId": "e32-12-1",
+   "title": "생일 축하하고 선물 주기",
+   "goal": "Happy birthday!로 생일을 축하하고, This is for you. / Thank you.로 선물을 주고받으며, 나이를 묻고 답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "생일을 축하할 때는 \"Happy birthday!\"(생일 축하해!)라고 해요.",
+      "선물을 줄 때는 \"This is for you.\"(이건 너를 위한 거야.)라고 해요.",
+      "선물을 받으면 \"Thank you.\"(고마워.)라고 대답해요."
+     ],
+     "example": {
+      "q": "친구 생일 파티에 가서 가장 먼저 하는 축하의 말은 무엇일까요?",
+      "steps": [
+       "생일은 birthday예요.",
+       "'축하해'는 Happy를 앞에 붙여 말해요."
+      ],
+      "a": "Happy birthday!"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "친구의 생일을 축하하는 말은 무엇일까요?",
+       "choices": [
+        "Good morning!",
+        "Nice to meet you!",
+        "Goodbye!",
+        "Happy birthday!"
+       ],
+       "answer": "Happy birthday!",
+       "hint": "birthday는 '생일'이에요.",
+       "explain": "Happy birthday!는 '생일 축하해!'라는 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "선물을 건네주며 하는 말로 알맞은 것은 무엇일까요?",
+       "choices": [
+        "Thank you.",
+        "What's this?",
+        "This is for you.",
+        "Sit down, please."
+       ],
+       "answer": "This is for you.",
+       "hint": "'너를 위한 거야.'라는 뜻의 말을 찾아요.",
+       "explain": "This is for you.는 선물을 주는 사람이 하는 말이에요. Thank you.는 받는 사람이 해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. Happy ___! (생일 축하해!)",
+       "answer": "birthday",
+       "accept": [
+        "Birthday"
+       ],
+       "hint": "'생일'을 뜻하는 낱말이에요. b로 시작해요.",
+       "explain": "생일은 birthday예요. Happy birthday!라고 축하해요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "나이를 물을 때는 \"How old are you?\"(너는 몇 살이니?)라고 해요.",
+      "대답은 \"I'm 수.\" 또는 \"I'm 수 years old.\"예요. \"I'm nine.\"은 '나는 아홉 살이야.'예요.",
+      "How old are you?(몇 살이니?)와 How are you?(어떻게 지내?)는 old 하나 차이예요. 잘 구별해요."
+     ],
+     "example": {
+      "q": "A: How old are you?  B: ___ (B는 열 살이에요.)",
+      "steps": [
+       "10은 영어로 ten이에요.",
+       "I'm 뒤에 ten을 넣어요."
+      ],
+      "a": "I'm ten."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "나이를 묻는 말은 무엇일까요?",
+       "choices": [
+        "How are you?",
+        "How old are you?",
+        "How many?",
+        "What's your name?"
+       ],
+       "answer": "How old are you?",
+       "hint": "old가 들어 있는 질문을 찾아요.",
+       "explain": "How old are you?는 '너는 몇 살이니?'라는 뜻이에요. How are you?는 안부를 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "아홉 살인 아이가 \"How old are you?\"에 대답했어요. 알맞은 것은 무엇일까요?",
+       "choices": [
+        "I'm nine.",
+        "I'm five.",
+        "I'm fine.",
+        "I'm nine years."
+       ],
+       "answer": "I'm nine.",
+       "hint": "9는 영어로 nine이에요. 소리가 비슷한 낱말을 조심해요.",
+       "explain": "아홉 살이니 I'm nine.이에요. I'm fine.은 '잘 지내.'라는 뜻이고, years 뒤에는 old가 있어야 해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 수 낱말을 쓰세요. A: How old are you?  B: I'm ___. (여덟 살)",
+       "answer": "eight",
+       "accept": [
+        "Eight",
+        "eight years old",
+        "Eight years old"
+       ],
+       "hint": "8을 영어로 써요. g와 h의 순서를 조심해요.",
+       "explain": "8은 eight예요. I'm eight.라고 해요. I'm eight years old.라고 해도 돼요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "생일 대화는 '축하하기 → 선물 주기 → 고맙다고 하기 → 선물 이야기하기' 순서로 이어지는 일이 많아요.",
+      "선물을 받은 친구가 \"What's this?\"라고 물으면 \"It's a ~.\"로 알려 줄 수 있어요.",
+      "나이를 말할 때 fine(좋은)과 nine(9)을 헷갈리지 않게 잘 들어요."
+     ],
+     "example": {
+      "q": "A: Happy birthday, Yuri! This is for you.  B: Thank you! What's this?  A: ___ (인형이에요.)",
+      "steps": [
+       "B가 선물이 무엇인지 물었어요.",
+       "인형은 doll이에요. It's a 뒤에 doll을 넣어요."
+      ],
+      "a": "It's a doll."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "대화의 순서로 알맞은 것은 무엇일까요?  (가) Happy birthday! This is for you.  (나) Thank you. What's this?  (다) It's a robot.  (라) Wow! I like robots.",
+       "choices": [
+        "(가)-(다)-(나)-(라)",
+        "(나)-(가)-(라)-(다)",
+        "(라)-(가)-(나)-(다)",
+        "(가)-(나)-(다)-(라)"
+       ],
+       "answer": "(가)-(나)-(다)-(라)",
+       "hint": "선물을 먼저 줘야 고맙다고 할 수 있어요. 무엇인지 물어야 알려 줄 수 있어요.",
+       "explain": "(가) 축하하며 선물을 주고, (나) 고맙다고 하며 무엇인지 묻고, (다) 로봇이라고 알려 주고, (라) 좋아해요."
+      },
+      {
+       "kind": "choice",
+       "q": "오늘은 Sora의 열 번째 생일이에요.  A: Happy birthday, Sora! How old are you?  B: ___",
+       "choices": [
+        "Thank you. I'm fine.",
+        "Thank you. I'm nine.",
+        "Thank you. I'm ten.",
+        "Yes, I do. I'm ten."
+       ],
+       "answer": "Thank you. I'm ten.",
+       "hint": "축하에 고맙다고 하고, 나이를 바르게 말한 것을 찾아요.",
+       "explain": "축하를 받았으니 Thank you.라고 하고, 열 살이 되었으니 I'm ten.이라고 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "선물을 받은 사람이 하는 말로 가장 알맞은 것은 무엇일까요?",
+       "choices": [
+        "This is for you.",
+        "Thank you! I like it.",
+        "Here you are.",
+        "Happy birthday!"
+       ],
+       "answer": "Thank you! I like it.",
+       "hint": "받는 사람이 하는 말과 주는 사람이 하는 말을 구별해요.",
+       "explain": "선물을 받으면 Thank you! I like it.(고마워! 마음에 들어.)이라고 해요. 나머지는 주거나 축하하는 사람이 하는 말이에요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "How old are you?(몇 살이니?)와 How are you?(어떻게 지내?)를 구별해요. old가 있으면 나이를 묻는 말이에요.",
+    "나이를 말할 때 I'm nine.의 nine과 I'm fine.의 fine을 헷갈리지 않아요.",
+    "This is for you.는 주는 사람이, Thank you.는 받는 사람이 해요."
+   ]
+  },
+  {
+   "topicId": "e32-12-2",
+   "title": "노래와 이야기 즐기기",
+   "goal": "짧은 영어 챈트와 이야기를 읽고 리듬을 느끼며, 내용을 이해하고 끝소리가 같은 낱말을 찾을 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "챈트는 박자에 맞춰 말하듯 부르는 노래예요. 손뼉을 치며 따라 해 봐요.",
+      "노래 가사에는 끝소리가 같은 낱말이 자주 나와요. cat과 hat, ten과 pen처럼요. 이런 낱말을 '라임'이라고 해요.",
+      "라임을 찾으면 노래의 리듬이 더 잘 느껴지고 가사도 쉽게 외워져요."
+     ],
+     "example": {
+      "q": "cat과 끝소리가 같은 낱말은 hat과 dog 중 무엇일까요?",
+      "steps": [
+       "cat은 '-at'으로 끝나요.",
+       "hat도 -at으로 끝나요. dog는 -og예요."
+      ],
+      "a": "hat"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "bed와 끝소리가 같은 낱말은 무엇일까요?",
+       "choices": [
+        "red",
+        "bag",
+        "box",
+        "ten"
+       ],
+       "answer": "red",
+       "hint": "bed는 '-ed'로 끝나요.",
+       "explain": "bed와 red는 둘 다 -ed로 끝나서 끝소리가 같아요. ten은 -en으로 끝나서 달라요."
+      },
+      {
+       "kind": "choice",
+       "q": "챈트를 읽고 물음에 답하세요.  Clap, clap, clap! Tap, tap, tap! One, two, three, dance with me!  three와 끝소리가 같은 낱말은 무엇일까요?",
+       "choices": [
+        "clap",
+        "tap",
+        "me",
+        "dance"
+       ],
+       "answer": "me",
+       "hint": "three의 끝소리는 '이'예요.",
+       "explain": "three와 me는 둘 다 '이' 소리로 끝나서 라임이 돼요."
+      },
+      {
+       "kind": "short",
+       "q": "챈트를 읽고 물음에 답하세요.  Clap, clap, clap! Tap, tap, tap! One, two, three, dance with me!  clap과 끝소리가 같은 낱말을 챈트에서 찾아 쓰세요.",
+       "answer": "tap",
+       "accept": [
+        "Tap"
+       ],
+       "hint": "clap은 '-ap'으로 끝나요.",
+       "explain": "clap과 tap은 둘 다 -ap으로 끝나서 끝소리가 같아요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "짧은 이야기를 읽을 때는 '누가', '무엇을' 했는지 찾아요.",
+      "같은 모양의 문장이 되풀이되면 이야기의 흐름을 따라가기 쉬워요.",
+      "모르는 낱말은 앞뒤 문장을 보고 뜻을 짐작해 봐요."
+     ],
+     "example": {
+      "q": "\"A cat has a red hat.\" 고양이가 가진 모자는 무슨 색일까요?",
+      "steps": [
+       "hat은 모자예요.",
+       "hat 앞의 red가 색깔이에요. red는 빨간색이에요."
+      ],
+      "a": "빨간색"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 물음에 답하세요.  It is Tom's birthday. Mom has a cake. Dad has a big box. Tom opens the box. It's a robot! Tom is happy.  누구의 생일인가요?",
+       "choices": [
+        "Tom",
+        "Mom",
+        "Dad"
+       ],
+       "answer": "Tom",
+       "hint": "첫 문장을 잘 읽어 봐요.",
+       "explain": "첫 문장 It is Tom's birthday.는 'Tom의 생일이에요.'라는 뜻이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 물음에 답하세요.  It is Tom's birthday. Mom has a cake. Dad has a big box. Tom opens the box. It's a robot! Tom is happy.  상자 안에 든 것은 무엇인가요?",
+       "choices": [
+        "케이크",
+        "공",
+        "인형",
+        "로봇"
+       ],
+       "answer": "로봇",
+       "hint": "Tom이 상자를 연 다음 문장을 봐요.",
+       "explain": "Tom이 상자를 열자 It's a robot!이라고 했으니 상자 안에는 로봇이 들어 있어요. 케이크는 엄마가 가지고 있었어요."
+      },
+      {
+       "kind": "short",
+       "q": "이야기를 읽고 물음에 답하세요.  It is Tom's birthday. Mom has a cake. Dad has a big box. Tom opens the box. It's a robot! Tom is happy.  아빠가 가지고 있던 것을 영어 낱말 하나로 쓰세요.",
+       "answer": "box",
+       "accept": [
+        "Box",
+        "big box",
+        "a big box"
+       ],
+       "hint": "Dad has a big ___. 문장을 찾아요.",
+       "explain": "Dad has a big box.라고 했으니 아빠는 큰 상자(box)를 가지고 있었어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "라임은 글자 모양이 아니라 끝소리로 찾아요. tree와 me는 글자는 달라도 끝소리가 '이'로 같아요.",
+      "이야기는 처음, 가운데, 끝의 순서가 있어요. 무슨 일이 먼저 일어나고 그다음에 무슨 일이 일어났는지 정리해요.",
+      "등장인물의 처음 모습과 끝 모습을 비교하면 이야기에서 무엇이 바뀌었는지 알 수 있어요."
+     ],
+     "example": {
+      "q": "\"I see a bee. The bee is in a tree.\" 이 문장에서 bee와 끝소리가 같은 낱말 두 개는 무엇일까요?",
+      "steps": [
+       "bee의 끝소리는 '이'예요.",
+       "see와 tree도 '이' 소리로 끝나요."
+      ],
+      "a": "see, tree"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "끝소리가 나머지와 다른 낱말은 무엇일까요?",
+       "choices": [
+        "bee",
+        "cat",
+        "tree",
+        "me"
+       ],
+       "answer": "cat",
+       "hint": "각 낱말의 마지막 소리를 말해 봐요.",
+       "explain": "bee, tree, me는 모두 '이' 소리로 끝나서 라임이에요. cat은 '트' 소리로 끝나요."
+      },
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 물음에 답하세요.  A little bird can't fly. The bird sings, \"Help me!\" A big bird comes. \"Flap, flap! Like this!\" Now the little bird can fly.  (flap: 날개를 퍼덕이다)  이야기 끝에서 작은 새는 어떻게 되었나요?",
+       "choices": [
+        "노래를 멈췄어요.",
+        "날 수 있게 되었어요.",
+        "큰 새와 헤어졌어요.",
+        "여전히 날지 못해요."
+       ],
+       "answer": "날 수 있게 되었어요.",
+       "hint": "마지막 문장의 Now(이제)에 주목해요.",
+       "explain": "처음에는 A little bird can't fly.였지만, 마지막에 Now the little bird can fly.라고 했으니 날 수 있게 되었어요."
+      },
+      {
+       "kind": "choice",
+       "q": "이야기를 읽고 일어난 순서대로 늘어놓으세요.  A little bird can't fly. The bird sings, \"Help me!\" A big bird comes. \"Flap, flap! Like this!\" Now the little bird can fly.  (가) A big bird comes.  (나) A little bird can't fly.  (다) Now the little bird can fly.",
+       "choices": [
+        "(가)-(나)-(다)",
+        "(나)-(다)-(가)",
+        "(나)-(가)-(다)",
+        "(다)-(가)-(나)"
+       ],
+       "answer": "(나)-(가)-(다)",
+       "hint": "처음에 작은 새는 어땠는지, 누가 도와주러 왔는지, 마지막에 어떻게 되었는지 생각해요.",
+       "explain": "작은 새가 날지 못하고(나), 큰 새가 와서 가르쳐 주고(가), 마침내 날 수 있게 돼요(다)."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "라임은 글자 모양이 아니라 끝소리로 찾아요. three와 me는 글자는 달라도 끝소리가 같아요.",
+    "이야기를 읽을 때 한 문장만 보고 답하지 말고 처음부터 끝까지 읽어요.",
+    "can과 can't처럼 작은 차이로 뜻이 반대가 되는 말을 조심해요. 이야기의 처음과 끝에서 바뀐 부분을 찾아요."
+   ]
+  }
+ ]
+}

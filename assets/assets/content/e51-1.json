@@ -1,0 +1,363 @@
+{
+ "unitId": "e51-1",
+ "topics": [
+  {
+   "topicId": "e51-1-1",
+   "title": "어느 나라에서 왔는지 묻고 답하기",
+   "goal": "Where are you from?으로 어느 나라에서 왔는지 묻고, I'm from ~.으로 대답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "처음 만난 친구에게 어느 나라에서 왔는지 궁금할 때는 Where are you from?이라고 물어요.",
+      "대답할 때는 I'm from 다음에 나라 이름을 붙여요. 예를 들면 I'm from Korea.(나는 한국에서 왔어.)예요.",
+      "나라 이름은 사람 이름처럼 항상 대문자로 시작해요. Korea, Canada, China처럼요."
+     ],
+     "example": {
+      "q": "Where are you from?에 '나는 캐나다에서 왔어.'라고 대답해 보세요.",
+      "steps": [
+       "'나는 ~에서 왔어'는 I'm from ~.이에요.",
+       "캐나다는 영어로 Canada예요.",
+       "둘을 합치면 I'm from Canada.가 돼요."
+      ],
+      "a": "I'm from Canada."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "어느 나라에서 왔는지 묻는 말로 알맞은 것을 고르세요.",
+       "choices": [
+        "Where are you from?",
+        "How old are you?",
+        "What is your name?",
+        "How are you?"
+       ],
+       "answer": "Where are you from?",
+       "hint": "'어디'를 뜻하는 낱말과 '~로부터'를 뜻하는 낱말이 들어 있어요.",
+       "explain": "Where는 '어디', from은 '~에서(부터)'라는 뜻이라서 Where are you from?은 '너는 어디에서 왔니?'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nI'm ______ Korea. (나는 한국에서 왔어.)",
+       "answer": "from",
+       "accept": [
+        "From"
+       ],
+       "hint": "질문 Where are you ______?에 들어간 낱말과 같아요.",
+       "explain": "'~에서 왔어'는 I'm from ~.이라고 말해요. 그래서 빈칸에는 from이 들어가요."
+      },
+      {
+       "kind": "choice",
+       "q": "나라 이름을 바르게 쓴 것을 고르세요.",
+       "choices": [
+        "Korea",
+        "korea",
+        "koreA",
+        "KOrea"
+       ],
+       "answer": "Korea",
+       "hint": "나라 이름은 첫 글자만 대문자로 써요.",
+       "explain": "나라 이름은 첫 글자를 대문자로, 나머지는 소문자로 써서 Korea가 맞아요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "다른 사람이 어디에서 왔는지 물을 때는 주인공에 맞춰 be동사를 바꿔요. 그 아이라면 Where is he from?, 그 여자아이라면 Where is she from?이라고 해요.",
+      "대답도 똑같이 바꿔요. He's from China.(그는 중국에서 왔어.), She's from Spain.(그녀는 스페인에서 왔어.)처럼요.",
+      "Are you from France?처럼 '~에서 왔니?' 하고 물으면 Yes, I am. 또는 No, I'm not.으로 대답해요."
+     ],
+     "example": {
+      "q": "A: Where is she from? B: She's from ______. (그녀는 브라질에서 왔어.) 빈칸에 알맞은 나라 이름은?",
+      "steps": [
+       "브라질은 영어로 Brazil이에요.",
+       "나라 이름이니까 첫 글자 B를 대문자로 써요.",
+       "She's from Brazil.이 완성돼요."
+      ],
+      "a": "Brazil"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "A: Where is he from?\nB: ______\n빈칸에 알맞은 대답을 고르세요.",
+       "choices": [
+        "He's Kenya from.",
+        "She's from Kenya.",
+        "He's from Kenya.",
+        "I'm from Kenya."
+       ],
+       "answer": "He's from Kenya.",
+       "hint": "질문에서 누구에 대해 물었는지 살펴보세요.",
+       "explain": "he(그)에 대해 물었으니 He's from ~.으로 대답해야 해요. I'm은 나, She's는 그녀에 대한 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Are you from Japan?\nB: ______ I'm from Korea.\n빈칸에 알맞은 말을 고르세요.",
+       "choices": [
+        "Yes, you are.",
+        "No, you aren't.",
+        "Yes, I am.",
+        "No, I'm not."
+       ],
+       "answer": "No, I'm not.",
+       "hint": "B는 실제로 어느 나라에서 왔다고 했나요?",
+       "explain": "B는 한국에서 왔으니 일본에서 왔냐는 질문에는 No, I'm not.(아니, 그렇지 않아.)이라고 해야 해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nA: Where ______ she from?\nB: She's from Egypt.",
+       "answer": "is",
+       "accept": [
+        "Is"
+       ],
+       "hint": "she와 함께 쓰는 be동사는 am, are, is 중 무엇일까요?",
+       "explain": "she, he와는 is를 함께 써요. 그래서 Where is she from?이 맞아요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "대화를 읽고 누가 어느 나라에서 왔는지 정리할 수 있어야 해요. 이름과 he, she를 잘 연결해 보세요.",
+      "자기소개를 할 때는 이름, 나라, 사는 곳을 차례로 말하면 자연스러워요. Hi, I'm Mina. I'm from Korea.처럼요."
+     ],
+     "example": {
+      "q": "Tom: I'm from Australia. Nice to meet you. 이 말을 듣고 친구에게 Tom을 소개하려면?",
+      "steps": [
+       "Tom은 남자아이니까 he를 써요.",
+       "He's from ~.에 Australia를 넣어요.",
+       "This is Tom. He's from Australia."
+      ],
+      "a": "This is Tom. He's from Australia."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "passage": "Mina: Hi, I'm Mina. I'm from Korea. Where are you from?\nLeo: I'm Leo. I'm from Mexico.\nMina: Who is that girl?\nLeo: She's my friend, Emma. She's from the UK.",
+       "q": "글을 읽고 바르게 짝지은 것을 고르세요.",
+       "choices": [
+        "Leo - Korea",
+        "Emma - the UK",
+        "Mina - Mexico",
+        "Leo - the UK"
+       ],
+       "answer": "Emma - the UK",
+       "hint": "She's my friend, Emma. 다음 문장을 다시 읽어 보세요.",
+       "explain": "Mina는 한국, Leo는 멕시코, Emma는 영국(the UK)에서 왔어요. 그래서 Emma - the UK가 맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "문장의 순서를 바르게 배열하면 몇 번째에 오는 말이 from일까요?\n(Peru / from / is / he) 그는 페루에서 왔어.",
+       "choices": [
+        "첫 번째",
+        "두 번째",
+        "세 번째",
+        "네 번째"
+       ],
+       "answer": "세 번째",
+       "hint": "먼저 우리말에 맞게 영어 문장을 완성해 보세요.",
+       "explain": "He is from Peru.로 배열하면 He(1) is(2) from(3) Peru(4)라서 from은 세 번째예요."
+      },
+      {
+       "kind": "choice",
+       "q": "대화의 흐름이 자연스럽지 않은 것을 고르세요.",
+       "choices": [
+        "A: Are you from Canada? B: No, I'm not.",
+        "A: Where are you from? B: I'm from India.",
+        "A: Is he from Italy? B: Yes, he is.",
+        "A: Where is she from? B: She's eleven years old."
+       ],
+       "answer": "A: Where is she from? B: She's eleven years old.",
+       "hint": "질문이 무엇을 물었는지, 대답이 그 질문에 맞는지 하나씩 확인해 보세요.",
+       "explain": "Where is she from?은 어느 나라에서 왔는지 물었는데, 나이(열한 살)로 대답해서 어울리지 않아요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "I'm from korea.처럼 나라 이름을 소문자로 쓰는 실수가 많아요. 나라 이름은 첫 글자를 꼭 대문자로 써요.",
+    "Where is he from?에 I'm from ~.으로 대답하는 경우가 있어요. 질문한 사람이 누구인지 보고 He's / She's로 바꿔 대답해요.",
+    "I'm Korea.라고 하면 '나는 한국이야'가 돼요. '한국에서 왔어'는 from을 꼭 넣어 I'm from Korea.라고 해요."
+   ]
+  },
+  {
+   "topicId": "e51-1-2",
+   "title": "사는 곳 말하기(I live in ~)",
+   "goal": "I live in ~.으로 내가 사는 곳을 말하고, Where do you live?로 사는 곳을 물을 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "내가 사는 곳을 말할 때는 I live in 다음에 도시나 나라 이름을 붙여요. I live in Seoul.(나는 서울에 살아.)처럼요.",
+      "live는 '살다', in은 '~에(안에)'라는 뜻이에요.",
+      "어디에 사는지 물을 때는 Where do you live?라고 해요."
+     ],
+     "example": {
+      "q": "'나는 부산에 살아.'를 영어로 말해 보세요.",
+      "steps": [
+       "'나는 ~에 살아'는 I live in ~.이에요.",
+       "부산은 Busan이에요. 도시 이름도 대문자로 시작해요.",
+       "I live in Busan."
+      ],
+      "a": "I live in Busan."
+     },
+     "problems": [
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nI ______ in Daegu. (나는 대구에 살아.)",
+       "answer": "live",
+       "accept": [
+        "Live"
+       ],
+       "hint": "'살다'를 뜻하는 낱말이에요.",
+       "explain": "'살다'는 live예요. I live in Daegu.가 돼요."
+      },
+      {
+       "kind": "choice",
+       "q": "어디에 사는지 묻는 말로 알맞은 것을 고르세요.",
+       "choices": [
+        "Where are you from?",
+        "What do you like?",
+        "Where is the park?",
+        "Where do you live?"
+       ],
+       "answer": "Where do you live?",
+       "hint": "'살다'라는 낱말이 들어 있는 질문을 찾아보세요.",
+       "explain": "Where do you live?는 '너는 어디에 사니?'예요. Where are you from?은 어느 나라에서 왔는지 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "I live ______ Incheon. 빈칸에 알맞은 낱말을 고르세요.",
+       "choices": [
+        "on",
+        "in",
+        "to",
+        "at"
+       ],
+       "answer": "in",
+       "hint": "도시나 나라처럼 넓은 장소 '안에' 산다는 뜻이에요.",
+       "explain": "도시나 나라에 산다고 할 때는 in을 써요. I live in Incheon."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "다른 사람이 사는 곳을 말할 때 he, she 뒤에서는 live가 lives로 바뀌어요. She lives in Jeju.처럼요.",
+      "그래서 질문도 Where does he live? / Where does she live?로 바뀌어요. 이때 does가 있으니 live는 그대로 써요.",
+      "왔던 나라와 지금 사는 곳이 다를 수도 있어요. I'm from Canada, but I live in Korea.(나는 캐나다에서 왔지만 한국에 살아.)"
+     ],
+     "example": {
+      "q": "A: Where does Jisu live? B: She ______ in Gwangju. 빈칸에 알맞은 말은?",
+      "steps": [
+       "주인공이 she(그녀)예요.",
+       "she 뒤에서는 live에 s를 붙여 lives로 써요.",
+       "She lives in Gwangju."
+      ],
+      "a": "lives"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "He ______ in London. 빈칸에 알맞은 말을 고르세요.",
+       "choices": [
+        "lives",
+        "is live",
+        "live",
+        "living"
+       ],
+       "answer": "lives",
+       "hint": "주인공이 he일 때 동사 끝이 어떻게 바뀌는지 떠올려 보세요.",
+       "explain": "he, she 뒤에서는 live에 s를 붙여 lives라고 써요. He lives in London."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요.\nA: Where ______ she live?\nB: She lives in Ulsan.",
+       "answer": "does",
+       "accept": [
+        "Does"
+       ],
+       "hint": "she에 대해 물을 때 do 대신 쓰는 낱말이에요.",
+       "explain": "she, he에 대해 물을 때는 do 대신 does를 써서 Where does she live?라고 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "'나는 중국에서 왔지만 서울에 살아.'를 바르게 쓴 것을 고르세요.",
+       "choices": [
+        "I'm from China, but I lives in Seoul.",
+        "I live in China, but I'm from Seoul.",
+        "I'm from China, but I live in Seoul.",
+        "I'm from Seoul, but I live in China."
+       ],
+       "answer": "I'm from China, but I live in Seoul.",
+       "hint": "온 나라는 from 뒤에, 사는 곳은 live in 뒤에 와요.",
+       "explain": "중국은 온 나라라서 from 뒤에, 서울은 사는 곳이라서 live in 뒤에 와요. I 뒤에는 lives가 아니라 live를 써요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "자기소개 글에서 '온 나라'와 '사는 곳'을 구분해서 읽는 연습을 해요. from 뒤와 live in 뒤를 잘 보세요.",
+      "Where are you from?과 Where do you live?는 둘 다 Where로 시작하지만 묻는 내용이 달라요. 대답도 그에 맞게 해야 해요."
+     ],
+     "example": {
+      "q": "Ben: I'm from the USA. Now I live in Busan. Ben은 지금 어디에 살까요?",
+      "steps": [
+       "from 뒤의 the USA는 Ben이 온 나라예요.",
+       "live in 뒤의 Busan이 지금 사는 곳이에요.",
+       "그래서 Ben은 부산에 살아요."
+      ],
+      "a": "Busan"
+     },
+     "problems": [
+      {
+       "kind": "short",
+       "passage": "Hello, I'm Sofia. I'm from Spain. My family lives in Korea now. We live in Suwon. I like Korean food.",
+       "q": "Sofia는 지금 어느 도시에 살고 있나요? 영어로 쓰세요.",
+       "answer": "Suwon",
+       "accept": [
+        "suwon"
+       ],
+       "hint": "We live in 다음에 나오는 도시 이름을 찾아보세요.",
+       "explain": "We live in Suwon.이라고 했으니 Sofia는 수원에 살아요. Spain은 Sofia가 온 나라예요."
+      },
+      {
+       "kind": "choice",
+       "passage": "Hello, I'm Sofia. I'm from Spain. My family lives in Korea now. We live in Suwon. I like Korean food.",
+       "q": "글의 내용과 맞지 않는 것을 고르세요.",
+       "choices": [
+        "Sofia는 스페인에서 왔어요.",
+        "Sofia는 스페인의 수원에 살아요.",
+        "Sofia의 가족은 지금 한국에 살아요.",
+        "Sofia는 한국 음식을 좋아해요."
+       ],
+       "answer": "Sofia는 스페인의 수원에 살아요.",
+       "hint": "Suwon은 어느 나라에 있는 도시인지 글에서 확인해 보세요.",
+       "explain": "Sofia는 스페인에서 왔고, 지금은 한국의 수원에 살아요. 수원이 스페인에 있다는 말은 틀렸어요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: ______\nB: I live in Jeonju. It's a beautiful city.\n빈칸에 알맞은 질문을 고르세요.",
+       "choices": [
+        "Do you live in Jeonju? No, I don't.",
+        "Where are you from?",
+        "Where do you live?",
+        "Where does she live?"
+       ],
+       "answer": "Where do you live?",
+       "hint": "B는 I live in ~.으로 자기가 사는 곳을 말했어요.",
+       "explain": "B가 '나는 전주에 살아.'라고 했으니 '너는 어디에 사니?'라는 Where do you live?가 알맞아요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "She live in Seoul.처럼 s를 빠뜨리는 실수가 많아요. he, she 뒤에서는 lives로 써요.",
+    "Where does she lives?처럼 does와 lives를 같이 쓰면 틀려요. does가 있으면 live는 그대로 써요.",
+    "Where do you live?에 I'm from ~.으로 대답하면 질문과 맞지 않아요. 사는 곳은 I live in ~.으로 말해요."
+   ]
+  }
+ ]
+}

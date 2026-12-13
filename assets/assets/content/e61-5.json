@@ -1,0 +1,348 @@
+{
+ "unitId": "e61-5",
+ "topics": [
+  {
+   "topicId": "e61-5-1",
+   "title": "사람의 생김새 묘사하기",
+   "goal": "What does he/she look like?에 답하며 머리 모양, 눈, 키, 옷차림으로 사람의 생김새를 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "생김새를 물을 때는 What does he look like?(그는 어떻게 생겼니?)라고 해요.",
+      "머리 모양은 has로 말해요. He has short hair.(그는 머리가 짧아요.) She has long hair.(그녀는 머리가 길어요.)",
+      "키는 is로 말해요. He is tall.(그는 키가 커요.) She is short.(그녀는 키가 작아요.)"
+     ],
+     "example": {
+      "q": "'그녀는 머리가 길어요.'가 되도록 빈칸을 채우세요. She ( ) long hair.",
+      "steps": [
+       "머리 모양은 has로 말해요.",
+       "She has long hair.예요."
+      ],
+      "a": "has"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "He has short hair.의 뜻은 무엇일까요?",
+       "choices": [
+        "그는 키가 작아요.",
+        "그는 머리가 짧아요.",
+        "그는 머리가 길어요.",
+        "그는 눈이 커요."
+       ],
+       "answer": "그는 머리가 짧아요.",
+       "hint": "hair는 '머리카락'이에요.",
+       "explain": "short hair는 '짧은 머리'예요. He has short hair.는 '그는 머리가 짧아요.'예요. 키가 작다는 He is short.예요."
+      },
+      {
+       "kind": "choice",
+       "q": "'그는 어떻게 생겼니?'를 영어로 바르게 쓴 것은 무엇일까요?",
+       "choices": [
+        "What does he like?",
+        "What does he do?",
+        "How old is he?",
+        "What does he look like?"
+       ],
+       "answer": "What does he look like?",
+       "hint": "look은 '~하게 보이다'라는 뜻이에요.",
+       "explain": "생김새는 What does he look like?로 물어요. What does he like?는 '그는 무엇을 좋아하니?'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. She is ( ). (그녀는 키가 커요.)",
+       "answer": "tall",
+       "accept": [],
+       "hint": "short의 반대말이에요. t로 시작해요.",
+       "explain": "'키가 큰'은 tall이에요. She is tall.은 '그녀는 키가 커요.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "머리 색과 모양을 함께 말할 수 있어요. long straight hair(긴 생머리), short curly hair(짧은 곱슬머리), brown hair(갈색 머리).",
+      "안경을 썼으면 He wears glasses., 지금 입고 있는 옷은 She's wearing a red skirt.(빨간 치마를 입고 있어요.)라고 해요.",
+      "hair 앞에는 a를 붙이지 않아요. She has a long hair.(X) → She has long hair.(O)"
+     ],
+     "example": {
+      "q": "'그는 짧은 곱슬머리예요.'가 되도록 빈칸을 채우세요. He has short ( ) hair.",
+      "steps": [
+       "'곱슬곱슬한'은 curly예요."
+      ],
+      "a": "curly"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "다음 중 바른 문장은 무엇일까요?",
+       "choices": [
+        "She has long hair.",
+        "She have long hair.",
+        "She has a long hair.",
+        "She is long hair."
+       ],
+       "answer": "She has long hair.",
+       "hint": "has와 have 중 무엇을 쓰는지, hair 앞에 a가 필요한지 살펴보세요.",
+       "explain": "주어가 She이니까 has를 쓰고, hair 앞에는 a를 붙이지 않아요. 그래서 She has long hair.가 맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "He wears glasses.의 뜻은 무엇일까요?",
+       "choices": [
+        "그는 모자를 써요.",
+        "그는 장갑을 껴요.",
+        "그는 안경을 써요.",
+        "그는 유리컵을 들고 있어요."
+       ],
+       "answer": "그는 안경을 써요.",
+       "hint": "glasses는 눈에 쓰는 물건이에요.",
+       "explain": "glasses는 '안경'이에요. wear는 '쓰다, 입다, 끼다'라는 뜻이라서 He wears glasses.는 '그는 안경을 써요.'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. She's ( ) a yellow T-shirt. (그녀는 노란 티셔츠를 입고 있어요.)",
+       "answer": "wearing",
+       "accept": [],
+       "hint": "'입다'는 wear예요. 지금 입고 있으니 -ing를 붙여요.",
+       "explain": "지금 입고 있는 옷은 be wearing ~으로 말해요. She's wearing a yellow T-shirt."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "여러 특징을 and로 이어 한 문장으로 말할 수 있어요. She has big eyes and short hair.",
+      "설명을 모아 누구인지 찾을 때는 특징을 하나씩 확인하며 아닌 사람을 지워 나가요.",
+      "is 뒤에는 tall, short 같은 모습이, has 뒤에는 hair, eyes 같은 몸의 부분이 와요."
+     ],
+     "example": {
+      "q": "'그녀는 눈이 크고 머리가 길어요.' 빈칸 두 개를 채우세요. She ( ) big eyes ( ) long hair.",
+      "steps": [
+       "눈과 머리는 has로 말해요.",
+       "두 가지를 and로 이어요."
+      ],
+      "a": "has, and"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "설명을 읽고 물음에 답하세요. B가 말하는 사촌(cousin)은 누구일까요? A: What does your cousin look like? B: My cousin has long hair. My cousin doesn't wear glasses.",
+       "passage": "Amy: long straight hair, glasses\nBen: short curly hair, glasses\nCindy: long curly hair, no glasses\nDan: short straight hair, no glasses",
+       "choices": [
+        "Amy",
+        "Ben",
+        "Cindy",
+        "Dan"
+       ],
+       "answer": "Cindy",
+       "hint": "먼저 머리가 긴 사람을 찾고, 그중 안경을 쓰지 않은 사람을 골라요.",
+       "explain": "머리가 긴 사람은 Amy와 Cindy예요. 그중 안경을 쓰지 않은 사람은 Cindy예요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 틀린 문장은 무엇일까요?",
+       "choices": [
+        "He is tall.",
+        "She has big eyes.",
+        "He is short hair.",
+        "She wears glasses."
+       ],
+       "answer": "He is short hair.",
+       "hint": "hair 앞에 is와 has 중 무엇이 와야 할지 생각해 보세요.",
+       "explain": "머리 모양은 has로 말해요. He is short hair.가 아니라 He has short hair.가 맞아요."
+      },
+      {
+       "kind": "short",
+       "q": "틀린 낱말 하나를 바르게 고쳐 쓰세요. My brother have brown eyes.",
+       "answer": "has",
+       "accept": [],
+       "hint": "주어 My brother는 한 사람이에요.",
+       "explain": "주어가 한 사람(he)이니까 have를 has로 바꿔요. My brother has brown eyes."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "He is short hair.처럼 hair 앞에 is를 쓰기 쉬워요. 머리와 눈은 has, 키는 is로 말해요.",
+    "She has a long hair.처럼 hair 앞에 a를 붙이지 않아요.",
+    "What does he look like?(생김새)와 What does he like?(좋아하는 것)를 헷갈리지 않아요."
+   ]
+  },
+  {
+   "topicId": "e61-5-2",
+   "title": "인물 소개 글 읽기",
+   "goal": "인물을 소개하는 짧은 글을 읽고 생김새, 성격, 좋아하는 것을 찾을 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "인물 소개 글에는 이름, 생김새, 성격, 좋아하는 것, 잘하는 것이 자주 나와요.",
+      "질문의 낱말과 같은 낱말을 글에서 찾으면 답이 있는 문장을 빨리 찾을 수 있어요.",
+      "kind(친절한), funny(재미있는), smart(똑똑한), shy(수줍음을 타는)처럼 성격을 나타내는 말도 알아 둬요."
+     ],
+     "example": {
+      "q": "글 'This is my grandpa. He has white hair. He is very kind.'를 읽고 답하세요. 할아버지의 머리 색은 무엇일까요?",
+      "steps": [
+       "hair 앞의 낱말을 봐요.",
+       "white는 흰색이에요."
+      ],
+      "a": "흰색"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Leo의 머리 모양은 어떨까요?",
+       "passage": "This is my friend Leo. He is tall. He has short black hair. He is funny. He likes basketball.",
+       "choices": [
+        "짧은 검은 머리",
+        "긴 검은 머리",
+        "짧은 갈색 머리",
+        "긴 곱슬머리"
+       ],
+       "answer": "짧은 검은 머리",
+       "hint": "hair가 들어 있는 문장을 찾아보세요.",
+       "explain": "He has short black hair.라고 했어요. short는 짧은, black은 검은색이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Leo의 성격은 어떨까요?",
+       "passage": "This is my friend Leo. He is tall. He has short black hair. He is funny. He likes basketball.",
+       "choices": [
+        "수줍음을 타요.",
+        "재미있어요.",
+        "조용해요.",
+        "화를 잘 내요."
+       ],
+       "answer": "재미있어요.",
+       "hint": "He is 뒤에 성격을 나타내는 말이 있어요.",
+       "explain": "He is funny.라고 했어요. funny는 '재미있는, 웃기는'이라는 뜻이에요."
+      },
+      {
+       "kind": "short",
+       "q": "글을 읽고 물음에 답하세요. Leo가 좋아하는 운동을 영어로 쓰세요.",
+       "passage": "This is my friend Leo. He is tall. He has short black hair. He is funny. He likes basketball.",
+       "answer": "basketball",
+       "accept": [
+        "basket ball"
+       ],
+       "hint": "likes 뒤를 보세요.",
+       "explain": "He likes basketball.이라고 했어요. basketball은 농구예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "누구를 소개하는지 첫 문장에서 확인해요. This is my ~.나 Let me introduce ~.(~을 소개할게요.)를 찾아요.",
+      "생김새와 성격은 달라요. tall, curly는 생김새이고 kind, brave(용감한)는 성격이에요.",
+      "He, She, Her는 앞에 나온 사람을 다시 가리키는 말이에요."
+     ],
+     "example": {
+      "q": "'My aunt is a nurse. She is very kind.'에서 She가 가리키는 사람은 누구일까요?",
+      "steps": [
+       "She는 앞에 나온 여자 한 사람을 가리켜요.",
+       "앞 문장에 나온 사람은 my aunt예요."
+      ],
+      "a": "my aunt(이모 또는 고모)"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Yuri에 대한 내용으로 알맞은 것은 무엇일까요?",
+       "passage": "Let me introduce my sister, Yuri. She is in the fourth grade. She has long curly hair and big brown eyes. She is a little shy, but she is very smart. She is good at math. Her favorite food is spaghetti.",
+       "choices": [
+        "5학년이에요.",
+        "짧은 곱슬머리예요.",
+        "수학을 잘해요.",
+        "피자를 가장 좋아해요."
+       ],
+       "answer": "수학을 잘해요.",
+       "hint": "보기 하나하나를 글과 맞춰 보세요.",
+       "explain": "She is good at math.라고 했으니 수학을 잘해요. Yuri는 4학년이고, 긴 곱슬머리이며, 스파게티를 가장 좋아해요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Yuri의 성격을 나타낸 낱말 두 개는 무엇일까요?",
+       "passage": "Let me introduce my sister, Yuri. She is in the fourth grade. She has long curly hair and big brown eyes. She is a little shy, but she is very smart. She is good at math. Her favorite food is spaghetti.",
+       "choices": [
+        "long, curly",
+        "big, brown",
+        "fourth, math",
+        "shy, smart"
+       ],
+       "answer": "shy, smart",
+       "hint": "생김새가 아니라 성격을 나타내는 말을 찾아요.",
+       "explain": "She is a little shy, but she is very smart.에서 shy(수줍음을 타는)와 smart(똑똑한)가 성격이에요. long, curly, big, brown은 생김새예요."
+      },
+      {
+       "kind": "short",
+       "q": "글을 읽고 물음에 답하세요. Yuri가 가장 좋아하는 음식을 영어로 쓰세요.",
+       "passage": "Let me introduce my sister, Yuri. She is in the fourth grade. She has long curly hair and big brown eyes. She is a little shy, but she is very smart. She is good at math. Her favorite food is spaghetti.",
+       "answer": "spaghetti",
+       "accept": [],
+       "hint": "favorite food 뒤를 보세요.",
+       "explain": "Her favorite food is spaghetti.라고 했어요. favorite은 '가장 좋아하는'이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "글에 바로 쓰여 있지 않은 내용도 여러 문장을 모아 짐작할 수 있어요.",
+      "but 앞뒤에는 서로 반대되는 내용이 와요. He is small, but he is strong.(그는 작지만 힘이 세요.)",
+      "'알 수 없는 것' 문제는 보기마다 글에 근거가 있는지 하나씩 확인해요."
+     ],
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Mr. Han은 무엇을 가르치는 선생님일까요? (P.E.: 체육)",
+       "passage": "Mr. Han is our new P.E. teacher. He is tall and strong. He has short brown hair and wears glasses. He is kind and funny. He loves sports. Every morning, he runs around the playground before class. He always says, \"Exercise every day and drink a lot of water!\"",
+       "choices": [
+        "음악",
+        "체육",
+        "미술",
+        "영어"
+       ],
+       "answer": "체육",
+       "hint": "첫 문장의 P.E.를 살펴보세요.",
+       "explain": "Mr. Han is our new P.E. teacher.라고 했어요. P.E.는 체육이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Mr. Han에 대해 이 글로 알 수 없는 것은 무엇일까요?",
+       "passage": "Mr. Han is our new P.E. teacher. He is tall and strong. He has short brown hair and wears glasses. He is kind and funny. He loves sports. Every morning, he runs around the playground before class. He always says, \"Exercise every day and drink a lot of water!\"",
+       "choices": [
+        "키",
+        "머리 모양",
+        "좋아하는 음식",
+        "아침마다 하는 일"
+       ],
+       "answer": "좋아하는 음식",
+       "hint": "보기마다 글에 그 내용이 있는지 찾아보세요.",
+       "explain": "키(tall), 머리 모양(short brown hair), 아침에 하는 일(운동장 달리기)은 글에 있지만 좋아하는 음식은 나오지 않아요."
+      },
+      {
+       "kind": "choice",
+       "q": "글을 읽고 물음에 답하세요. Mr. Han이 학생들에게 가장 바라는 것은 무엇일까요?",
+       "passage": "Mr. Han is our new P.E. teacher. He is tall and strong. He has short brown hair and wears glasses. He is kind and funny. He loves sports. Every morning, he runs around the playground before class. He always says, \"Exercise every day and drink a lot of water!\"",
+       "choices": [
+        "운동하고 물을 많이 마셔 건강해지기",
+        "책을 많이 읽기",
+        "그림을 잘 그리기",
+        "일찍 학교에 오기"
+       ],
+       "answer": "운동하고 물을 많이 마셔 건강해지기",
+       "hint": "Mr. Han이 늘 하는 말을 살펴보세요.",
+       "explain": "Mr. Han은 늘 '매일 운동하고 물을 많이 마셔라!'라고 말해요. 학생들이 건강하기를 바라는 거예요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "생김새를 묻는데 성격을 나타내는 말(kind, funny)을 고르기 쉬워요. 묻는 것이 생김새인지 성격인지 먼저 확인해요.",
+    "글에 없는 내용을 상상해서 답하지 않아요. 답의 근거가 되는 문장을 꼭 찾아요."
+   ]
+  }
+ ]
+}

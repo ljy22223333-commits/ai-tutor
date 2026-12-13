@@ -1,0 +1,359 @@
+{
+ "unitId": "e42-10",
+ "topics": [
+  {
+   "topicId": "e42-10-1",
+   "title": "몇 시인지 묻고 답하기",
+   "goal": "What time is it?으로 시각을 묻고 It's seven.이나 It's two thirty.처럼 시각을 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "지금 몇 시인지 물을 때는 What time is it?이라고 해요. '몇 시예요?'라는 뜻이에요.",
+      "정각일 때는 It's 뒤에 숫자를 영어로 말해요. 3시는 It's three.예요. 뒤에 o'clock을 붙여 It's three o'clock.이라고 해도 돼요.",
+      "숫자 낱말을 다시 떠올려요. one(1), two(2), three(3), four(4), five(5), six(6), seven(7), eight(8), nine(9), ten(10), eleven(11), twelve(12)."
+     ],
+     "example": {
+      "q": "시계가 8시 정각을 가리켜요. What time is it?에 어떻게 대답할까요?",
+      "steps": [
+       "8은 영어로 eight예요.",
+       "It's 뒤에 eight를 붙여요.",
+       "정각이니까 o'clock을 붙여도 돼요."
+      ],
+      "a": "It's eight. (It's eight o'clock.)"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "'몇 시예요?'를 영어로 바르게 말한 것을 골라 보세요.",
+       "choices": [
+        "What day is it?",
+        "What time is it?",
+        "How much is it?",
+        "What is it?"
+       ],
+       "answer": "What time is it?",
+       "hint": "'시간, 시각'을 뜻하는 낱말 time이 들어 있어요.",
+       "explain": "시각을 물을 때는 What time is it?이라고 해요. What day is it?은 요일을 묻는 말이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "시계가 5시 정각을 가리켜요. 알맞은 대답을 골라 보세요.",
+       "choices": [
+        "It's four o'clock.",
+        "It's fifteen o'clock.",
+        "It's six o'clock.",
+        "It's five o'clock."
+       ],
+       "answer": "It's five o'clock.",
+       "hint": "5를 영어로 무엇이라고 하는지 떠올려 보세요.",
+       "explain": "5는 five라서 It's five o'clock.이에요. fifteen은 15예요."
+      },
+      {
+       "kind": "short",
+       "q": "시계가 12시 정각을 가리켜요. It's ______ o'clock. 빈칸에 알맞은 영어 낱말을 쓰세요.",
+       "answer": "twelve",
+       "accept": [
+        "Twelve",
+        "TWELVE"
+       ],
+       "hint": "11은 eleven이에요. 그 다음 수예요.",
+       "explain": "12는 영어로 twelve라서 It's twelve o'clock.이에요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "'몇 시 몇 분'은 시와 분을 차례대로 말해요. 7시 30분은 It's seven thirty.예요.",
+      "분을 나타낼 때 자주 쓰는 낱말은 ten(10), fifteen(15), twenty(20), thirty(30), forty(40), fifty(50)예요.",
+      "o'clock은 정각일 때만 붙여요. 7시 30분에는 o'clock을 쓰지 않아요."
+     ],
+     "example": {
+      "q": "시계가 4시 20분을 가리켜요. 영어로 말해 보세요.",
+      "steps": [
+       "시를 먼저 말해요. 4는 four예요.",
+       "분을 이어서 말해요. 20은 twenty예요.",
+       "It's four twenty.라고 해요."
+      ],
+      "a": "It's four twenty."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "시계가 9시 30분을 가리켜요. 알맞은 말을 골라 보세요.",
+       "choices": [
+        "It's nine thirty o'clock.",
+        "It's thirty nine.",
+        "It's nine thirteen.",
+        "It's nine thirty."
+       ],
+       "answer": "It's nine thirty.",
+       "hint": "시를 먼저, 분을 나중에 말해요. 30은 thirty, 13은 thirteen이에요.",
+       "explain": "9시 30분은 시(nine)를 먼저, 분(thirty)을 나중에 말해 It's nine thirty.예요. o'clock은 정각에만 써요."
+      },
+      {
+       "kind": "choice",
+       "q": "It's two fifty.는 몇 시 몇 분일까요?",
+       "choices": [
+        "12시 50분",
+        "2시 15분",
+        "50시 2분",
+        "2시 50분"
+       ],
+       "answer": "2시 50분",
+       "hint": "two가 '시', fifty가 '분'이에요. fifty와 fifteen을 구별해 보세요.",
+       "explain": "two는 2시, fifty는 50분이에요. 그래서 2시 50분이에요. 15는 fifteen이에요."
+      },
+      {
+       "kind": "short",
+       "q": "시계가 11시 정각을 가리켜요. It's ______. 빈칸에 알맞은 영어 낱말 하나를 쓰세요.",
+       "answer": "eleven",
+       "accept": [
+        "Eleven",
+        "ELEVEN",
+        "eleven o'clock"
+       ],
+       "hint": "10은 ten, 12는 twelve예요. 그 사이 수예요.",
+       "explain": "11은 eleven이라서 It's eleven.(11시예요.)이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "시각을 듣고 몇 분 남았는지, 몇 분 지났는지 계산하는 문제도 나와요. 영어 시각을 먼저 숫자로 바꾸면 쉬워요.",
+      "thirteen(13)과 thirty(30), fourteen(14)과 forty(40), fifteen(15)과 fifty(50)처럼 비슷한 낱말을 잘 구별해야 해요. -teen은 10대, -ty는 10, 20, 30 같은 몇십이에요."
+     ],
+     "example": {
+      "q": "A: What time is it? B: It's three forty. 4시까지 몇 분 남았을까요?",
+      "steps": [
+       "three forty는 3시 40분이에요.",
+       "4시는 3시 60분과 같아요.",
+       "60 - 40 = 20이에요."
+      ],
+      "a": "20분"
+     },
+     "problems": [
+      {
+       "kind": "short",
+       "q": "A: What time is it?\nB: It's six fifteen.\n6시 30분까지 몇 분 남았을까요? (숫자만)",
+       "answer": "15",
+       "accept": [
+        "15분"
+       ],
+       "unit": "분",
+       "hint": "six fifteen을 숫자로 바꾸어 보세요. fifteen은 15예요.",
+       "explain": "six fifteen은 6시 15분이에요. 30 - 15 = 15이니까 15분 남았어요."
+      },
+      {
+       "kind": "choice",
+       "q": "철수는 학원 수업이 '4시 40분'에 시작한다고 친구에게 영어로 말하려고 해요. 알맞은 시각을 골라 보세요.",
+       "choices": [
+        "four forty",
+        "forty four",
+        "four fourteen",
+        "four four"
+       ],
+       "answer": "four forty",
+       "hint": "시를 먼저, 분을 나중에 말해요. 40은 -ty로 끝나요.",
+       "explain": "4시 40분은 four(시) forty(분)예요. fourteen은 14라서 4시 14분이 돼요."
+      },
+      {
+       "kind": "choice",
+       "passage": "I get up at seven. I go to school at eight thirty. I come home at two fifty. I go to bed at nine thirty.",
+       "q": "이 아이가 학교에 가는 시각과 집에 오는 시각을 바르게 짝지은 것을 골라 보세요.",
+       "choices": [
+        "7시 - 2시 50분",
+        "8시 30분 - 2시 50분",
+        "8시 30분 - 9시 30분",
+        "8시 13분 - 2시 15분"
+       ],
+       "answer": "8시 30분 - 2시 50분",
+       "hint": "go to school(학교에 가다)과 come home(집에 오다) 뒤의 시각을 찾아보세요.",
+       "explain": "학교에는 eight thirty(8시 30분)에 가고, 집에는 two fifty(2시 50분)에 와요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "What time is it?과 What day is it?을 헷갈려요. time은 시각, day는 요일이에요.",
+    "o'clock은 정각일 때만 붙여요. It's seven thirty o'clock.은 틀려요.",
+    "thirteen(13)과 thirty(30), fifteen(15)과 fifty(50)를 바꿔 말하기 쉬워요. -teen은 10대, -ty는 몇십이에요."
+   ]
+  },
+  {
+   "topicId": "e42-10-2",
+   "title": "~할 시간이에요",
+   "goal": "It's time for lunch.나 It's time to go home.처럼 무엇을 할 시간인지 말할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "'~할 시간이에요'라고 말할 때는 It's time for 뒤에 하는 일을 붙여요. It's time for lunch.는 '점심 먹을 시간이에요.'예요.",
+      "breakfast(아침밥), lunch(점심밥), dinner(저녁밥), bed(잠자리) 같은 낱말을 for 뒤에 써요.",
+      "It's time for bed.는 '잘 시간이에요.'라는 뜻이에요."
+     ],
+     "example": {
+      "q": "저녁 7시예요. 엄마가 '저녁 먹을 시간이야.'라고 말해요. 영어로 어떻게 말할까요?",
+      "steps": [
+       "'~할 시간이야'는 It's time for예요.",
+       "저녁밥은 dinner예요.",
+       "It's time for dinner.라고 말해요."
+      ],
+      "a": "It's time for dinner."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "It's time for breakfast.의 뜻으로 알맞은 것을 골라 보세요.",
+       "choices": [
+        "잘 시간이에요.",
+        "아침이 좋아요.",
+        "점심 먹을 시간이에요.",
+        "아침 먹을 시간이에요."
+       ],
+       "answer": "아침 먹을 시간이에요.",
+       "hint": "breakfast는 하루의 첫 끼니예요.",
+       "explain": "breakfast는 아침밥이라서 '아침 먹을 시간이에요.'예요."
+      },
+      {
+       "kind": "choice",
+       "q": "밤 9시 30분이에요. '잘 시간이에요.'를 영어로 바르게 말한 것을 골라 보세요.",
+       "choices": [
+        "Time is bed.",
+        "It's time for lunch.",
+        "It's time for bed.",
+        "It's bed time for."
+       ],
+       "answer": "It's time for bed.",
+       "hint": "It's time for 뒤에 '잠자리'를 뜻하는 낱말을 붙여요.",
+       "explain": "'잘 시간이에요.'는 It's time for bed.예요. lunch는 점심이라 맞지 않아요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. It's 12:30. It's time for ______. (점심 먹을 시간이에요.) (영어 한 낱말)",
+       "answer": "lunch",
+       "accept": [
+        "Lunch",
+        "LUNCH"
+       ],
+       "hint": "낮 12시쯤 먹는 밥이에요.",
+       "explain": "점심밥은 lunch라서 It's time for lunch.예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "'~하러 갈 시간이에요'처럼 움직임을 말할 때는 It's time to 뒤에 하는 일을 붙여요. It's time to go home.은 '집에 갈 시간이에요.'예요.",
+      "for 뒤에는 lunch, bed처럼 이름 낱말이, to 뒤에는 go, get up, play처럼 '하다' 낱말이 와요.",
+      "What time is it?으로 시각을 묻고, 시각을 말한 뒤 무엇을 할 시간인지 덧붙이면 대화가 이어져요."
+     ],
+     "example": {
+      "q": "A: What time is it? B: It's eight. It's time ____ go to school. 빈칸에 알맞은 말은?",
+      "steps": [
+       "빈칸 뒤에 go(가다)라는 '하다' 낱말이 있어요.",
+       "'하다' 낱말 앞에는 to를 써요."
+      ],
+      "a": "to"
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "빈칸에 알맞은 낱말을 골라 보세요. It's time ____ dinner.",
+       "choices": [
+        "for",
+        "at",
+        "to",
+        "on"
+       ],
+       "answer": "for",
+       "hint": "빈칸 뒤의 dinner는 '저녁밥'이라는 이름 낱말이에요.",
+       "explain": "dinner처럼 이름 낱말 앞에는 for를 써서 It's time for dinner.라고 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "빈칸에 알맞은 낱말을 골라 보세요. It's seven. It's time ____ get up.",
+       "choices": [
+        "to",
+        "is",
+        "for",
+        "on"
+       ],
+       "answer": "to",
+       "hint": "get up(일어나다)은 '하다' 낱말이에요.",
+       "explain": "get up처럼 하는 일을 나타내는 말 앞에는 to를 써서 It's time to get up.(일어날 시간이에요.)이라고 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: What time is it?\nB: ________",
+       "choices": [
+        "It's three. It's time to go home.",
+        "Yes, it is.",
+        "It's Friday. It's time for lunch.",
+        "It's mine."
+       ],
+       "answer": "It's three. It's time to go home.",
+       "hint": "시각을 물었어요. 먼저 시각을 말한 대답을 찾아보세요.",
+       "explain": "시각을 물었으니 It's three.(3시예요.)라고 답하고 '집에 갈 시간이에요.'를 덧붙인 것이 알맞아요. Friday는 요일이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "하루 일과표를 보고 그 시각에 무엇을 할 시간인지 영어로 고를 수 있어요.",
+      "Hurry up!(서둘러!)이나 Let's go!(가자!) 같은 말과 함께 쓰면 실제 대화처럼 자연스러워요."
+     ],
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "수아의 일과표예요.\n7:00 일어나기\n8:30 학교 가기\n12:30 점심\n9:30(밤) 자기\nA: What time is it? B: It's twelve thirty. 이어질 말로 알맞은 것을 골라 보세요.",
+       "choices": [
+        "It's time to go to school.",
+        "It's time for lunch.",
+        "It's time to get up.",
+        "It's time for bed."
+       ],
+       "answer": "It's time for lunch.",
+       "hint": "twelve thirty를 숫자로 바꿔 일과표에서 찾아보세요.",
+       "explain": "twelve thirty는 12시 30분이고, 일과표에서 그때는 점심이에요. 그래서 It's time for lunch.예요."
+      },
+      {
+       "kind": "choice",
+       "q": "Mom: It's eight thirty! It's time to go to school. Hurry up!\n엄마가 이렇게 말한 까닭으로 가장 알맞은 것을 골라 보세요.",
+       "choices": [
+        "집에 올 시간이라서",
+        "학교에 갈 시간이라서",
+        "점심 먹을 시간이라서",
+        "잘 시간이라서"
+       ],
+       "answer": "학교에 갈 시간이라서",
+       "hint": "time to 뒤의 말을 읽어 보세요.",
+       "explain": "It's time to go to school.은 '학교에 갈 시간이야.'라는 뜻이고, Hurry up!은 '서둘러!'예요."
+      },
+      {
+       "kind": "choice",
+       "q": "다음 중 바르게 쓴 문장을 골라 보세요.",
+       "choices": [
+        "It's for time bed.",
+        "It's time for play soccer.",
+        "It's time to lunch.",
+        "It's time to play soccer."
+       ],
+       "answer": "It's time to play soccer.",
+       "hint": "'하다' 낱말 앞에는 to, 이름 낱말 앞에는 for예요. 낱말 순서도 확인하세요.",
+       "explain": "play(하다) 앞에는 to를 써서 It's time to play soccer.가 맞아요. lunch 앞에는 for, 순서는 It's time for ~예요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "It's time to lunch.처럼 이름 낱말 앞에 to를 쓰기 쉬워요. lunch, bed 앞에는 for예요.",
+    "It's time for go home.처럼 '하다' 낱말 앞에 for를 쓰기 쉬워요. go, get up 앞에는 to예요.",
+    "It's time 순서를 바꾸지 않아요. Time is lunch.가 아니라 It's time for lunch.예요."
+   ]
+  }
+ ]
+}

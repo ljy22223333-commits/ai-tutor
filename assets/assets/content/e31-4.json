@@ -1,0 +1,361 @@
+{
+ "unitId": "e31-4",
+ "topics": [
+  {
+   "topicId": "e31-4-1",
+   "title": "행동 지시하는 말 하기",
+   "goal": "Open the door. / Sit down, please.처럼 행동을 부탁하거나 지시하는 말을 하고, 알맞게 대답할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "무엇을 하라고 말할 때는 행동을 나타내는 말로 바로 시작해요. \"Stand up.\"(일어서.) \"Sit down.\"(앉아.)",
+      "open은 '열다', close는 '닫다'예요. \"Open the door.\"(문을 열어.) \"Close the window.\"(창문을 닫아.)",
+      "부탁을 들으면 \"Okay.\"(알았어.)나 \"Sure.\"(그래.)라고 대답해요."
+     ],
+     "example": {
+      "q": "선생님이 모두 일어나라고 말하려고 해요. 영어로 무엇이라고 할까요?",
+      "steps": [
+       "'일어서다'는 stand up이에요.",
+       "지시하는 말은 행동으로 바로 시작해요."
+      ],
+      "a": "Stand up."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "\"Sit down.\"의 뜻은 무엇일까요?",
+       "choices": [
+        "일어서요.",
+        "문을 열어요.",
+        "앉아요.",
+        "이리 와요."
+       ],
+       "answer": "앉아요.",
+       "hint": "down은 '아래로'라는 뜻이에요.",
+       "explain": "Sit down.은 '앉아.'라는 뜻이에요. '일어서.'는 Stand up.이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "'문을 열어.'를 영어로 바르게 말한 것은 무엇일까요?",
+       "choices": [
+        "Close the door.",
+        "Open the box.",
+        "Stand up.",
+        "Open the door."
+       ],
+       "answer": "Open the door.",
+       "hint": "'열다'는 open, '문'은 door예요.",
+       "explain": "Open the door.가 '문을 열어.'예요. Close the door.는 '문을 닫아.', Open the box.는 '상자를 열어.'예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 알맞은 낱말을 쓰세요. ___ the window. (창문을 닫아.)",
+       "answer": "Close",
+       "accept": [
+        "close"
+       ],
+       "hint": "'닫다'라는 뜻의 낱말이에요. c로 시작해요.",
+       "explain": "'닫다'는 close예요. 문장의 첫 글자라서 대문자로 Close라고 써요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "끝에 please를 붙이면 '~해 주세요'라는 공손한 부탁이 돼요. \"Open the box, please.\"(상자를 열어 주세요.)",
+      "please는 맨 앞에 써도 돼요. \"Please sit down.\"(앉아 주세요.)",
+      "\"Come here.\"(이리 와.)도 자주 쓰는 지시하는 말이에요."
+     ],
+     "example": {
+      "q": "'상자를 열어 주세요.'를 영어로 말해 보세요.",
+      "steps": [
+       "'상자를 열어.'는 Open the box.예요.",
+       "공손하게 부탁하려면 끝에 , please를 붙여요."
+      ],
+      "a": "Open the box, please."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "더 공손하게 부탁하는 말은 무엇일까요?",
+       "choices": [
+        "Close the door, please.",
+        "Close the door.",
+        "The door close."
+       ],
+       "answer": "Close the door, please.",
+       "hint": "'~해 주세요'라는 뜻의 낱말이 붙어 있는지 봐요.",
+       "explain": "please를 붙이면 공손한 부탁이 돼요. The door close.는 순서가 틀린 문장이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "A: Come here, please.  B: ___  빈칸에 알맞은 말은 무엇일까요?",
+       "choices": [
+        "Hello.",
+        "Okay.",
+        "I'm fine.",
+        "It's a box."
+       ],
+       "answer": "Okay.",
+       "hint": "부탁을 들었을 때 '알았어.'라고 하는 말을 찾아요.",
+       "explain": "부탁을 받아들일 때는 Okay.(알았어.)라고 대답해요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 '~해 주세요'라는 뜻의 낱말을 쓰세요. Sit down, ___.",
+       "answer": "please",
+       "accept": [
+        "Please"
+       ],
+       "hint": "공손하게 부탁할 때 붙이는 낱말이에요.",
+       "explain": "Sit down, please.는 '앉아 주세요.'라는 뜻이에요. please는 부탁을 공손하게 만들어요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "지시하는 말은 '무엇을 할지(행동) + 무엇을(물건)' 순서로 써요. Open + the box.",
+      "상황을 보고 알맞은 지시를 골라요. 방이 추우면 \"Close the window, please.\"라고 할 수 있어요.",
+      "반대말을 함께 기억해요. open ↔ close, stand up ↔ sit down."
+     ],
+     "example": {
+      "q": "교실이 너무 더워요. 창문 옆 친구에게 부탁하는 말은 무엇일까요?",
+      "steps": [
+       "더우니 창문을 열어야 해요. '열다'는 open이에요.",
+       "공손하게 please를 붙여요."
+      ],
+      "a": "Open the window, please."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "비가 들이쳐서 창문을 닫고 싶어요. 창문 옆 친구에게 할 말은 무엇일까요?",
+       "choices": [
+        "Open the window, please.",
+        "Close the window, please.",
+        "Open the door, please.",
+        "Stand up, please."
+       ],
+       "answer": "Close the window, please.",
+       "hint": "'닫다'와 '창문'이 모두 들어간 말을 찾아요.",
+       "explain": "창문(window)을 닫아(close) 달라는 부탁이니 Close the window, please.가 알맞아요."
+      },
+      {
+       "kind": "choice",
+       "q": "순서가 바른 문장은 무엇일까요?",
+       "choices": [
+        "Open the box, please.",
+        "The box open, please.",
+        "Please the box open.",
+        "Box the open, please."
+       ],
+       "answer": "Open the box, please.",
+       "hint": "행동을 나타내는 낱말이 맨 앞에 와요.",
+       "explain": "지시하는 말은 행동(Open)을 먼저 쓰고 그다음에 물건(the box)을 써요."
+      },
+      {
+       "kind": "short",
+       "q": "반대 뜻이 되도록 빈칸에 알맞은 낱말을 쓰세요. Stand up. ↔ Sit ___.",
+       "answer": "down",
+       "accept": [
+        "Down"
+       ],
+       "hint": "up은 '위로'예요. 그 반대말을 떠올려요.",
+       "explain": "Stand up.(일어서.)의 반대는 Sit down.(앉아.)이에요. up과 down은 반대말이에요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "The door open.처럼 물건을 먼저 쓰지 않아요. 행동(Open)을 먼저 말해요.",
+    "open과 close를 반대로 쓰지 않아요. open은 '열다', close는 '닫다'예요.",
+    "please를 문장 끝에 붙일 때는 앞에 쉼표(,)를 찍어요. Sit down, please."
+   ]
+  },
+  {
+   "topicId": "e31-4-2",
+   "title": "지시를 듣고 따라 하기",
+   "goal": "Touch your nose. / Clap your hands. 같은 지시를 듣고 무엇을 해야 하는지 알고 따라 할 수 있어요.",
+   "levels": [
+    {
+     "level": "기초",
+     "explain": [
+      "touch는 '만지다'예요. \"Touch your nose.\"는 '코를 만져.'라는 뜻이에요.",
+      "몸 이름도 알아 둬요. head(머리), nose(코), eyes(눈), ears(귀), hands(손)예요.",
+      "\"Clap your hands.\"는 '손뼉을 쳐.', \"Jump.\"는 '뛰어.'라는 뜻이에요."
+     ],
+     "example": {
+      "q": "\"Touch your head.\"를 들으면 무엇을 할까요?",
+      "steps": [
+       "touch는 '만지다'예요.",
+       "head는 '머리'예요."
+      ],
+      "a": "머리를 만져요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "\"Touch your nose.\"를 들으면 무엇을 할까요?",
+       "choices": [
+        "귀를 만져요.",
+        "손뼉을 쳐요.",
+        "코를 만져요.",
+        "자리에 앉아요."
+       ],
+       "answer": "코를 만져요.",
+       "hint": "nose는 얼굴 가운데에 있어요.",
+       "explain": "touch는 '만지다', nose는 '코'예요. 그래서 코를 만져요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"Clap your hands.\"를 들으면 무엇을 할까요?",
+       "choices": [
+        "손을 들어요.",
+        "머리를 만져요.",
+        "펄쩍 뛰어요.",
+        "손뼉을 쳐요."
+       ],
+       "answer": "손뼉을 쳐요.",
+       "hint": "clap은 두 손을 마주 부딪치는 거예요.",
+       "explain": "Clap your hands.는 '손뼉을 쳐.'라는 뜻이에요. '손을 들어.'는 Raise your hand.예요."
+      },
+      {
+       "kind": "short",
+       "q": "빈칸에 '귀'를 뜻하는 낱말을 쓰세요. Touch your ___. (귀를 만져.)",
+       "answer": "ears",
+       "accept": [
+        "ear",
+        "Ears",
+        "Ear"
+       ],
+       "hint": "e로 시작하고, 귀는 두 개라서 끝에 s를 붙여요.",
+       "explain": "귀는 ear이고, 두 귀를 말할 때는 ears예요. Touch your ears.는 '귀를 만져.'예요."
+      }
+     ]
+    },
+    {
+     "level": "기본",
+     "explain": [
+      "\"Raise your hand.\"는 '손을 들어.', \"Turn around.\"는 '빙글 돌아.'라는 뜻이에요.",
+      "지시를 이어서 말하기도 해요. \"Stand up and jump.\"는 '일어나서 뛰어.'예요. and(그리고) 앞뒤 행동을 순서대로 해요.",
+      "지시를 끝까지 듣고 나서 움직여요."
+     ],
+     "example": {
+      "q": "\"Stand up and turn around.\"를 들으면 어떻게 할까요?",
+      "steps": [
+       "Stand up은 '일어서'예요.",
+       "turn around는 '빙글 돌아'예요.",
+       "and로 이어져 있으니 순서대로 해요."
+      ],
+      "a": "일어선 다음 빙글 돌아요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "\"Raise your hand.\"를 들으면 무엇을 할까요?",
+       "choices": [
+        "손을 흔들어요.",
+        "손을 들어요.",
+        "손뼉을 쳐요.",
+        "손을 씻어요."
+       ],
+       "answer": "손을 들어요.",
+       "hint": "raise는 '위로 올리다'라는 뜻이에요.",
+       "explain": "Raise your hand.는 '손을 들어.'라는 뜻이에요. 수업 시간에 발표하고 싶을 때 하는 행동이에요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"Sit down and touch your eyes.\"를 들으면 어떻게 할까요?",
+       "choices": [
+        "앉은 다음 눈을 만져요.",
+        "일어선 다음 눈을 만져요.",
+        "앉은 다음 귀를 만져요.",
+        "앉은 다음 손뼉을 쳐요."
+       ],
+       "answer": "앉은 다음 눈을 만져요.",
+       "hint": "and 앞의 행동과 뒤의 행동을 하나씩 확인해요.",
+       "explain": "Sit down은 '앉아', touch your eyes는 '눈을 만져'예요. 순서대로 앉은 다음 눈을 만져요."
+      },
+      {
+       "kind": "choice",
+       "q": "선생님이 '빙글 돌아요.'라고 말하려면 영어로 무엇이라고 할까요?",
+       "choices": [
+        "Stand up.",
+        "Come here.",
+        "Jump.",
+        "Turn around."
+       ],
+       "answer": "Turn around.",
+       "hint": "turn은 '돌다'라는 뜻이에요.",
+       "explain": "Turn around.는 '빙글 돌아.'라는 뜻이에요."
+      }
+     ]
+    },
+    {
+     "level": "심화",
+     "explain": [
+      "'Simon says' 놀이가 있어요. 지시 앞에 \"Simon says\"가 붙었을 때만 따라 하고, 없으면 움직이지 않아요.",
+      "\"Simon says, touch your head.\"를 들으면 머리를 만지지만, \"Touch your head.\"만 들리면 가만히 있어야 해요.",
+      "여러 지시가 이어지면 몇 번째 행동인지, 어느 몸을 쓰는지 꼼꼼히 확인해요."
+     ],
+     "example": {
+      "q": "Simon says 놀이에서 선생님이 \"Jump.\"라고만 했어요. 어떻게 할까요?",
+      "steps": [
+       "지시 앞에 Simon says가 있는지 확인해요.",
+       "Simon says가 없으니 따라 하지 않아요."
+      ],
+      "a": "움직이지 않고 가만히 있어요."
+     },
+     "problems": [
+      {
+       "kind": "choice",
+       "q": "Simon says 놀이에서 따라 해야 하는 말은 무엇일까요?",
+       "choices": [
+        "Clap your hands.",
+        "Touch your nose.",
+        "Simon says, clap your hands.",
+        "Jump."
+       ],
+       "answer": "Simon says, clap your hands.",
+       "hint": "어떤 말이 지시 앞에 붙어야 따라 한다고 했나요?",
+       "explain": "Simon says가 붙은 지시만 따라 해요. 나머지는 Simon says가 없으니 가만히 있어야 해요."
+      },
+      {
+       "kind": "choice",
+       "q": "\"Touch your nose. Touch your ears. Clap your hands.\" 세 번째로 하는 행동은 무엇일까요?",
+       "choices": [
+        "손뼉을 쳐요.",
+        "코를 만져요.",
+        "귀를 만져요.",
+        "손을 들어요."
+       ],
+       "answer": "손뼉을 쳐요.",
+       "hint": "마지막 문장이 세 번째 지시예요.",
+       "explain": "첫째는 코 만지기, 둘째는 귀 만지기, 셋째는 Clap your hands.라서 손뼉을 쳐요."
+      },
+      {
+       "kind": "choice",
+       "q": "지시와 행동이 맞지 않는 것은 무엇일까요?",
+       "choices": [
+        "Turn around. - 빙글 돌아요.",
+        "Touch your head. - 머리를 만져요.",
+        "Raise your hand. - 손뼉을 쳐요.",
+        "Sit down. - 자리에 앉아요."
+       ],
+       "answer": "Raise your hand. - 손뼉을 쳐요.",
+       "hint": "raise와 clap의 뜻을 떠올려 봐요.",
+       "explain": "Raise your hand.는 '손을 들어.'예요. 손뼉을 치는 것은 Clap your hands.예요."
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    "ear(귀)와 eye(눈)를 헷갈리지 않아요. ears는 귀, eyes는 눈이에요.",
+    "Raise your hand.(손을 들어.)와 Clap your hands.(손뼉을 쳐.)를 구별해요.",
+    "지시를 끝까지 듣기 전에 움직이지 않아요. and 뒤의 행동도 들어요."
+   ]
+  }
+ ]
+}
