@@ -66,6 +66,14 @@
   <script>
     // 앱 화면이 뜨면 로딩 안내를 치워요
     window.addEventListener("flutter-first-frame", function () { var b = document.getElementById("boot"); if (b) b.remove(); });
+    // 한 번 받은 파일은 저장해 두고 다음부터 바로 열어요(sw.js). 새 판이 오면 한 번만 다시 열어요.
+    if ("serviceWorker" in navigator) {
+      var hadOne = !!navigator.serviceWorker.controller, reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (hadOne && !reloaded) { reloaded = true; location.reload(); }
+      });
+      window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    }
   </script>
 </body>
 </html>
