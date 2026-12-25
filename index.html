@@ -65,15 +65,15 @@
     if (navigator.serviceWorker && navigator.serviceWorker.controller) { var pl = document.createElement("link"); pl.rel = "preload"; pl.as = "script"; pl.href = "main.dart.js"; document.head.appendChild(pl); }
   </script>
   <script>
-    // 켤 때마다 새 판이 있는지 먼저 물어봐요(보통 0.2초, 길어도 1.5초). 있으면 그 자리에서 받아 바꾼 뒤 켜요.
+    // 켤 때마다 새 판이 있는지 먼저 물어봐요(보통 0.2초, 길어도 0.7초). 있으면 그 자리에서 받아 바꾼 뒤 켜요.
     // 인터넷이 없거나 느리면 저장해 둔 화면으로 바로 켜요. 쓰는 도중에는 절대 다시 켜지 않아요.
-    window.appVersion = "20261225094615";
+    window.appVersion = "20261225131249";
     window.appUpdate = (function () {
       var wait = function (ms) { return new Promise(function (ok) { setTimeout(ok, ms); }); };
       function latest() {
         return Promise.race([
           fetch("latest.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return j && j.v; }).catch(function () { return null; }),
-          wait(1500)
+          wait(700)
         ]);
       }
       // 지금 파일을 내주는 저장소가 어느 판인지. 예전 판은 대답을 못 해요(그러면 옛 판이에요).
@@ -179,6 +179,36 @@
         if (ms === 20000) button();
       }, 500);
     };
+    // 새 판을 묻는 동안 놀지 않고, 앱에 필요한 것을 저장해 둔 데서 미리 꺼내요.
+    window.bootHints = (function () {
+      var blink = navigator.vendor === "Google Inc." || navigator.userAgent.indexOf("Edg/") >= 0;
+      var chromium = blink && typeof ImageDecoder !== "undefined" && typeof Intl.v8BreakIterator !== "undefined" && typeof Intl.Segmenter !== "undefined";
+      var base = chromium ? "canvaskit/chromium/" : "canvaskit/", scripts = ["shader_memory.js", "speed_log.js", "voice.js", "mic.js", "flutter_bootstrap.js"], done = false;
+      function hint(rel, href, as) {
+        var l = document.createElement("link"); l.rel = rel; l.href = href;
+        if (as) l.as = as;
+        if (as === "fetch") l.crossOrigin = "anonymous";
+        document.head.appendChild(l);
+      }
+      function go() {
+        if (done) return;
+        done = true;
+        hint("modulepreload", base + "canvaskit.js");
+        hint("preload", base + "canvaskit.wasm", "fetch");
+        scripts.forEach(function (x) { hint("preload", x, "script"); });
+      }
+      return { go: go, scripts: scripts };
+    })();
+    // 이 기기에 앱이 다 있는지도 같이 물어봐요. 다 있을 때만 미리 꺼내요(없으면 열쇠부터 받아야 해요).
+    window.appHas = (function () {
+      var c = navigator.serviceWorker && navigator.serviceWorker.controller;
+      if (!c) return null;
+      return new Promise(function (ok) {
+        var ch = new MessageChannel();
+        ch.port1.onmessage = function (e) { if (e.data && e.data.core) window.bootHints.go(); ok({ c: c, d: e.data }); };
+        c.postMessage({ type: "ready" }, [ch.port2]);
+      });
+    })();
     // ── 잠금 풀기 ──
     // 공개된 곳에는 잠긴 앱 파일만 있어요. 로그인한 가족 기기만 서버에서 열쇠를 받아 풀고, 푼 것을 이 기기에 저장해 둬요.
     // 그래서 평소에는 아래를 거의 그냥 지나가요(저장소 일꾼에게 한 번 묻기만 해요). 처음 여는 기기와 새 판을 받을 때만 일해요.
@@ -199,7 +229,9 @@
           var t = setInterval(function () { if (sw.controller) { clearInterval(t); ok(); } else if (reg.active) reg.active.postMessage({ type: "claim" }); }, 150);
         });
       }
-      var st = await Promise.race([ask({ type: "ready" }), U.wait(4000)]);
+      // 켤 때 물어 둔 대답이 있고 그사이 일꾼이 바뀌지 않았으면 그것을 써요.
+      var had = window.appHas && await Promise.race([window.appHas, U.wait(60)]);
+      var st = had && had.d && had.c === sw.controller ? had.d : await Promise.race([ask({ type: "ready" }), U.wait(4000)]);
       if (!st) { // 잠그기 전의 옛 일꾼이에요. 새것으로 바꾸고 다시 열어요.
         try { var g = await sw.getRegistration(); if (g) await g.update(); } catch (e) {}
         await U.wait(3000);
@@ -274,24 +306,14 @@
     });
     window.appLock.then(function () {
       window.bootWatch();
-      var blink = navigator.vendor === "Google Inc." || navigator.userAgent.indexOf("Edg/") >= 0;
-      var chromium = blink && typeof ImageDecoder !== "undefined" && typeof Intl.v8BreakIterator !== "undefined" && typeof Intl.Segmenter !== "undefined";
-      var base = chromium ? "canvaskit/chromium/" : "canvaskit/";
-      function hint(rel, href, as) {
-        var l = document.createElement("link"); l.rel = rel; l.href = href;
-        if (as) l.as = as;
-        if (as === "fetch") l.crossOrigin = "anonymous";
-        document.head.appendChild(l);
-      }
-      hint("modulepreload", base + "canvaskit.js");
-      hint("preload", base + "canvaskit.wasm", "fetch");
+      window.bootHints.go();
       // 차례대로 읽어야 해요: 그림 도구 기억, 속도 기록, 목소리, 마이크 → 앱
-      ["shader_memory.js", "speed_log.js", "voice.js", "mic.js", "flutter_bootstrap.js"].forEach(function (src) { var s = document.createElement("script"); s.src = src; s.async = false; document.head.appendChild(s); });
+      window.bootHints.scripts.forEach(function (src) { var s = document.createElement("script"); s.src = src; s.async = false; document.head.appendChild(s); });
     });
   </script>
 </head>
 <body>
-  <div id="boot"><svg viewBox="0 0 96 96" width="96" height="96" aria-hidden="true"><rect width="96" height="96" rx="24" fill="#FFD66B"/><path d="M48 14l5.5 11.5 12.500 1.700-9.100 8.700 2.300 12.400L48 42.300 36.800 48.300l2.300-12.400-9.100-8.700 12.500-1.700z" fill="#fff"/><path d="M14 52c12-4 24-3 34 4 10-7 22-8 34-4v26c-12-4-24-3-34 4-10-7-22-8-34-4z" fill="#fff" stroke="#4A3B2A" stroke-width="4" stroke-linejoin="round"/><path d="M48 56v26" stroke="#4A3B2A" stroke-width="4"/></svg><div id="bootText">포켓스쿨을 여는 중이에요…</div><form id="gate" style="display:none"><input id="gatePw" type="password" autocomplete="current-password" placeholder="가족 비밀번호" aria-label="가족 비밀번호"><button id="gateGo" type="submit">들어가기</button><div id="gateMsg"></div></form><button id="bootSkip">지금 화면으로 시작하기</button><small>판 261225-0946</small></div>
+  <div id="boot"><svg viewBox="0 0 96 96" width="96" height="96" aria-hidden="true"><rect width="96" height="96" rx="24" fill="#FFD66B"/><path d="M48 14l5.5 11.5 12.500 1.700-9.100 8.700 2.300 12.400L48 42.300 36.800 48.300l2.300-12.400-9.100-8.700 12.500-1.700z" fill="#fff"/><path d="M14 52c12-4 24-3 34 4 10-7 22-8 34-4v26c-12-4-24-3-34 4-10-7-22-8-34-4z" fill="#fff" stroke="#4A3B2A" stroke-width="4" stroke-linejoin="round"/><path d="M48 56v26" stroke="#4A3B2A" stroke-width="4"/></svg><div id="bootText">포켓스쿨을 여는 중이에요…</div><form id="gate" style="display:none"><input id="gatePw" type="password" autocomplete="current-password" placeholder="가족 비밀번호" aria-label="가족 비밀번호"><button id="gateGo" type="submit">들어가기</button><div id="gateMsg"></div></form><button id="bootSkip">지금 화면으로 시작하기</button><small>판 261225-1312</small></div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
